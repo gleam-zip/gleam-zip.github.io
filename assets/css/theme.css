@@ -211,8 +211,13 @@ header a:focus-visible,footer a:focus-visible{outline:2px solid var(--gg-ink);ou
 }
 @font-face{
   font-family:'GG Serif';
-  src:url('/assets/fonts/gg-serif.woff2') format('woff2') tech(variations);
-  font-style:normal;font-weight:400 700;font-display:swap;
+  src:url('/assets/fonts/gg-serif-500.woff2') format('woff2');
+  font-style:normal;font-weight:500;font-display:swap;
+}
+@font-face{
+  font-family:'GG Serif';
+  src:url('/assets/fonts/gg-serif-600.woff2') format('woff2');
+  font-style:normal;font-weight:600;font-display:swap;
 }
 #site-home,#site-art,#site-color,#site-owner,.site-location,.site-reviews,#site-booking{
   --serif:'GG Serif','Noto Serif KR','Nanum Myeongjo',Batang,'바탕',Georgia,serif;
@@ -335,3 +340,5 @@ body{word-break:keep-all;overflow-wrap:break-word}
   
   #site-color .hero-foot{font-size:9px;letter-spacing:.16em}
 }
+h1,h2,h3,.title,.lb-h2,.lb-display{font-weight:500!important}
+h1{font-weight:600!important}
