@@ -204,3 +204,100 @@ header a:focus-visible,footer a:focus-visible{outline:2px solid var(--gg-ink);ou
 #site-art .portrait.gg-has-photo img{width:100%;height:100%;object-fit:cover}
 .site-reviews .rg-illustration{margin:0}
 .site-reviews .rg-illustration img{width:100%;height:100%;object-fit:cover;border-radius:4px;border:1px solid var(--gg-line);display:block}
+@font-face{
+  font-family:'GG Wordmark';
+  src:url('/assets/fonts/gg-wordmark.woff2') format('woff2');
+  font-style:normal;font-weight:600;font-display:swap;
+}
+.gg-brand-text{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;min-width:0;line-height:1;letter-spacing:0}
+.gg-brand-text>.brand-name,.gg-brand-text>.name,.gg-brand-text>strong,
+#site-home .gg-brand-text>.brand-name,#site-art .gg-brand-text>.name,
+#site-color .gg-brand-text>.brand-name,.site-location .gg-brand-text>strong,
+#site-owner .gg-brand-text>strong,.site-reviews .gg-brand-text>strong{
+  display:block;margin:0;padding:0;
+  font-family:'GG Wordmark','Noto Serif KR','Nanum Myeongjo',Batang,'바탕',Georgia,serif;
+  font-weight:600;font-size:21px;line-height:1.16;letter-spacing:.01em;color:var(--gg-ink)
+}
+#site-booking .gg7-brand .gg7-brandname{
+  font-family:'GG Wordmark','Noto Serif KR','Nanum Myeongjo',Batang,'바탕',Georgia,serif;
+  font-weight:600;font-size:21px;line-height:1.16;letter-spacing:.01em
+}
+.gg-brand-text>.brand-caption,.gg-brand-text>.desc,.gg-brand-text>small,
+#site-home .gg-brand-text>.brand-caption,#site-art .gg-brand-text>.desc,
+#site-color .gg-brand-text>.brand-caption,.site-location .gg-brand-text>small,
+#site-owner .gg-brand-text>small,.site-reviews .gg-brand-text>small{
+  display:block;margin:5px 0 0;font-family:var(--gg-sans);
+  font-size:8.5px;font-weight:600;letter-spacing:.24em;line-height:1.2;
+  color:var(--gg-mute);white-space:nowrap
+}
+#site-home .brand,#site-art .brand,#site-color .brand,
+.site-location .lb-brand,#site-owner .ow-brand,.site-reviews .rg-brand{gap:10px}
+#site-home .floating-tag,#site-home .service-label,#site-home .feature-badge,
+#site-art .sticker,#site-art .hero-paper,#site-color .visual-sticker,
+.site-location .lb-float,#site-owner .ow-sticker{display:none!important}
+#site-home .hero-art{
+  position:relative;display:grid;grid-template-columns:1fr 1fr;gap:14px;
+  align-content:center;align-items:stretch;
+  height:auto;min-height:555px;padding:44px 30px 44px 8px
+}
+#site-home .hero-art .hero-photo-main,#site-home .hero-art .hero-photo-sub{
+  position:relative;inset:auto;width:auto;height:auto;aspect-ratio:3/4;margin:0;
+  border:1px solid var(--gg-line);border-radius:4px;overflow:hidden;
+  background:var(--gg-soft);box-shadow:none;transform:none
+}
+#site-home .hero-art .hero-photo-main img,#site-home .hero-art .hero-photo-sub img{
+  width:100%;height:100%;object-fit:cover;display:block
+}
+#site-home .review-shot:nth-child(2),#site-home .review-shot:nth-child(3){transform:none}
+body{word-break:keep-all;overflow-wrap:break-word}
+#site-home h1,#site-home h2,#site-home h3,#site-art h1,#site-art h2,#site-art h3,
+#site-color h1,#site-color h2,#site-color h3,#site-owner h1,#site-owner h2,#site-owner h3,
+.site-location h1,.site-location h2,.site-location h3,
+.site-reviews h1,.site-reviews h2,.site-reviews h3,#site-booking h1,#site-booking h2{text-wrap:balance}
+@media (max-width:720px){
+  .gg-brand-text>.brand-name,.gg-brand-text>.name,.gg-brand-text>strong,
+  #site-home .gg-brand-text>.brand-name,#site-art .gg-brand-text>.name,
+  #site-color .gg-brand-text>.brand-name,.site-location .gg-brand-text>strong,
+  #site-owner .gg-brand-text>strong,.site-reviews .gg-brand-text>strong{font-size:19px;line-height:1.18}
+  #site-booking .gg7-brand .gg7-brandname{font-size:19px}
+  .gg-brand-text>.brand-caption,.gg-brand-text>.desc,.gg-brand-text>small,
+  #site-home .gg-brand-text>.brand-caption,#site-art .gg-brand-text>.desc,
+  #site-color .gg-brand-text>.brand-caption,.site-location .gg-brand-text>small,
+  #site-owner .gg-brand-text>small,.site-reviews .gg-brand-text>small{margin-top:4px;font-size:8px;letter-spacing:.2em}
+  
+  #site-home .topbar{height:66px}
+  #site-color .top{height:66px}
+  #site-color .mobile-menu{top:66px}
+  .site-location .lb-head-inner{min-height:66px}
+  #site-owner .ow-header-row{min-height:66px}
+  .site-reviews .rg-header{height:66px}
+  
+  #site-home .hero-art{min-height:0;padding:20px 16px 18px;gap:8px}
+  
+  #gg7-floating{display:none!important}
+  #site-color .float-reserve{display:none}
+  #site-color .footer{padding-bottom:25px}
+}
+@media (max-width:750px){
+  
+  #site-art .hero-visual{height:auto;padding:4px 16px 16px}
+  #site-art .gg-hero-photo{position:relative;top:auto;bottom:auto;left:auto;right:auto;margin:0;aspect-ratio:4/3;border-radius:4px}
+}
+@media (max-width:560px){
+  
+  #site-color .hero-visual{height:auto;padding:6px 16px 16px}
+  #site-color .gg-color-photo{position:relative;top:auto;bottom:auto;left:auto;right:auto;margin:0;aspect-ratio:4/3;border-radius:4px}
+}
+@media (max-width:740px){
+  
+  .site-location .lb-visual{min-height:0;padding:8px 0 0}
+  .site-location .gg-arch-photo{width:min(100%,340px);border:1px solid var(--gg-line);border-radius:4px;box-shadow:none;background:var(--gg-soft)}
+}
+@media (max-width:720px){
+  
+  #site-owner .ow-composition{min-height:0;padding:6px 0 0}
+  #site-owner .ow-portrait{width:min(100%,220px);height:auto;aspect-ratio:3/4;border-width:1px;border-color:var(--gg-line)}
+  
+  #site-color .shell{width:calc(100% - 36px)}
+  .site-reviews .rg-shell{width:calc(100% - 36px)}
+}
