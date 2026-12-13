@@ -1,25 +1,25 @@
 
 :root{
-  --gg-bg:#faf7f4;
-  --gg-panel:#f5efea;
-  --gg-surface:#ffffff;
-  --gg-ink:#3b2e2b;
-  --gg-sub:#6f5f58;
-  --gg-mute:#8c7a71;
-  --gg-line:#e7ded6;
-  --gg-line-soft:#efe8e1;
-  --gg-rose:#c95b78;
-  --gg-rose-deep:#a8465f;
-  --gg-rose-tint:#f2e2e5;
+  --gg-white:#ffffff;
+  --gg-bg:#ffffff;
+  --gg-soft:#f7f7f5;
+  --gg-soft-2:#f3f3f1;
+  --gg-ink:#181818;
+  --gg-ink-2:#2c2c2a;
+  --gg-sub:#5a5a57;
+  --gg-mute:#8a8a86;
+  --gg-line:#e5e5e3;
+  --gg-line-2:#d8d8d5;
   --gg-serif:"Nanum Myeongjo","Noto Serif KR",Batang,"바탕",Georgia,"Times New Roman",serif;
+  --gg-sans:"Pretendard","Apple SD Gothic Neo","Noto Sans KR",Arial,sans-serif;
 }
-#site-home,#site-art,#site-color,#site-owner,.site-location,.site-reviews{background:var(--gg-bg);color:var(--gg-ink)}
+#site-home,#site-art,#site-color,#site-owner,.site-location,.site-reviews{background:var(--gg-white);color:var(--gg-ink)}
 #site-home .topbar,#site-art .top,#site-color .top,.site-location .lb-header,
 #site-owner .ow-header,.site-reviews .rg-header,#site-booking .gg7-nav{
-  background:rgba(250,247,244,.94);border-bottom:1px solid var(--gg-line);box-shadow:none
+  background:rgba(255,255,255,.94);border-bottom:1px solid var(--gg-line);box-shadow:none
 }
 #site-home .footer,#site-art .footer,#site-color .footer,.site-location .lb-footer,
-#site-owner .ow-footer{background:var(--gg-bg);border-top:1px solid var(--gg-line)}
+#site-owner .ow-footer{background:var(--gg-white);border-top:1px solid var(--gg-line)}
 #site-home h1,#site-home h2,#site-home h3,
 #site-art h1,#site-art h2,#site-art h3,
 #site-color h1,#site-color h2,#site-color h3,
@@ -27,123 +27,139 @@
 .site-location h1,.site-location h2,.site-location h3,
 .site-reviews h1,.site-reviews h2,.site-reviews h3,
 #site-booking h1,#site-booking h2,#site-booking h3{
-  font-family:var(--gg-serif);font-weight:600;letter-spacing:-.015em;color:var(--gg-ink)
+  font-family:var(--gg-serif);font-weight:500;letter-spacing:-.005em;color:var(--gg-ink)
 }
-#site-home h1,#site-art h1,#site-color h1,.site-location .lb-display,#site-owner .ow-title,
-.site-reviews .rg-hero h1{line-height:1.44;font-weight:500}
-#site-home h1 em,#site-art h1 em,#site-color h1 em,#site-owner em,.site-location em,
-.site-reviews .rg-hero h1 em{font-style:normal;color:var(--gg-rose-deep);font-weight:500}
+#site-home h1 em,#site-art h1 em,#site-color h1 em,#site-owner em,
+.site-location em,.site-reviews h1 em,#site-booking em{font-style:normal;color:var(--gg-ink);font-weight:500}
+#site-home .title{font-weight:500;letter-spacing:-.01em}
 #site-home .eyebrow,#site-art .mini,#site-color .eyebrow,#site-owner .ow-label,
 .site-location .lb-eyebrow,.site-reviews .rg-kicker,#site-booking .gg7-badge,
 #site-home .hero-note,#site-color .hero-foot{
-  font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR",sans-serif;
-  font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;font-weight:600;color:var(--gg-rose-deep)
+  font-family:var(--gg-sans);font-size:10px;letter-spacing:.3em;text-transform:uppercase;
+  font-weight:600;color:var(--gg-mute)
 }
 #site-home .brand-caption,.site-location .lb-brand small,.site-reviews .rg-brandname small,
-#site-owner .ow-brand small,#site-art .desc{letter-spacing:.16em;color:var(--gg-mute);font-weight:600}
+#site-owner .ow-brand small,#site-art .desc{letter-spacing:.18em;color:var(--gg-mute);font-weight:600}
 #site-home .sub,#site-art .hero-copy p,#site-color .hero-copy>p,.site-location .lb-lead,
-#site-owner .ow-copy,.site-reviews .rg-hero p{color:var(--gg-sub);line-height:2.05}
+#site-owner .ow-copy,.site-reviews .rg-hero p{color:var(--gg-sub);line-height:2.05;font-weight:400}
 #site-home .btn,#site-art .btn,#site-color .btn,#site-owner .ow-btn,
 .site-location .lb-button,.site-reviews .rg-btn,#site-booking .gg7-btn{
-  border-radius:10px;padding:14px 24px;font-size:13px;font-weight:600;letter-spacing:.02em;
-  box-shadow:none;transition:background .2s,color .2s,border-color .2s,transform .2s
+  border-radius:6px;padding:14px 26px;font-size:12px;font-weight:600;letter-spacing:.06em;
+  box-shadow:none;transition:background .18s,color .18s,border-color .18s
 }
-#site-home .btn:hover,#site-art .btn:hover,#site-color .btn:hover,#site-owner .ow-btn:hover,
-.site-location .lb-button:hover,.site-reviews .rg-btn:hover,#site-booking .gg7-btn:hover:not(:disabled){transform:translateY(-1px)}
 #site-home .btn.primary,#site-art .btn.primary,#site-color .btn.primary,#site-color .btn.dark,
 #site-owner .ow-btn.primary,.site-location .lb-button.primary,.site-reviews .rg-btn,
-#site-booking .gg7-btn.primary{background:var(--gg-ink);color:#faf7f4;border-color:var(--gg-ink)}
+#site-booking .gg7-btn.primary{background:var(--gg-ink);color:#fff;border:1px solid var(--gg-ink)}
 #site-home .btn.primary:hover,#site-art .btn.primary:hover,#site-color .btn.primary:hover,
-#site-owner .ow-btn.primary:hover,.site-location .lb-button.primary:hover,
-.site-reviews .rg-btn:hover,#site-booking .gg7-btn.primary:hover:not(:disabled){background:#4c3b36;border-color:#4c3b36}
+#site-color .btn.dark:hover,#site-owner .ow-btn.primary:hover,
+.site-location .lb-button.primary:hover,.site-reviews .rg-btn:hover,
+#site-booking .gg7-btn.primary:hover:not(:disabled){background:#000;border-color:#000}
+#site-home .btn:hover,#site-art .btn:hover,#site-color .btn:hover,#site-owner .ow-btn:hover,
+.site-location .lb-button:hover,.site-reviews .rg-btn:hover,#site-booking .gg7-btn:hover:not(:disabled){transform:none}
 #site-home .btn.secondary,#site-home .btn.soft,#site-art .btn.ghost,#site-art .btn.soft,
 #site-color .btn.outline,#site-color .btn.soft,#site-owner .ow-btn.ghost,
 .site-location .lb-button.outline,.site-location .lb-button.quiet,
 .site-reviews .rg-btn.rg-ghost,#site-booking .gg7-btn.outline{
-  background:transparent;color:var(--gg-ink);border:1px solid #d9ccc2
+  background:transparent;color:var(--gg-ink);border:1px solid var(--gg-line-2)
 }
 #site-home .btn.secondary:hover,#site-home .btn.soft:hover,#site-art .btn.ghost:hover,
 #site-art .btn.soft:hover,#site-color .btn.outline:hover,#site-color .btn.soft:hover,
 #site-owner .ow-btn.ghost:hover,.site-location .lb-button.outline:hover,
 .site-reviews .rg-btn.rg-ghost:hover,#site-booking .gg7-btn.outline:hover:not(:disabled){
-  background:#f5efea;border-color:#c9b9ad
+  background:var(--gg-soft);border-color:var(--gg-ink)
 }
+.site-reviews .rg-btn{color:#fff!important;border-radius:6px}
+.site-reviews .rg-btn.rg-ghost{background:transparent;color:var(--gg-ink)!important;border-color:var(--gg-line-2)}
 #site-home .nav a:not(.btn),#site-art .nav a:not(.btn),#site-color .nav a:not(.btn),
 #site-owner .ow-nav a:not(.ow-btn),.site-location .lb-nav a:not(.lb-nav-cta),
 .site-reviews .rg-nav a:not(.rg-menu-cta),#site-booking .gg7-links a{
-  color:#5b4a44;font-weight:600;letter-spacing:.005em
+  color:#3a3a38;font-weight:500;letter-spacing:.01em
 }
 #site-home .nav a:hover,#site-art .nav a:hover,#site-color .nav a:hover,
-.site-location .lb-nav a:hover,.site-reviews .rg-nav a:hover{color:var(--gg-rose-deep)}
+#site-owner .ow-nav a:hover,.site-location .lb-nav a:hover,.site-reviews .rg-nav a:hover{color:#000}
 #site-home .logo,#site-home .brand-caption{color:var(--gg-ink)}
 .site-location .lb-nav .lb-nav-cta,.site-reviews .rg-menu-cta{
-  border-radius:8px;background:var(--gg-ink);color:#faf7f4;padding:11px 18px;font-weight:600
+  border-radius:4px;background:var(--gg-ink);color:#fff;padding:11px 18px;font-weight:600;letter-spacing:.04em
 }
 #site-home .pill,#site-art .pill,#site-color .pill,#site-owner .ow-chip,
 .site-location .lb-tags span,.site-location .lb-switch a,.site-reviews .rg-chip,
 #site-booking .gg7-pill{
-  border-radius:6px;background:#f5efea;border:1px solid var(--gg-line);color:#6f5f58;
-  font-weight:600;letter-spacing:.01em
+  border-radius:4px;background:var(--gg-soft);border:1px solid var(--gg-line);color:var(--gg-sub);
+  font-weight:500;letter-spacing:.02em;font-size:11.5px
 }
-.site-location .lb-switch{border-radius:8px;background:#fff;border:1px solid var(--gg-line)}
-.site-location .lb-switch a{border-radius:6px;background:transparent;border:0}
-.site-location .lb-switch a[aria-current="location"]{background:var(--gg-ink);color:#faf7f4}
-#site-home .service-label{background:rgba(250,247,244,.92);color:var(--gg-ink);border:1px solid rgba(255,255,255,.6);
-  border-radius:4px;letter-spacing:.2em;font-weight:600;font-size:10px;padding:7px 11px}
-#site-home .feature-badge{background:rgba(250,247,244,.94);border:1px solid rgba(231,222,214,.9);
-  border-radius:6px;color:var(--gg-ink);font-weight:600;letter-spacing:.08em;font-size:10.5px;text-transform:uppercase}
+.site-location .lb-switch{border-radius:4px;background:#fff;border:1px solid var(--gg-line)}
+.site-location .lb-switch a{border-radius:2px;background:transparent;border:0}
+.site-location .lb-switch a[aria-current="location"]{background:var(--gg-ink);color:#fff}
+#site-home .service-label{background:rgba(255,255,255,.92);color:var(--gg-ink);border:1px solid var(--gg-line);
+  border-radius:2px;letter-spacing:.22em;font-weight:600;font-size:9.5px;padding:7px 10px}
+#site-home .feature-badge{background:rgba(255,255,255,.94);border:1px solid var(--gg-line);
+  border-radius:2px;color:var(--gg-sub);font-weight:600;letter-spacing:.14em;font-size:9.5px;text-transform:uppercase}
 #site-home .floating-tag,#site-art .sticker,#site-art .hero-paper,#site-color .visual-sticker,
 #site-color .report-sticker,.site-location .lb-float,#site-owner .ow-sticker{
-  transform:none;border-radius:8px;border:1px solid var(--gg-line);background:rgba(255,255,255,.96);
-  box-shadow:0 8px 22px rgba(59,46,43,.05);color:var(--gg-ink)
+  transform:none;border-radius:3px;border:1px solid var(--gg-line);background:rgba(255,255,255,.96);
+  box-shadow:none;color:var(--gg-ink)
 }
-#site-art .hero-paper strong,#site-color .visual-sticker strong{color:var(--gg-ink);letter-spacing:.14em;font-family:var(--gg-serif)}
-#site-art .hero-paper span,#site-color .visual-sticker span,.site-location .lb-float span{color:var(--gg-mute);letter-spacing:.16em}
-.site-location .lb-float b{color:var(--gg-ink);letter-spacing:.08em}
+#site-art .hero-paper strong,#site-color .visual-sticker strong{color:var(--gg-ink);letter-spacing:.16em;font-family:var(--gg-serif);font-weight:500}
+#site-art .hero-paper span,#site-color .visual-sticker span,.site-location .lb-float span{color:var(--gg-mute);letter-spacing:.18em;font-size:10px}
+.site-location .lb-float b{color:var(--gg-ink);letter-spacing:.1em}
 #site-home .hero-orb,#site-art .hero-blob,#site-art .hero-splatter,#site-color .hero-aura,
 #site-color .visual-dot,.site-location .lb-vhalo,#site-owner .ow-halo{display:none!important}
+#site-home .hero-photo-main,#site-home .hero-photo-sub,
+#site-art .gg-hero-photo,#site-color .gg-color-photo,
+.site-location .gg-arch-photo,#site-color .report-illustration,
+#site-home .feature-art,#site-art .branch-view,.site-location .lb-photo,
+#site-home .service-photo,#site-home .service-card,
+#site-owner .ow-portrait{
+  border-radius:4px;box-shadow:none;border:1px solid var(--gg-line)
+}
+#site-home .hero-photo-sub{border-width:1px;transform:none}
+#site-art .gg-hero-photo,#site-color .gg-color-photo{border-radius:4px}
+.site-location .gg-arch-photo{border:1px solid var(--gg-line);border-radius:4px}
+#site-owner .ow-portrait{border:1px solid var(--gg-line);border-radius:4px;background:var(--gg-soft)}
+#site-home .service-photo{border:0;border-bottom:1px solid var(--gg-line)}
+#site-color .report-illustration{border-radius:4px}
 #site-home .service-card,#site-home .review-category,
 #site-art .program,#site-art .gallery-card,#site-art .tabbar,
 #site-color .program,#site-color .process-card,#site-color .palette-panel,#site-color .review-placeholder,
 #site-owner .ow-persona,#site-owner .ow-cert-card,
 .site-location .lb-service,.site-location .lb-location-card,.site-location .lb-photo,
 .site-location .lb-bottom-card,.site-reviews .rg-card,#site-booking .gg7-panel,#site-booking .gg7-card{
-  border-radius:14px;border:1px solid var(--gg-line);box-shadow:0 10px 26px rgba(59,46,43,.04);background:#fff
+  border-radius:4px;border:1px solid var(--gg-line);box-shadow:none;background:#fff
 }
-#site-home .service-card:hover,#site-art .gallery-card:hover,#site-art .program:hover{box-shadow:0 16px 36px rgba(59,46,43,.07)}
+#site-home .service-card:hover,#site-art .gallery-card:hover,#site-art .program:hover{box-shadow:0 18px 40px rgba(0,0,0,.06)}
+#site-art .gallery-card img,#site-home .service-photo img{transition:transform .5s ease}
+#site-home .service-card:hover .service-photo img,#site-art .gallery-card:hover img{transform:scale(1.02)}
 #site-home .hero-panel,#site-art .hero-panel,#site-color .hero-panel{
-  background:#f5efea;border:1px solid #ece3db;border-radius:20px;box-shadow:none
+  background:var(--gg-soft);border:1px solid var(--gg-line);border-radius:4px;box-shadow:none
 }
-#site-home .hero,#site-art .hero,#site-color .hero{padding-top:34px}
-#site-owner .ow-hero{background:#f5efea;border-bottom:1px solid var(--gg-line)}
-#site-owner .ow-intro{background:transparent}
+#site-home .hero,#site-art .hero,#site-color .hero{padding-top:36px}
+#site-owner .ow-hero{background:var(--gg-soft);border-bottom:1px solid var(--gg-line)}
+#site-owner .ow-intro{background:transparent;border-bottom:1px solid var(--gg-line)}
 .site-location .lb-hero,.site-location .lb-section{background:transparent}
-.site-location .lb-section.soft,#site-home .feature,#site-color .programs,#site-art .programs{background:#f5efea;border-color:var(--gg-line)}
+.site-location .lb-section.soft,#site-home .section.feature,#site-color .programs,#site-art .programs{background:var(--gg-soft);border-color:var(--gg-line)}
 #site-home .section{background:transparent}
-#site-home .reviews-section,#site-color .reviews{background:#fff;border-top:1px solid var(--gg-line);border-bottom:1px solid var(--gg-line)}
-#site-home .feature-art,#site-art .branch-view,.site-location .lb-photo,
-.site-location .gg-arch-photo,#site-color .report-illustration{border-radius:14px;box-shadow:0 14px 34px rgba(59,46,43,.06)}
-#site-home .section{padding:112px 0}
-#site-home .services{padding:84px 0 112px}
-#site-art .sec{padding:112px 0}
-#site-art .philosophy{padding:120px 0 108px}
-#site-color .section{padding:112px 0}
-.site-location .lb-section{padding:112px 0}
-#site-owner .ow-section{padding:112px 0}
-.site-reviews .rg-section{padding:96px 0}
-#gg7-floating a{background:var(--gg-ink);border-radius:10px;border:1px solid var(--gg-ink);
-  box-shadow:0 10px 24px rgba(59,46,43,.16);font-weight:600;letter-spacing:.02em}
+#site-home .section.reviews-section,#site-color .reviews{background:var(--gg-white);border-top:1px solid var(--gg-line);border-bottom:1px solid var(--gg-line)}
+#site-home .intro-mini{color:var(--gg-mute);border-color:var(--gg-line)}
+#site-home .intro-mini strong{color:var(--gg-ink)}
+#site-home .section{padding:120px 0}
+#site-home .services{padding:88px 0 120px}
+#site-art .sec{padding:120px 0}
+#site-art .philosophy{padding:128px 0 116px}
+#site-color .section{padding:120px 0}
+.site-location .lb-section{padding:120px 0}
+#site-owner .ow-section{padding:120px 0}
+.site-reviews .rg-section{padding:100px 0}
+#gg7-floating a{background:var(--gg-ink);border-radius:4px;border:1px solid var(--gg-ink);
+  box-shadow:0 10px 24px rgba(0,0,0,.16);font-weight:600;letter-spacing:.05em}
 #gg7-floating .gg8-kakao,#site-booking .gg8-kakao{
-  background:#efe3cc;color:#3b2e2b;border:1px solid #dfcfb0;font-weight:600;box-shadow:none
+  background:#fff;color:var(--gg-ink);border:1px solid var(--gg-line-2);font-weight:600;box-shadow:none
 }
-#site-booking .gg7-kakao,#site-color .float-reserve .btn{background:var(--gg-ink);color:#faf7f4}
-#site-home .intro-mini span+span,.site-reviews .rg-toolbar,.site-location .lb-trail-row{border-color:var(--gg-line)}
-#site-home .intro-mini{color:var(--gg-sub)}
-#site-home .intro-mini strong{color:var(--gg-rose-deep)}
+#site-booking .gg7-kakao,#site-color .float-reserve .btn{background:var(--gg-ink);color:#fff}
 #site-home .choice.active,#site-color .choice.active,#site-booking .gg7-chip.active,
-.site-reviews .rg-filter button[aria-pressed="true"]{background:var(--gg-ink);border-color:var(--gg-ink);color:#faf7f4}
-.site-reviews .rg-btn{background:var(--gg-ink);border-color:var(--gg-ink);color:#fff!important;border-radius:10px}
-.site-reviews .rg-btn.rg-ghost{background:transparent;color:var(--gg-ink)!important;border-color:#d9ccc2}
+.site-reviews .rg-filter button[aria-pressed="true"]{background:var(--gg-ink);border-color:var(--gg-ink);color:#fff}
+#site-home a:focus-visible,#site-art a:focus-visible,#site-color a:focus-visible,
+.site-location a:focus-visible,.site-reviews a:focus-visible,#site-booking a:focus-visible,
+header a:focus-visible,footer a:focus-visible{outline:2px solid var(--gg-ink);outline-offset:3px}
 @media (max-width:720px){
   #site-home .section{padding:76px 0}
   #site-art .sec{padding:76px 0}
