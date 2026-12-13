@@ -191,7 +191,7 @@ header a:focus-visible,footer a:focus-visible{outline:2px solid var(--gg-ink);ou
 .site-reviews .rg-filter button{border-radius:4px}
 #site-owner .ow-portrait:before{display:none}
 #site-owner .ow-persona:before{display:none}
-#site-owner .ow-nav .ow-link-cta{background:var(--gg-ink);color:#fff;border-radius:4px;font-weight:600}
+#site-owner .ow-nav .ow-link-cta,#site-owner .ow-nav a.ow-link-cta{background:var(--gg-ink);color:#fff;border-radius:4px;font-weight:600}
 #site-owner .ow-sticker.one,#site-owner .ow-sticker.two{transform:none}
 #site-owner .ow-cta{background:var(--gg-soft);border:1px solid var(--gg-line);border-radius:4px}
 #site-owner .ow-persona li:before{content:'—';color:var(--gg-mute);font-size:11px}
@@ -199,3 +199,6 @@ header a:focus-visible,footer a:focus-visible{outline:2px solid var(--gg-ink);ou
 .site-location .lb-photo.gg-real .lb-photo-copy{inset:auto auto 12px 12px;justify-items:start;display:block;padding:6px 10px;background:rgba(255,255,255,.92);border:1px solid rgba(255,255,255,.6);border-radius:2px;color:var(--gg-ink);backdrop-filter:blur(6px)}
 .site-location .lb-photo.gg-real .lb-photo-copy b{font-size:11px;font-weight:600;letter-spacing:.04em}
 .site-location .lb-float{background:rgba(255,255,255,.96)}
+#site-art .portrait{height:295px;border-radius:4px;background:var(--gg-soft)}
+#site-art .portrait.gg-has-photo{border:1px solid var(--gg-line)}
+#site-art .portrait.gg-has-photo img{width:100%;height:100%;object-fit:cover}
