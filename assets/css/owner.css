@@ -14,7 +14,7 @@
 #site-owner .ow-nav{display:flex;gap:27px;align-items:center}
 #site-owner .ow-nav a{font-size:13px;font-weight:720;color:#4a4a47;white-space:nowrap}
 #site-owner .ow-nav a[aria-current=page],#site-owner .ow-nav a:hover{color:var(--deep)}
-#site-owner .ow-nav .ow-link-cta{border-radius:40px;background:#6e6e6a;color:white;padding:10px 20px}
+#site-owner .ow-nav .ow-link-cta{border-radius:4px;background:#6e6e6a;color:white;padding:10px 20px}
 #site-owner .ow-menu-btn{display:none;border:0;background:none;font-size:24px;line-height:1;padding:11px;color:#4a4a47}
 #site-owner .ow-mobile-nav{display:none;padding:7px 25px 20px;background:#fff;border-bottom:1px solid var(--line)}
 #site-owner .ow-mobile-nav.open{display:grid;gap:2px}
@@ -22,7 +22,7 @@
 #site-owner .ow-label{font-size:11px;letter-spacing:.22em;color:#6e6e6a;font-weight:830}
 #site-owner .ow-title{font-size:clamp(31px,4.5vw,48px);letter-spacing:-.07em;line-height:1.38;margin:16px 0 16px}
 #site-owner .ow-copy{color:#6e6e6a;font-size:15px;line-height:2.05}
-#site-owner .ow-btn{font-size:13px;font-weight:780;padding:12px 22px;min-height:46px;border-radius:50px;display:inline-flex;align-items:center;justify-content:center;gap:9px;transition:transform .18s}
+#site-owner .ow-btn{font-size:13px;font-weight:780;padding:12px 22px;min-height:46px;border-radius:4px;display:inline-flex;align-items:center;justify-content:center;gap:9px;transition:transform .18s}
 #site-owner .ow-btn:hover{transform:translateY(-2px)}
 #site-owner .ow-btn.primary{background:#6e6e6a;color:#fff}
 #site-owner .ow-btn.ghost{border:1px solid #d8d8d5;background:#fff;color:#4a4a47}
@@ -32,18 +32,18 @@
 #site-owner .ow-hero h1 em{font-family:var(--serif);font-style:normal;font-weight:600;color:#8f8f8b;letter-spacing:-.055em}
 #site-owner .ow-hero p{font-size:15px;color:#6e6e6a;line-height:2;max-width:475px}
 #site-owner .ow-badges{margin-top:26px;display:flex;flex-wrap:wrap;gap:9px}
-#site-owner .ow-badges span{font-size:11px;font-weight:700;color:#6e6e6a;background:#fff;border:1px solid #d8d8d5;padding:7px 12px;border-radius:50px}
+#site-owner .ow-badges span{font-size:11px;font-weight:700;color:#6e6e6a;background:#fff;border:1px solid #d8d8d5;padding:7px 12px;border-radius:4px}
 #site-owner .ow-hero-btns{margin-top:33px;display:flex;gap:10px;flex-wrap:wrap}
 #site-owner .ow-composition{min-height:510px;display:grid;place-items:center;position:relative}
 #site-owner .ow-halo{position:absolute;width:385px;height:385px;max-width:95%;border-radius:50%;background:#e7e7e4;left:50%;top:50%;transform:translate(-50%,-49%)}
 #site-owner .ow-halo::before{content:'';position:absolute;width:235px;height:235px;border:1px solid rgba(255,255,255,.9);border-radius:50%;right:-20px;top:-20px}
-#site-owner .ow-portrait{position:relative;width:265px;height:365px;border:8px solid #fff;border-radius:145px 145px 16px 16px;box-shadow:0 25px 75px #4a4a4728;background:linear-gradient(145deg,#e7e7e4,#e7e7e4 55%,#d8d8d5);display:grid;place-items:center;overflow:hidden}
+#site-owner .ow-portrait{position:relative;width:265px;height:365px;border:8px solid #fff;border-radius:4px 4px 4px 4px;box-shadow:0 25px 75px #4a4a4728;background:linear-gradient(145deg,#e7e7e4,#e7e7e4 55%,#d8d8d5);display:grid;place-items:center;overflow:hidden}
 #site-owner .ow-portrait:before{content:'';position:absolute;inset:auto -32px -70px;width:330px;height:230px;border-radius:50%;background:#bebeba;transform:rotate(-12deg)}
 #site-owner .ow-portrait-inner{position:relative;display:grid;justify-items:center;gap:9px;color:#6e6e6a;text-align:center}
 #site-owner .ow-portrait-inner svg{opacity:.77}
 #site-owner .ow-portrait-inner strong{font-size:12px;letter-spacing:.03em}
 #site-owner .ow-portrait-inner small{font-size:10px}
-#site-owner .ow-sticker{position:absolute;background:#fff;border:1px solid #e7e7e4;border-radius:14px;box-shadow:0 13px 35px #2c2c2a16;padding:12px 18px;display:grid;gap:3px;z-index:2}
+#site-owner .ow-sticker{position:absolute;background:#fff;border:1px solid #e7e7e4;border-radius:4px;box-shadow:0 13px 35px #2c2c2a16;padding:12px 18px;display:grid;gap:3px;z-index:2}
 #site-owner .ow-sticker.one{left:0;bottom:60px;transform:rotate(-7deg)}
 #site-owner .ow-sticker.two{right:0;top:75px;transform:rotate(8deg)}
 #site-owner .ow-sticker b{font-size:12px;color:#4a4a47}
@@ -57,7 +57,7 @@
 #site-owner .ow-intro blockquote{font-family:var(--serif);font-size:clamp(23px,3.2vw,36px);font-weight:580;letter-spacing:-.04em;line-height:1.8;color:#4a4a47;margin:13px auto 20px;max-width:830px}
 #site-owner .ow-intro p{font-size:14px;line-height:2;color:#6e6e6a;max-width:700px;margin:0 auto}
 #site-owner .ow-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:46px}
-#site-owner .ow-persona{border:1px solid #e7e7e4;border-radius:24px;padding:42px 40px 36px;background:#fff;overflow:hidden;position:relative;box-shadow:0 14px 43px #4a4a470b}
+#site-owner .ow-persona{border:1px solid #e7e7e4;border-radius:4px;padding:42px 40px 36px;background:#fff;overflow:hidden;position:relative;box-shadow:0 14px 43px #4a4a470b}
 #site-owner .ow-persona:before{content:'';position:absolute;width:170px;height:170px;border-radius:50%;right:-63px;top:-67px;background:#e7e7e4}
 #site-owner .ow-persona.color:before{background:#e7e7e4}
 #site-owner .ow-persona small{font-size:11px;font-weight:850;color:#8f8f8b;letter-spacing:.15em}
@@ -71,25 +71,25 @@
 #site-owner .ow-section-heading{text-align:center;margin-bottom:34px}
 #site-owner .ow-section-heading p{font-size:14px;color:#6e6e6a;margin:0}
 #site-owner .ow-timeline{margin-top:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-#site-owner .ow-time-item{padding:27px 27px 30px;background:#f7f7f5;border-radius:18px;border:1px solid #e7e7e4}
+#site-owner .ow-time-item{padding:27px 27px 30px;background:#f7f7f5;border-radius:4px;border:1px solid #e7e7e4}
 #site-owner .ow-time-item .index{font-family:Georgia,serif;font-style:italic;color:#8f8f8b;font-size:31px}
 #site-owner .ow-time-item h3{font-size:17px;margin:14px 0 6px;letter-spacing:-.04em}
 #site-owner .ow-time-item p{font-size:13px;color:#6e6e6a;line-height:1.95;margin:0}
 #site-owner .ow-cert{background:linear-gradient(145deg,#f7f7f5,#f7f7f5)}
 #site-owner .ow-cert-grid{margin-top:44px;display:grid;grid-template-columns:1fr 1fr;gap:22px}
-#site-owner .ow-cert-card{background:#fff;border:1px solid #e7e7e4;border-radius:21px;padding:32px;box-shadow:0 9px 33px #4a4a470a}
+#site-owner .ow-cert-card{background:#fff;border:1px solid #e7e7e4;border-radius:4px;padding:32px;box-shadow:0 9px 33px #4a4a470a}
 #site-owner .ow-cert-card .mini{font-size:11px;color:#8f8f8b;letter-spacing:.17em;font-weight:850}
 #site-owner .ow-cert-card h3{font-size:21px;margin:9px 0 20px}
 #site-owner .ow-chip-wrap{display:flex;flex-wrap:wrap;gap:9px}
-#site-owner .ow-chip{border-radius:100px;font-size:12px;font-weight:680;padding:8px 13px;background:#f7f7f5;color:#6e6e6a;border:1px solid #e7e7e4}
+#site-owner .ow-chip{border-radius:4px;font-size:12px;font-weight:680;padding:8px 13px;background:#f7f7f5;color:#6e6e6a;border:1px solid #e7e7e4}
 #site-owner .ow-cert-note{margin-top:20px;font-size:11px;color:#8f8f8b;text-align:center}
 #site-owner .ow-values{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:44px}
-#site-owner .ow-value{padding:34px 28px;background:#fff;border:1px solid var(--line);border-radius:20px}
+#site-owner .ow-value{padding:34px 28px;background:#fff;border:1px solid var(--line);border-radius:4px}
 #site-owner .ow-value .num{font-family:Georgia,serif;font-style:italic;font-size:26px;color:#8f8f8b}
 #site-owner .ow-value h3{font-size:18px;margin:15px 0 9px}
 #site-owner .ow-value p{font-size:13px;line-height:2;color:#6e6e6a;margin:0}
 #site-owner .ow-cta-zone{padding:5px 0 90px}
-#site-owner .ow-cta{padding:53px 24px;background:linear-gradient(118deg,#e7e7e4,#e7e7e4);border-radius:25px;text-align:center}
+#site-owner .ow-cta{padding:53px 24px;background:linear-gradient(118deg,#e7e7e4,#e7e7e4);border-radius:4px;text-align:center}
 #site-owner .ow-cta h2{font-size:clamp(25px,3.4vw,36px);letter-spacing:-.06em;margin:9px 0 8px}
 #site-owner .ow-cta p{font-size:14px;color:#6e6e6a;margin-bottom:27px}
 #site-owner .ow-cta-links{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
@@ -124,7 +124,7 @@
 #site-owner .ow-halo{width:275px;height:275px}
 #site-owner .ow-portrait{width:190px;height:275px;border-width:6px}
 #site-owner .ow-portrait-inner svg{width:45px;height:45px}
-#site-owner .ow-sticker{padding:10px 12px;border-radius:11px}
+#site-owner .ow-sticker{padding:10px 12px;border-radius:4px}
 #site-owner .ow-sticker.one{left:7px;bottom:28px}
 #site-owner .ow-sticker.two{right:3px;top:22px}
 #site-owner .ow-sticker b{font-size:10px}
