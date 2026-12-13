@@ -162,19 +162,21 @@
     .btn-stack {
       display: flex;
       flex-direction: column;
-      gap: 9px;
+      gap: 11px;
     }
 
     .link-btn {
       display: flex;
       align-items: center;
       justify-content: space-between;
+      gap: 10px;
       text-decoration: none;
-      padding: 13px 15px;
-      border-radius: 14px;
+      padding: 14px 15px;
+      border-radius: 15px;
       font-size: 14.5px;
-      font-weight: 600;
-      transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+      font-weight: 700;
+      box-shadow: 0 4px 12px rgba(56, 44, 42, 0.08);
+      transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
     }
 
     .link-btn:active {
@@ -182,57 +184,77 @@
     }
 
     .btn-art {
-      background: #FDF8F3;
-      color: var(--text);
-      border: 1px solid #E8D9C8;
+      background: #4E3B37;
+      color: #FFFFFF;
+      border: 1px solid #3D2D2A;
     }
 
     .btn-art:hover {
-      background: #F8EFE5;
+      filter: brightness(1.06);
     }
 
     .btn-color {
-      background: var(--pink-soft);
-      color: #8E2D49;
-      border: 1px solid var(--pink-border);
+      background: #D86C88;
+      color: #FFFFFF;
+      border: 1px solid #C45673;
     }
 
     .btn-color:hover {
-      background: #FAE2E9;
+      filter: brightness(1.05);
     }
 
     .btn-kakao {
-      background: #FFFBE6;
-      color: #4A3B00;
-      border: 1px solid #F2E29B;
+      background: #FEE500;
+      color: #391B1B;
+      border: 1px solid #EBD300;
     }
 
     .btn-kakao:hover {
-      background: #FFF6CC;
+      filter: brightness(0.98);
     }
 
     .btn-left {
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 11px;
     }
 
     .btn-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
       font-size: 18px;
       line-height: 1;
+      flex-shrink: 0;
+      background: rgba(255, 255, 255, 0.22);
+    }
+
+    .btn-kakao .btn-icon {
+      background: rgba(57, 27, 27, 0.08);
     }
 
     .btn-sub {
       display: block;
       font-size: 11.5px;
       font-weight: 400;
-      opacity: 0.78;
-      margin-top: 1px;
+      opacity: 0.88;
+      margin-top: 2px;
     }
 
     .arrow {
-      font-size: 15px;
-      opacity: 0.55;
+      flex-shrink: 0;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 10px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.22);
+    }
+
+    .btn-kakao .arrow {
+      background: rgba(57, 27, 27, 0.1);
     }
 
     /* Reviews Highlight Banner */
@@ -357,7 +379,7 @@
               <span class="btn-sub">아크릴화 · 오일파스텔 · 정규반/원데이</span>
             </span>
           </span>
-          <span class="arrow">→</span>
+          <span class="arrow">예약 →</span>
         </a>
         <a class="link-btn btn-color" href="https://naver.me/G9UE8Q7r" target="_blank" rel="noopener">
           <span class="btn-left">
@@ -367,7 +389,7 @@
               <span class="btn-sub">1:1 · 커플 · 골격 · 얼굴형 맞춤 진단</span>
             </span>
           </span>
-          <span class="arrow">→</span>
+          <span class="arrow">예약 →</span>
         </a>
         <a class="link-btn btn-kakao" href="http://pf.kakao.com/_xmGyRX/chat" target="_blank" rel="noopener">
           <span class="btn-left">
@@ -377,7 +399,7 @@
               <span class="btn-sub">수업 · 일정 · 단체 예약 상담</span>
             </span>
           </span>
-          <span class="arrow">→</span>
+          <span class="arrow">문의 →</span>
         </a>
       </div>
     </section>
@@ -400,7 +422,7 @@
               <span class="btn-sub">아크릴화 · 오일파스텔 · 정규반/원데이</span>
             </span>
           </span>
-          <span class="arrow">→</span>
+          <span class="arrow">예약 →</span>
         </a>
         <a class="link-btn btn-color" href="https://naver.me/IDkj1af2" target="_blank" rel="noopener">
           <span class="btn-left">
@@ -410,7 +432,7 @@
               <span class="btn-sub">1:1 · 커플 · 골격 · 얼굴형 맞춤 진단</span>
             </span>
           </span>
-          <span class="arrow">→</span>
+          <span class="arrow">예약 →</span>
         </a>
         <a class="link-btn btn-kakao" href="http://pf.kakao.com/_zxcAsxj/chat" target="_blank" rel="noopener">
           <span class="btn-left">
@@ -420,7 +442,7 @@
               <span class="btn-sub">수업 · 일정 · 주차 안내</span>
             </span>
           </span>
-          <span class="arrow">→</span>
+          <span class="arrow">문의 →</span>
         </a>
       </div>
     </section>
