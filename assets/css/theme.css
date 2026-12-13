@@ -211,7 +211,7 @@ header a:focus-visible,footer a:focus-visible{outline:2px solid var(--gg-ink);ou
 }
 @font-face{
   font-family:'GG Serif';
-  src:url('/assets/fonts/gg-serif.woff2') format('woff2-variations');
+  src:url('/assets/fonts/gg-serif.woff2') format('woff2') tech(variations);
   font-style:normal;font-weight:400 700;font-display:swap;
 }
 #site-home,#site-art,#site-color,#site-owner,.site-location,.site-reviews,#site-booking{
