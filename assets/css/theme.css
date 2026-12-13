@@ -209,6 +209,15 @@ header a:focus-visible,footer a:focus-visible{outline:2px solid var(--gg-ink);ou
   src:url('/assets/fonts/gg-wordmark.woff2') format('woff2');
   font-style:normal;font-weight:600;font-display:swap;
 }
+@font-face{
+  font-family:'GG Serif';
+  src:url('/assets/fonts/gg-serif.woff2') format('woff2-variations');
+  font-style:normal;font-weight:400 700;font-display:swap;
+}
+#site-home,#site-art,#site-color,#site-owner,.site-location,.site-reviews,#site-booking{
+  --serif:'GG Serif','Noto Serif KR','Nanum Myeongjo',Batang,'바탕',Georgia,serif;
+  --gg-serif:'GG Serif','Noto Serif KR','Nanum Myeongjo',Batang,'바탕',Georgia,serif;
+}
 .gg-brand-text{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;min-width:0;line-height:1;letter-spacing:0}
 .gg-brand-text>.brand-name,.gg-brand-text>.name,.gg-brand-text>strong,
 #site-home .gg-brand-text>.brand-name,#site-art .gg-brand-text>.name,
@@ -300,4 +309,14 @@ body{word-break:keep-all;overflow-wrap:break-word}
   
   #site-color .shell{width:calc(100% - 36px)}
   .site-reviews .rg-shell{width:calc(100% - 36px)}
+}
+@media (max-width:750px){
+  
+  #site-art .float-cta{display:none!important}
+  
+  #site-art .hero-copy h1{font-size:34px;line-height:1.34}
+}
+@media (max-width:560px){
+  
+  #site-color .hero-copy h1{font-size:33px;line-height:1.36}
 }
