@@ -1,0 +1,67 @@
+(function () {
+  'use strict';
+  var data = window.ggData();
+  var $ = function (id) { return document.getElementById(id); };
+  window.ggMenu($('menuTrigger'), $('mobileMenu'), 'show', true);
+
+  var seasons = {
+    spring: { name: 'WARM & BRIGHT · SPRING', desc: '맑고 생기 있는 웜톤 컬러 예시', c: ['#f5ae94', '#f5d6a1', '#b6d99c', '#9cc9c1', '#f29cb0'], num: '01' },
+    summer: { name: 'SOFT & LIGHT · SUMMER', desc: '맑고 부드러운 쿨톤 컬러 예시', c: ['#eebfd6', '#c7b7e5', '#a8c5d9', '#c5d9d4', '#e3c6dc'], num: '02' },
+    autumn: { name: 'WARM & DEEP · AUTUMN', desc: '차분하고 깊이 있는 웜톤 컬러 예시', c: ['#a96b5b', '#c59b63', '#868755', '#8f7069', '#c37c6b'], num: '03' },
+    winter: { name: 'COOL & CLEAR · WINTER', desc: '선명하고 대비가 있는 쿨톤 컬러 예시', c: ['#e65d92', '#493a83', '#4065af', '#b6c4cc', '#552c57'], num: '04' }
+  };
+  document.querySelectorAll('[data-season]').forEach(function (b) {
+    if (!b.hasAttribute('aria-pressed')) b.setAttribute('aria-pressed', 'false');
+    b.addEventListener('click', function () {
+      var v = seasons[b.dataset.season];
+      document.querySelectorAll('[data-season]').forEach(function (x) { var on = x === b; x.classList.toggle('selected', on); x.setAttribute('aria-pressed', String(on)); });
+      $('paletteSwatches').querySelectorAll('div').forEach(function (x, i) { x.style.background = v.c[i]; });
+      $('paletteName').textContent = v.name; $('paletteDesc').textContent = v.desc;
+      document.querySelector('.palette-title span:last-child').textContent = v.num + ' / 04';
+    });
+  });
+
+  var KEY = { '죽전점': 'jukjeon', '야탑점': 'yatap' };
+  function setPlace(place) {
+    var b = KEY[place], info = data.branches[b]; if (!info) return;
+    $('branchVisual').dataset.place = place;
+    $('branchLabel').textContent = info.eyebrow;
+    $('branchName').textContent = info.title;
+    $('branchDescription').textContent = info.desc;
+    $('branchPills').replaceChildren.apply($('branchPills'), info.points.map(function (label) { var s = document.createElement('span'); s.textContent = label; return s; }));
+    $('branchCta').href = '/reservation/?service=color&branch=' + b + '#gg7-booking-form';
+    $('branchSmall').textContent = info.address || '※ 주소·주차 안내는 지점 상세 페이지에서 확인해 주세요.';
+    document.querySelectorAll('[data-place]:not(#branchVisual)').forEach(function (x) { var on = x.dataset.place === place; x.classList.toggle('active', on); x.setAttribute('aria-pressed', String(on)); });
+  }
+  document.querySelectorAll('button[data-place]').forEach(function (b) { b.addEventListener('click', function () { setPlace(b.dataset.place); }); });
+
+  var modal = window.ggModal($('modal'), $('closeDialog'), 'show');
+  var tiers = {}; (data.tiers || []).forEach(function (t) { tiers[t.id] = t; });
+  document.querySelectorAll('[data-program-detail]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var t = tiers[b.dataset.programDetail]; if (!t) return;
+      $('modalEyebrow').textContent = 'PROGRAM DETAILS';
+      $('modalTitle').textContent = t.label;
+      $('modalIntro').textContent = '그림꽃집 퍼스널컬러 프로그램 소개';
+      var holder = $('detailBody'); holder.replaceChildren();
+      var ul = document.createElement('ul'); ul.className = 'detail-list';
+      var items = (t.details || []).slice();
+      var meta = [t.duration, t.price ? t.price + ' (' + t.priceUnit + ')' : ''].filter(Boolean).join(' · ');
+      items.push(meta || '가격·소요 시간은 예약 채널 또는 카카오톡 상담으로 안내해 드려요.');
+      items.forEach(function (s) { var li = document.createElement('li'); li.textContent = s; ul.appendChild(li); });
+      holder.appendChild(ul);
+      var a = document.createElement('a'); a.className = 'btn primary'; a.textContent = '이 진단 예약 안내 보기 ↗';
+      a.href = '/reservation/?service=color&program=' + t.id + '#gg7-booking-form';
+      holder.appendChild(a);
+      modal.open();
+    });
+  });
+
+  document.querySelectorAll('[data-review-branch]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var place = b.dataset.reviewBranch;
+      document.querySelectorAll('[data-review-branch]').forEach(function (x) { var on = x === b; x.classList.toggle('selected', on); x.setAttribute('aria-pressed', String(on)); });
+      document.querySelectorAll('[data-review-place]').forEach(function (item) { item.hidden = place !== '전체' && item.dataset.reviewPlace !== place; });
+    });
+  });
+})();

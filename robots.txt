@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /wp-admin/
+
+Sitemap: https://gleam-zip.github.io/sitemap.xml

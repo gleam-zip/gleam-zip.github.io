@@ -1,0 +1,42 @@
+# 그림꽃집 정적 사이트용 Apache 설정 (국내 웹호스팅 대부분에서 사용 가능)
+# 기존 WordPress가 같은 폴더에 있으면 이 파일로 덮어쓰지 말고 DEPLOYMENT_RUNBOOK.md 절차를 따르세요.
+Options -Indexes
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+AddDefaultCharset utf-8
+AddType image/svg+xml .svg
+AddType image/webp .webp
+AddType image/avif .avif
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  # HTTPS 강제 (인증서 설치 후 주석 해제)
+  # RewriteCond %{HTTPS} off
+  # RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+  # /art → /art/ 처럼 끝 슬래시 표준화
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteCond %{REQUEST_URI} !/$
+  RewriteRule ^(.*)$ /$1/ [L,R=301]
+</IfModule>
+
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+  Header always set Content-Security-Policy "default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; frame-ancestors 'self'; base-uri 'self'; form-action 'self'"
+  <FilesMatch "\.(css|js|svg|webp|avif|jpg|jpeg|png)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+  # 공개 사진(/media/)은 게시 동의 철회 시 즉시 사라져야 하므로 매번 재확인(no-cache, ETag)
+  <If "%{REQUEST_URI} =~ m#^/media/#">
+    Header set Cache-Control "public, no-cache"
+  </If>
+  <FilesMatch "\.(html|json|xml|txt)$">
+    Header set Cache-Control "public, no-cache"
+  </FilesMatch>
+</IfModule>
+
+<FilesMatch "^(build-report.*\.json|\.env.*)$">
+  Require all denied
+</FilesMatch>
