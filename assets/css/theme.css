@@ -323,3 +323,15 @@ body{word-break:keep-all;overflow-wrap:break-word}
 #site-home .hero-copy h1,#site-art .hero-copy h1,#site-color .hero-copy h1,
 #site-owner .ow-hero h1,.site-location .lb-display,.site-reviews .rg-hero h1,
 #site-booking .gg7-hero h1{font-weight:600}
+@media (max-width:720px){
+  
+  #site-home .intro-mini{flex-direction:column;gap:5px;padding:26px 0 30px;font-size:11.5px}
+  #site-home .intro-mini span+span{border-left:0;padding-left:0}
+  
+  #site-art .tabbar{flex-wrap:wrap;justify-content:center;overflow:visible;gap:4px;padding:8px}
+  #site-art .tabbar a{padding:8px 11px;font-size:11.5px}
+  #site-color .anchor-nav{flex-wrap:wrap;justify-content:center;overflow:visible;gap:4px}
+  #site-color .anchor-nav a{font-size:11px;padding:8px 10px}
+  
+  #site-color .hero-foot{font-size:9px;letter-spacing:.16em}
+}
