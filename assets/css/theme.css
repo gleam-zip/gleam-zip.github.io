@@ -320,3 +320,6 @@ body{word-break:keep-all;overflow-wrap:break-word}
   
   #site-color .hero-copy h1{font-size:33px;line-height:1.36}
 }
+#site-home .hero-copy h1,#site-art .hero-copy h1,#site-color .hero-copy h1,
+#site-owner .ow-hero h1,.site-location .lb-display,.site-reviews .rg-hero h1,
+#site-booking .gg7-hero h1{font-weight:600}
