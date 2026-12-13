@@ -9,7 +9,8 @@
 #site-booking .gg7-nav{height:74px;position:sticky;top:0;z-index:60;background:rgba(255,255,255,.95);border-bottom:1px solid var(--gg-line);backdrop-filter:blur(16px)}
 #site-booking .gg7-navrow{height:100%;display:flex;align-items:center;justify-content:space-between;gap:16px}
 #site-booking .gg7-brand{display:flex;align-items:center;gap:10px;font-size:21px;letter-spacing:-.06em;font-weight:800;white-space:nowrap}
-#site-booking .gg7-brandmark{width:36px;height:36px;display:grid;place-items:center;border-radius:50%;background:#eee3f5;color:#805eab;font-size:20px}
+#site-booking .gg7-brandmark{width:36px;height:36px;display:grid;place-items:center;border-radius:50%;background:#eee3f5;color:#805eab;font-size:20px;overflow:hidden;flex:none}
+#site-booking .gg7-brandmark img{width:25px;height:auto;display:block}
 #site-booking .gg7-links{display:flex;align-items:center;gap:23px;font-size:13px;font-weight:650;color:#5b5260}
 #site-booking .gg7-links a:hover{color:var(--gg-purple)}
 #site-booking .gg7-badge{display:inline-flex;align-items:center;gap:6px;border-radius:99px;background:#f3ebf9;color:#76509c;padding:6px 12px;font-size:11px;font-weight:800;letter-spacing:.02em}

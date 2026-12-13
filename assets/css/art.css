@@ -27,7 +27,7 @@
 #site-art .top{height:73px;background:rgba(255,255,255,.95);border-bottom:1px solid #f1ecf3;backdrop-filter:blur(12px);position:sticky;top:0;z-index:30}
 #site-art .top-inner{height:100%;display:flex;align-items:center;justify-content:space-between;gap:18px}
 #site-art .brand{display:flex;align-items:center;gap:10px}
-#site-art .mark{width:31px;height:37px}
+#site-art .mark{width:31px;height:auto}
 #site-art .brand .name{font-size:22px;line-height:1.3;font-weight:800;letter-spacing:-.07em}
 #site-art .brand .desc{font-size:9px;letter-spacing:.14em;color:#9277a9;line-height:1.15}
 #site-art .nav{display:flex;align-items:center;gap:24px}
@@ -305,3 +305,8 @@
 #site-art .fineprint a{text-decoration:underline;text-underline-offset:3px}
 #site-art #infoBody .btn{margin-top:14px}
 #site-art .program-detail{padding-top:12px;padding-bottom:12px;margin-top:-12px;margin-bottom:-12px}
+#site-art .gg-hero-photo{position:absolute;top:30px;bottom:30px;left:0;right:30px;margin:0;border-radius:230px 230px 22px 22px;overflow:hidden;box-shadow:0 30px 70px rgba(75,49,78,.18);background:#f6ecf2}
+#site-art .gg-hero-photo img{width:100%;height:100%;object-fit:cover}
+#site-art .hero-paper,#site-art .sticker{z-index:3}
+#site-art .art-thumb img{width:100%;height:100%;object-fit:cover}
+#site-art .branch-view img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}

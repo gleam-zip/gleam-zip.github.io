@@ -25,3 +25,5 @@ body{margin:0}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 #gg7-floating{transition:opacity .2s}
 #gg7-floating.gg-tucked{opacity:0;pointer-events:none}
+img.gg-logo-img{display:block}
+img.gg-photo{display:block;max-width:100%}

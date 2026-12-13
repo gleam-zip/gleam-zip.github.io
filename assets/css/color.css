@@ -29,7 +29,7 @@
 #site-color .top{height:73px;position:sticky;top:0;background:rgba(255,255,255,.95);border-bottom:1px solid #f0eaf2;backdrop-filter:blur(16px);z-index:60}
 #site-color .top-inner{height:100%;display:flex;align-items:center;justify-content:space-between;gap:18px}
 #site-color .brand{display:flex;gap:10px;align-items:center}
-#site-color .brand svg{width:31px;height:38px;flex:none}
+#site-color .brand svg,#site-color .brand img.gg-logo-img{width:31px;height:auto;flex:none}
 #site-color .brand-name{font-size:22px;font-weight:800;letter-spacing:-.07em;line-height:1.25}
 #site-color .brand-caption{font-size:9px;letter-spacing:.13em;color:#947aa8}
 #site-color .nav{display:flex;align-items:center;gap:24px}
@@ -332,3 +332,7 @@
 #site-color #detailBody .btn{margin-top:14px;display:inline-flex}
 #site-color .program .view{padding-top:12px;padding-bottom:12px;margin-top:5px;margin-bottom:-12px}
 @media (max-width:540px){#site-color .program .view{margin-top:0}}
+#site-color .gg-color-photo{position:absolute;top:30px;bottom:30px;left:6px;right:26px;margin:0;border-radius:240px 240px 22px 22px;overflow:hidden;box-shadow:0 30px 70px rgba(88,59,94,.18);background:#f6ecf2}
+#site-color .gg-color-photo img{width:100%;height:100%;object-fit:cover}
+#site-color .visual-sticker{z-index:3}
+#site-color .report-illustration img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}

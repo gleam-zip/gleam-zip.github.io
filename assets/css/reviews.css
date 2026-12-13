@@ -11,7 +11,7 @@
 .site-reviews .rg-header{height:76px;display:flex;align-items:center;position:sticky;top:0;z-index:70;background:#fffffff5;border-bottom:1px solid #f1e9f1;backdrop-filter:blur(18px)}
 .site-reviews .rg-headrow{display:flex;align-items:center;justify-content:space-between;gap:14px}
 .site-reviews .rg-brand{display:flex;align-items:center;gap:9px;min-width:0}
-.site-reviews .rg-logo{width:31px;height:34px;flex:none}
+.site-reviews .rg-logo{width:31px;height:auto;flex:none}
 .site-reviews .rg-brandname{display:flex;flex-direction:column;line-height:1.25}
 .site-reviews .rg-brandname strong{font-size:21px;letter-spacing:-.075em}
 .site-reviews .rg-brandname small{font-size:9px;letter-spacing:.12em;color:#a487b0}

@@ -19,6 +19,8 @@
     var prog = $('branchProgram'); prog.textContent = programText(b); prog.appendChild(document.createElement('br')); prog.appendChild(document.createTextNode('지점별 운영 여부·일정은 예약 전 확인'));
     $('branchVisit').textContent = x.address ? x.address : '예약 후 방문 · 위치·주차는 지점 상세 페이지에서 안내';
     $('branchCta').href = '/reservation/?service=art&branch=' + b + '#gg7-booking-form';
+    var ph = $('branchPhoto');
+    if (ph && x.photo) { ph.src = x.photo; if (x.photoAlt) ph.alt = x.photoAlt; }
     document.querySelectorAll('[data-branch-tab]').forEach(function (btn) {
       var on = KEY[btn.dataset.branchTab] === b;
       btn.classList.toggle('active', on); btn.setAttribute('aria-pressed', String(on));

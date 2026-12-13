@@ -10,7 +10,7 @@
 #site-owner .ow-brand{display:flex;gap:10px;align-items:center;min-width:0}
 #site-owner .ow-brand strong{font-size:22px;letter-spacing:-.07em;line-height:1.15}
 #site-owner .ow-brand small{display:block;color:#987fb0;font-size:9px;letter-spacing:.1em;margin-top:2px}
-#site-owner .ow-mark{width:30px;height:39px;flex:none}
+#site-owner .ow-mark{width:30px;height:auto;flex:none}
 #site-owner .ow-nav{display:flex;gap:27px;align-items:center}
 #site-owner .ow-nav a{font-size:13px;font-weight:720;color:#625a67;white-space:nowrap}
 #site-owner .ow-nav a[aria-current=page],#site-owner .ow-nav a:hover{color:var(--deep)}
