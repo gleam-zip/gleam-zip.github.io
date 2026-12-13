@@ -342,3 +342,13 @@ body{word-break:keep-all;overflow-wrap:break-word}
 }
 h1,h2,h3,.title,.lb-h2,.lb-display{font-weight:500!important}
 h1{font-weight:600!important}
+@media (max-width:920px){
+  
+  #site-home .hero-art{transform:none}
+}
+@media (max-width:820px){
+  
+  #gg7-floating{display:none!important}
+  #site-art .float-cta{display:none!important}
+  #site-color .float-reserve{display:none}
+}
