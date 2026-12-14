@@ -28,7 +28,7 @@
 #site-owner .ow-btn.ghost{border:1px solid #d8d8d5;background:#fff;color:#4a4a47}
 #site-owner .ow-hero{padding:66px 0 55px;overflow:hidden;background:radial-gradient(circle at 90% 12%,#e7e7e4 0,transparent 40%),linear-gradient(132deg,#f7f7f5,#f7f7f5)}
 #site-owner .ow-hero-inner{display:grid;grid-template-columns:1.03fr .97fr;align-items:center;gap:60px}
-#site-owner .ow-hero h1{font-size:clamp(38px,5.2vw,64px);letter-spacing:-.085em;line-height:1.38;font-weight:730;margin:22px 0 26px}
+#site-owner .ow-hero h1{font-size:clamp(38px,4.5vw,56px);letter-spacing:-.085em;line-height:1.38;font-weight:730;margin:22px 0 26px}
 #site-owner .ow-hero h1 em{font-family:var(--serif);font-style:normal;font-weight:600;color:#8f8f8b;letter-spacing:-.055em}
 #site-owner .ow-hero p{font-size:15px;color:#6e6e6a;line-height:2;max-width:475px}
 #site-owner .ow-badges{margin-top:26px;display:flex;flex-wrap:wrap;gap:9px}
