@@ -35,7 +35,7 @@
     var cta = $('branchCta');
     var bookUrl = colorBookingUrl(b);
     if (bookUrl) { cta.href = bookUrl; cta.target = '_blank'; cta.rel = 'noopener noreferrer'; cta.textContent = KO[b] + ' 네이버 예약하기 ↗'; }
-    else { cta.href = '/reservation/?service=color&branch=' + b + '#gg7-booking-form'; cta.removeAttribute('target'); cta.removeAttribute('rel'); cta.textContent = '선택한 지점 예약 안내 ↗'; }
+    else { cta.href = '/reservation/'; cta.removeAttribute('target'); cta.removeAttribute('rel'); cta.textContent = '선택한 지점 예약 안내 ↗'; }
     var photo = COLOR_PHOTO[b];
     if (photo) { $('branchPhoto').src = photo.src; $('branchPhoto').alt = photo.alt; }
     $('branchSmall').textContent = info.address || '※ 주소·주차 안내는 지점 상세 페이지에서 확인해 주세요.';
@@ -75,7 +75,7 @@
         var url = colorBookingUrl(b);
         var a = document.createElement('a'); a.className = 'btn primary';
         if (url) { a.href = url; a.target = '_blank'; a.rel = 'noopener noreferrer'; a.textContent = KO[b] + ' 네이버 예약 ↗'; }
-        else { a.href = '/reservation/?service=color&branch=' + b + '#gg7-booking-form'; a.textContent = KO[b] + ' 예약 문의 ↗'; }
+        else { a.href = '/reservation/'; a.textContent = KO[b] + ' 예약 문의 ↗'; }
         bookWrap.appendChild(a);
       });
       holder.appendChild(bookWrap);

@@ -51,7 +51,9 @@
 #site-color .hero-copy>p{font-size:16px;color:#6e6e6a;line-height:2.05;margin:0 0 30px;max-width:390px}
 #site-color .hero-actions{display:flex;gap:11px;flex-wrap:wrap}
 #site-color .hero-foot{font-size:10px;color:#8f8f8b;letter-spacing:.18em;margin-top:34px}
-#site-color .hero-visual{height:585px;position:relative;overflow:hidden}
+#site-color .hero-visual{position:relative;overflow:hidden;background:#f7f7f5}
+#site-color .hero-visual .gg-color-photo,#site-color .hero-visual figure{height:auto;margin:0;width:100%}
+#site-color .hero-visual img.gg-photo{display:block;width:100%;height:auto;object-fit:contain}
 #site-color .hero-aura{position:absolute;width:470px;height:470px;background:#e7e7e4;border-radius:50%;right:-26px;top:50px;filter:drop-shadow(0 8px 36px #d8d8d544)}
 #site-color .hero-aura:after{content:"";position:absolute;inset:46px;border:1px solid #ffffff80;border-radius:50%}
 #site-color .fan-wrap{position:absolute;width:350px;height:400px;left:calc(50% - 175px);top:83px;transform:rotate(-7deg);filter:drop-shadow(0 16px 25px rgba(44,44,42,.16))}
@@ -92,6 +94,7 @@
 #site-color .program-art.two{background:linear-gradient(155deg,#d8d8d5,#f7f7f5)}
 #site-color .program-art.three{background:linear-gradient(155deg,#e7e7e4,#e7e7e4)}
 #site-color .program-art{background:#efefec}
+#site-color .program-art img.gg-photo{display:block;width:100%;height:100%;object-fit:cover}
 #site-color .program.wide{grid-column:1/-1;grid-template-columns:32% 68%}
 #site-color .program.wide .program-art{min-height:300px}
 #site-color .program.wide .program-copy{padding:33px 36px 31px}
@@ -252,7 +255,7 @@
 #site-color .hero-panel{grid-template-columns:1fr}
 #site-color .hero-copy{padding:50px 37px 0}
 #site-color .hero-copy h1{font-size:45px}
-#site-color .hero-visual{height:405px}
+#site-color .hero-visual{height:auto}
 #site-color .hero-aura{right:calc(50% - 235px);top:18px}
 #site-color .fan-wrap{top:26px}
 #site-color .visual-sticker{right:17%;bottom:27px}
@@ -264,7 +267,7 @@
 #site-color .program{grid-template-columns:1fr}
 #site-color .program.wide{grid-column:auto;grid-template-columns:1fr}
 #site-color .program.wide .program-copy{padding:23px}
-#site-color .program-art{min-height:190px}
+#site-color .program-art{min-height:0;aspect-ratio:16/10;width:100%}
 #site-color .program-copy{padding:23px}
 #site-color .process-grid{grid-template-columns:repeat(2,1fr)}
 #site-color .palette-layout{grid-template-columns:1fr;gap:25px}
@@ -284,12 +287,12 @@
 #site-color .section{padding:68px 0}
 #site-color .breadcrumb{margin:19px 0 15px}
 #site-color .hero-panel{border-radius:4px}
-#site-color .hero-copy{padding:39px 25px 0}
+#site-color .hero-copy{padding:52px 25px 0}
 #site-color .hero-copy h1{font-size:38px;line-height:1.42;margin:14px 0 16px}
 #site-color .hero-copy>p{font-size:14px;line-height:1.95;margin-bottom:23px}
 #site-color .hero-actions .btn{padding:12px 16px;font-size:12px}
 #site-color .hero-foot{margin-top:21px}
-#site-color .hero-visual{height:345px}
+#site-color .hero-visual{height:auto}
 #site-color .hero-aura{width:345px;height:345px;right:calc(50% - 174px);top:8px}
 #site-color .fan-wrap{transform:scale(.78) rotate(-7deg);transform-origin:top center;left:calc(50% - 175px);top:22px}
 #site-color .visual-sticker{padding:12px 14px;right:11px;bottom:18px}
@@ -305,12 +308,11 @@
 #site-color .philosophy p{font-size:13px}
 #site-color .section-head h2,#site-color .palette-text h2,#site-color .report-copy h2,#site-color .reviews-intro h2{font-size:30px}
 #site-color .program-grid{grid-template-columns:1fr;gap:15px}
-#site-color .program{grid-template-columns:37% 63%;min-height:210px;border-radius:4px}
-#site-color .program.wide{grid-column:auto;grid-template-columns:37% 63%}
+#site-color .program{grid-template-columns:1fr;min-height:0;border-radius:4px}
+#site-color .program.wide{grid-column:auto;grid-template-columns:1fr}
 #site-color .program.wide .program-copy{padding:19px 17px}
 #site-color .program.wide .program-copy h3{font-size:19px}
-#site-color .program.wide .program-art{min-height:215px}
-#site-color .program-art{min-height:215px}
+#site-color .program.wide .program-art,#site-color .program-art{min-height:0;aspect-ratio:4/3;width:100%}
 #site-color .color-chipbook{width:82px;height:133px;padding:8px;gap:2px}
 #site-color .program-art.three .color-chipbook,#site-color .program-art.four .color-chipbook{width:90px;height:135px}
 #site-color .program-copy{padding:19px 17px}

@@ -132,6 +132,13 @@
 #site-booking .gg9-routebody{gap:4px}
 #site-booking .gg9-routeaction{margin-top:3px}
 }
+#site-booking .gg9-routes.is-four{grid-template-columns:repeat(2,minmax(0,1fr))}
+#site-booking .gg9-routes.is-four .gg9-routecard{min-height:150px;align-items:center;text-decoration:none}
+#site-booking .gg9-routes.is-four .gg9-routename{font-size:19px}
+#site-booking .gg9-routes .gg9-routecard{text-decoration:none}
+@media(max-width:750px){
+#site-booking .gg9-routes.is-four{grid-template-columns:1fr}
+}
 #site-booking .gg7-notice.gg-notice-on{display:block}
 #site-booking .gg7-qa p a,#site-booking .gg-legal a{text-decoration:underline;text-underline-offset:3px;color:var(--gg-purple)}
 #site-booking.gg-legal .gg-legal-hero{padding:64px 0 54px}

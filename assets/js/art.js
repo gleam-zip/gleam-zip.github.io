@@ -23,7 +23,7 @@
     var cta = $('branchCta');
     var bookUrl = bookingUrl('adult', b) || bookingUrl('oneday', b);
     if (bookUrl) { cta.href = bookUrl; cta.target = '_blank'; cta.rel = 'noopener noreferrer'; cta.textContent = KO[b] + ' 네이버 예약하기 ↗'; }
-    else { cta.href = '/reservation/?service=art&branch=' + b + '#gg7-booking-form'; cta.removeAttribute('target'); cta.removeAttribute('rel'); cta.textContent = '이 지점 수업 문의하기 ↗'; }
+    else { cta.href = '/reservation/'; cta.removeAttribute('target'); cta.removeAttribute('rel'); cta.textContent = '이 지점 수업 문의하기 ↗'; }
     var ph = $('branchPhoto');
     if (ph && x.photo) { ph.src = x.photo; if (x.photoAlt) ph.alt = x.photoAlt; }
     document.querySelectorAll('[data-branch-tab]').forEach(function (btn) {
@@ -50,7 +50,7 @@
       var url = bookingUrl(key, b);
       var a = document.createElement('a'); a.className = 'btn primary';
       if (url) { a.href = url; a.target = '_blank'; a.rel = 'noopener noreferrer'; a.textContent = KO[b] + ' 네이버 예약 ↗'; }
-      else { a.href = '/reservation/?service=art&branch=' + b + '#gg7-booking-form'; a.textContent = KO[b] + ' 예약 문의 ↗'; }
+      else { a.href = '/reservation/'; a.textContent = KO[b] + ' 예약 문의 ↗'; }
       bookWrap.appendChild(a);
     });
     holder.appendChild(bookWrap);
