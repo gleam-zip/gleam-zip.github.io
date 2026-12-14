@@ -98,6 +98,9 @@
 #site-color .program.wide .program-copy h3{font-size:25px}
 #site-color .program.wide .program-copy p{max-width:640px}
 #site-color .process-note{margin:26px auto 0;max-width:760px;text-align:center;font-size:12.5px;color:#6e6e6a;line-height:1.95}
+#site-color .gg-color-links{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:24px}
+#site-color .gg-color-links a{border:1px solid #d8d8d5;border-radius:4px;padding:10px 19px;background:#fff;color:#6e6e6a;font-size:13px;font-weight:750;text-decoration:none}
+#site-color .gg-color-links a:hover{color:#181818;border-color:#b9b9b5}
 #site-color .director-note{padding:0 0 104px}
 #site-color .director-note-box{border:1px solid #e7e7e4;background:linear-gradient(140deg,#f7f7f5,#ffffff);border-radius:4px;padding:38px 42px}
 #site-color .director-note-box h2{font-size:clamp(22px,2.4vw,27px);letter-spacing:-.06em;line-height:1.45;margin:10px 0 12px}
