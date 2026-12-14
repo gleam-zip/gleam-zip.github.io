@@ -42,6 +42,7 @@
     document.querySelectorAll('[data-place]:not(#branchVisual)').forEach(function (x) { var on = x.dataset.place === place; x.classList.toggle('active', on); x.setAttribute('aria-pressed', String(on)); });
   }
   document.querySelectorAll('button[data-place]').forEach(function (b) { b.addEventListener('click', function () { setPlace(b.dataset.place); }); });
+  setPlace('죽전점');
 
   var modal = window.ggModal($('modal'), $('closeDialog'), 'show');
   var tiers = {}; (data.tiers || []).forEach(function (t) { tiers[t.id] = t; });
