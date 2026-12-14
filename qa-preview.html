@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>layout check</title>
+<style>html,body{margin:0;padding:0;background:#e9e9e6}iframe{display:block;border:0;background:#fff}</style>
+</head><body>
+<script>
+var q = new URLSearchParams(location.search);
+var p = q.get('p') || '/';
+var w = parseInt(q.get('w') || '390', 10);
+var h = parseInt(q.get('h') || '3000', 10);
+var f = document.createElement('iframe');
+f.id = 'frame'; f.src = p; f.width = w; f.height = h;
+document.body.appendChild(f);
+</script>
+</body></html>
