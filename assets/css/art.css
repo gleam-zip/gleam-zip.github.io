@@ -43,13 +43,13 @@
 #site-art .breadcrumb{margin:27px 0 20px;color:#8f8f8b;font-size:12px;font-weight:650}
 #site-art .breadcrumb span{margin:0 9px;color:#bebeba}
 #site-art .hero{padding-bottom:25px}
-#site-art .hero-panel{background:radial-gradient(circle at 78% 11%,#e7e7e4 0,transparent 42%),linear-gradient(120deg,#f7f7f5 0%,#f7f7f5 100%);min-height:592px;border-radius:4px;overflow:hidden;display:grid;grid-template-columns:.98fr 1.02fr;align-items:center;position:relative}
-#site-art .hero-copy{z-index:2;padding:60px 0 65px 72px}
-#site-art .hero-copy h1{font-size:clamp(39px,4.3vw,59px);line-height:1.37;letter-spacing:-.085em;margin:20px 0 19px;font-weight:740}
+#site-art .hero-panel{background:radial-gradient(circle at 78% 11%,#e7e7e4 0,transparent 42%),linear-gradient(120deg,#f7f7f5 0%,#f7f7f5 100%);min-height:520px;border-radius:4px;overflow:hidden;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;position:relative}
+#site-art .hero-copy{z-index:2;padding:50px 20px 50px 60px}
+#site-art .hero-copy h1{font-size:clamp(32px,3.5vw,46px);line-height:1.35;letter-spacing:-.06em;margin:18px 0 18px;font-weight:600}
 #site-art .hero-copy h1 em{color:#6e6e6a;font-style:normal}
-#site-art .hero-copy p{font-size:16px;line-height:2.05;color:#6e6e6a;margin:0 0 29px}
-#site-art .hero-copy .small{margin-top:35px;color:#8f8f8b;letter-spacing:.16em;font-size:10px}
-#site-art .hero-visual{height:592px;position:relative;overflow:hidden}
+#site-art .hero-copy p{font-size:15px;line-height:1.95;color:#6e6e6a;margin:0 0 26px}
+#site-art .hero-copy .small{margin-top:28px;color:#8f8f8b;letter-spacing:.16em;font-size:10px}
+#site-art .hero-visual{height:auto;min-height:520px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:36px 48px 36px 20px}
 #site-art .hero-blob{position:absolute;width:480px;height:480px;background:#e7e7e4;border-radius:50%;right:-20px;top:57px}
 #site-art .hero-splatter{position:absolute;border-radius:50%;background:#bebeba;opacity:.7}
 #site-art .hero-splatter.a{width:13px;height:13px;left:8%;top:24%}
@@ -305,8 +305,8 @@
 #site-art .fineprint a{text-decoration:underline;text-underline-offset:3px}
 #site-art #infoBody .btn{margin-top:14px}
 #site-art .program-detail{padding-top:12px;padding-bottom:12px;margin-top:-12px;margin-bottom:-12px}
-#site-art .gg-hero-photo{position:absolute;top:30px;bottom:30px;left:0;right:30px;margin:0;border-radius:4px 4px 4px 4px;overflow:hidden;box-shadow:0 30px 70px rgba(44,44,42,.18);background:#e7e7e4}
-#site-art .gg-hero-photo img{width:100%;height:100%;object-fit:cover}
+#site-art .gg-hero-photo{position:relative;width:100%;max-width:440px;aspect-ratio:1080/771;margin:0 auto;border-radius:4px;overflow:hidden;box-shadow:0 12px 32px rgba(44,44,42,.08);background:#e7e7e4;border:1px solid var(--gg-line)}
+#site-art .gg-hero-photo img{width:100%;height:100%;object-fit:cover;display:block}
 #site-art .hero-paper,#site-art .sticker{z-index:3}
 #site-art .art-thumb img{width:100%;height:100%;object-fit:cover}
 #site-art .branch-view img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
