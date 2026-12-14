@@ -70,7 +70,7 @@
 #site-owner .ow-persona li:before{content:'✦';color:#8f8f8b;font-size:10px;line-height:2.2}
 #site-owner .ow-section-heading{text-align:center;margin-bottom:34px}
 #site-owner .ow-section-heading p{font-size:14px;color:#6e6e6a;margin:0}
-#site-owner .ow-timeline{margin-top:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+#site-owner .ow-timeline{margin-top:40px;display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
 #site-owner .ow-time-item{padding:27px 27px 30px;background:#f7f7f5;border-radius:4px;border:1px solid #e7e7e4}
 #site-owner .ow-time-item .index{font-family:Georgia,serif;font-style:italic;color:#8f8f8b;font-size:31px}
 #site-owner .ow-time-item h3{font-size:17px;margin:14px 0 6px;letter-spacing:-.04em}
