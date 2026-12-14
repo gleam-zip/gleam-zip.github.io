@@ -313,8 +313,10 @@
 #site-color .program-copy{padding:19px 17px}
 #site-color .program-copy h3{font-size:19px}
 #site-color .program-copy p{font-size:12px;line-height:1.65}
-#site-color .price-row{margin:9px 0}
+#site-color .price-row{margin:9px 0;display:flex;flex-wrap:wrap;gap:2px 8px}
 #site-color .price-row strong{font-size:17px}
+#site-color .price-row .gg-price-ask{font-size:15.5px}
+#site-color .price-row small{flex-basis:100%}
 #site-color .program-copy .view{font-size:12px;margin-top:12px}
 #site-color .program-copy .pill{font-size:9px;padding:4px 7px}
 #site-color .process-grid{gap:10px}
