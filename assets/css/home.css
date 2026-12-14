@@ -133,6 +133,8 @@
 #site-home .owner .title{margin-bottom:12px}
 #site-home .owner p{color:var(--sub);max-width:600px;line-height:2}
 #site-home .owner .pills{margin-top:18px}
+#site-home .owner .owner-links{display:flex;flex-wrap:wrap;gap:18px;margin-top:16px}
+#site-home .owner .owner-links .text-link{font-size:12px}
 #site-home .branch-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:30px}
 #site-home .branch-card{border:1px solid var(--stroke);border-radius:4px;padding:28px 30px;background:white;position:relative}
 #site-home .branch-card:before{content:"";position:absolute;right:25px;top:25px;width:70px;height:70px;background:#e7e7e4;border-radius:50%}

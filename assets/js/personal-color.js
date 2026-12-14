@@ -54,11 +54,22 @@
       $('modalIntro').textContent = '그림꽃집 퍼스널컬러 프로그램 소개';
       var holder = $('detailBody'); holder.replaceChildren();
       var ul = document.createElement('ul'); ul.className = 'detail-list';
-      var items = (t.details || []).slice();
-      var meta = [t.duration, t.price ? t.price + ' (' + t.priceUnit + ')' : ''].filter(Boolean).join(' · ');
-      items.push(meta || '가격·소요 시간은 예약 채널 또는 카카오톡 상담으로 안내해 드려요.');
-      items.forEach(function (s) { var li = document.createElement('li'); li.textContent = s; ul.appendChild(li); });
+      (t.details || []).forEach(function (s) { var li = document.createElement('li'); li.textContent = s; ul.appendChild(li); });
       holder.appendChild(ul);
+      if (t.options && t.options.length) {
+        var sub = document.createElement('p'); sub.className = 'modal-sub'; sub.textContent = '인원 · 소요 시간';
+        holder.appendChild(sub);
+        var ol = document.createElement('ul'); ol.className = 'detail-list';
+        t.options.forEach(function (o) {
+          var li2 = document.createElement('li');
+          li2.textContent = o.label + ' · ' + o.time;
+          ol.appendChild(li2);
+        });
+        holder.appendChild(ol);
+      }
+      var note = document.createElement('p'); note.className = 'modal-note';
+      note.textContent = '가격과 할인 혜택은 아래 네이버 예약에서 바로 확인하실 수 있어요.';
+      holder.appendChild(note);
       var bookWrap = document.createElement('div'); bookWrap.className = 'modal-cta';
       ['jukjeon', 'yatap'].forEach(function (b) {
         var url = colorBookingUrl(b);

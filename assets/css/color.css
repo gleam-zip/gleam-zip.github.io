@@ -91,7 +91,19 @@
 #site-color .program-art.one{background:linear-gradient(155deg,#d8d8d5,#e7e7e4)}
 #site-color .program-art.two{background:linear-gradient(155deg,#d8d8d5,#f7f7f5)}
 #site-color .program-art.three{background:linear-gradient(155deg,#e7e7e4,#e7e7e4)}
-#site-color .program-art.four{background:linear-gradient(155deg,#d8d8d5,#e7e7e4)}
+#site-color .program-art{background:#efefec}
+#site-color .program.wide{grid-column:1/-1;grid-template-columns:32% 68%}
+#site-color .program.wide .program-art{min-height:300px}
+#site-color .program.wide .program-copy{padding:33px 36px 31px}
+#site-color .program.wide .program-copy h3{font-size:25px}
+#site-color .program.wide .program-copy p{max-width:640px}
+#site-color .process-note{margin:26px auto 0;max-width:760px;text-align:center;font-size:12.5px;color:#6e6e6a;line-height:1.95}
+#site-color .director-note{padding:0 0 104px}
+#site-color .director-note-box{border:1px solid #e7e7e4;background:linear-gradient(140deg,#f7f7f5,#ffffff);border-radius:4px;padding:38px 42px}
+#site-color .director-note-box h2{font-size:clamp(22px,2.4vw,27px);letter-spacing:-.06em;line-height:1.45;margin:10px 0 12px}
+#site-color .director-note-box>p{font-size:13.5px;color:#4a4a47;line-height:2;margin:0;max-width:880px}
+#site-color .director-note-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+#site-color .director-note-links .btn{padding:10px 16px;font-size:12px;background:#ffffff}
 #site-color .color-chipbook{height:175px;width:117px;background:#ffffff;box-shadow:0 12px 27px #4a4a4726;transform:rotate(-9deg);border-radius:4px;padding:10px;display:flex;gap:4px;align-items:stretch}
 #site-color .color-chipbook span{flex:1;border-radius:2px}
 #site-color .program-art.two .color-chipbook{transform:rotate(9deg)}
@@ -104,6 +116,7 @@
 #site-color .price-row{display:flex;align-items:baseline;gap:7px;margin:15px 0}
 #site-color .price-row strong{font-size:20px;letter-spacing:-.055em}
 #site-color .price-row small{font-size:11px;color:#8f8f8b}
+#site-color .price-row .gg-price-ask{font-size:16.5px;letter-spacing:-.03em;border-bottom:2px solid #181818;padding-bottom:1px}
 #site-color .program-copy .pill{font-size:10px}
 #site-color .program-copy .view{display:block;margin-top:17px;padding:0;background:transparent;color:var(--deep);border:0;font-weight:850;font-size:13px}
 #site-color .programs .notice{font-size:12px;color:#8f8f8b;margin:23px 0 0}
@@ -215,6 +228,8 @@
 #site-color .booking-warning{font-size:11px;color:#8f8f8b;line-height:1.8;margin-top:12px}
 #site-color .modal-body-text{font-size:14px!important}
 #site-color .detail-list{padding:0 0 0 19px;color:#6e6e6a;font-size:14px;line-height:2}
+#site-color .modal-sub{margin:20px 0 6px;font-size:11px;letter-spacing:.16em;font-weight:850;color:#8f8f8b}
+#site-color .modal-note{margin:16px 0 0;padding:12px 14px;background:#f7f7f5;border:1px solid #e7e7e4;border-radius:4px;font-size:12px;color:#6e6e6a;line-height:1.8}
 #site-color .dialog .btn{width:100%}
 #site-color .dialog .modal-cta{display:grid;gap:8px;margin-top:16px}
 @media (max-width:1050px){
@@ -244,6 +259,8 @@
 #site-color .anchor-nav a{flex:none}
 #site-color .program-grid,#site-color .report-grid{gap:16px}
 #site-color .program{grid-template-columns:1fr}
+#site-color .program.wide{grid-column:auto;grid-template-columns:1fr}
+#site-color .program.wide .program-copy{padding:23px}
 #site-color .program-art{min-height:190px}
 #site-color .program-copy{padding:23px}
 #site-color .process-grid{grid-template-columns:repeat(2,1fr)}
@@ -286,6 +303,10 @@
 #site-color .section-head h2,#site-color .palette-text h2,#site-color .report-copy h2,#site-color .reviews-intro h2{font-size:30px}
 #site-color .program-grid{grid-template-columns:1fr;gap:15px}
 #site-color .program{grid-template-columns:37% 63%;min-height:210px;border-radius:4px}
+#site-color .program.wide{grid-column:auto;grid-template-columns:37% 63%}
+#site-color .program.wide .program-copy{padding:19px 17px}
+#site-color .program.wide .program-copy h3{font-size:19px}
+#site-color .program.wide .program-art{min-height:215px}
 #site-color .program-art{min-height:215px}
 #site-color .color-chipbook{width:82px;height:133px;padding:8px;gap:2px}
 #site-color .program-art.three .color-chipbook,#site-color .program-art.four .color-chipbook{width:90px;height:135px}
@@ -323,6 +344,11 @@
 #site-color .float-reserve{bottom:13px;left:16px;right:16px}
 #site-color .float-reserve .btn{display:flex;width:100%;padding:14px}
 #site-color .dialog{padding:25px 20px;border-radius:4px}
+}
+@media (max-width:540px){
+#site-color .director-note{padding-bottom:68px}
+#site-color .director-note-box{padding:24px 20px}
+#site-color .director-note-box>p{font-size:12.5px}
 }
 @media (prefers-reduced-motion:reduce){
 #site-color{scroll-behavior:auto}

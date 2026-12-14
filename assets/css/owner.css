@@ -92,6 +92,7 @@
 #site-owner .ow-cta{padding:53px 24px;background:linear-gradient(118deg,#e7e7e4,#e7e7e4);border-radius:4px;text-align:center}
 #site-owner .ow-cta h2{font-size:clamp(25px,3.4vw,36px);letter-spacing:-.06em;margin:9px 0 8px}
 #site-owner .ow-cta p{font-size:14px;color:#6e6e6a;margin-bottom:27px}
+#site-owner .ow-artist-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
 #site-owner .ow-cta-links{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
 #site-owner footer{border-top:1px solid #e7e7e4;background:#fff;padding:31px 0 42px}
 #site-owner .ow-footer-inner{display:flex;justify-content:space-between;gap:25px;align-items:center}

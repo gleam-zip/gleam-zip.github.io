@@ -43,7 +43,7 @@
     $$('[data-gg7-service]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.gg7Service === s)); });
     var sel = $('gg7-program');
     sel.replaceChildren.apply(sel, plans[s].map(function (p) { var o = document.createElement('option'); o.value = p[0]; o.textContent = p[1]; return o; }));
-    $('gg7-count').readOnly = s === 'color';
+    $('gg7-count').readOnly = false;
     if (s === 'color') setCountFromTier();
     updatePlan();
   }
