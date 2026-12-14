@@ -191,6 +191,7 @@
 #site-color .final-cta-inner{text-align:center}
 #site-color .final-cta h2{font-family:var(--serif);font-size:clamp(28px,3.5vw,40px);font-weight:500;letter-spacing:-.055em;margin:15px 0}
 #site-color .final-cta p{font-size:14px;color:#6e6e6a;line-height:1.95;margin:0 0 26px}
+#site-color .final-cta .cta-pair{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
 #site-color .footer{background:#fff;padding:44px 0 25px}
 #site-color .footer-row{display:flex;justify-content:space-between;gap:24px}
 #site-color .footer-row p{color:#8f8f8b;font-size:12px;line-height:2;margin:17px 0 0}
@@ -214,6 +215,7 @@
 #site-color .modal-body-text{font-size:14px!important}
 #site-color .detail-list{padding:0 0 0 19px;color:#6e6e6a;font-size:14px;line-height:2}
 #site-color .dialog .btn{width:100%}
+#site-color .dialog .modal-cta{display:grid;gap:8px;margin-top:16px}
 @media (max-width:1050px){
 #site-color .nav{gap:15px}
 #site-color .nav a:not(.btn){font-size:12px}
@@ -330,6 +332,8 @@
 #site-color .gg-review-real img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
 #site-color .footer a{text-decoration:underline;text-underline-offset:3px}
 #site-color #detailBody .btn{margin-top:14px;display:inline-flex}
+#site-color #detailBody .modal-cta{display:grid;gap:8px;margin-top:16px}
+#site-color #detailBody .modal-cta .btn{margin-top:0;display:flex}
 #site-color .program .view{padding-top:12px;padding-bottom:12px;margin-top:5px;margin-bottom:-12px}
 @media (max-width:540px){#site-color .program .view{margin-top:0}}
 #site-color .gg-color-photo{position:absolute;top:30px;bottom:30px;left:6px;right:26px;margin:0;border-radius:4px 4px 4px 4px;overflow:hidden;box-shadow:0 30px 70px rgba(44,44,42,.18);background:#e7e7e4}

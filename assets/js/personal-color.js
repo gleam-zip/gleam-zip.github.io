@@ -22,6 +22,8 @@
   });
 
   var KEY = { '죽전점': 'jukjeon', '야탑점': 'yatap' };
+  var KO = { jukjeon: '죽전점', yatap: '야탑점' };
+  function colorBookingUrl(b) { var r = (data.routes.color || {})[b] || {}; return r.status === 'link' ? r.url : ''; }
   function setPlace(place) {
     var b = KEY[place], info = data.branches[b]; if (!info) return;
     $('branchVisual').dataset.place = place;
@@ -29,7 +31,10 @@
     $('branchName').textContent = info.title;
     $('branchDescription').textContent = info.desc;
     $('branchPills').replaceChildren.apply($('branchPills'), info.points.map(function (label) { var s = document.createElement('span'); s.textContent = label; return s; }));
-    $('branchCta').href = '/reservation/?service=color&branch=' + b + '#gg7-booking-form';
+    var cta = $('branchCta');
+    var bookUrl = colorBookingUrl(b);
+    if (bookUrl) { cta.href = bookUrl; cta.target = '_blank'; cta.rel = 'noopener noreferrer'; cta.textContent = KO[b] + ' 네이버 예약하기 ↗'; }
+    else { cta.href = '/reservation/?service=color&branch=' + b + '#gg7-booking-form'; cta.removeAttribute('target'); cta.removeAttribute('rel'); cta.textContent = '선택한 지점 예약 안내 ↗'; }
     $('branchSmall').textContent = info.address || '※ 주소·주차 안내는 지점 상세 페이지에서 확인해 주세요.';
     document.querySelectorAll('[data-place]:not(#branchVisual)').forEach(function (x) { var on = x.dataset.place === place; x.classList.toggle('active', on); x.setAttribute('aria-pressed', String(on)); });
   }
@@ -50,9 +55,15 @@
       items.push(meta || '가격·소요 시간은 예약 채널 또는 카카오톡 상담으로 안내해 드려요.');
       items.forEach(function (s) { var li = document.createElement('li'); li.textContent = s; ul.appendChild(li); });
       holder.appendChild(ul);
-      var a = document.createElement('a'); a.className = 'btn primary'; a.textContent = '이 진단 예약 안내 보기 ↗';
-      a.href = '/reservation/?service=color&program=' + t.id + '#gg7-booking-form';
-      holder.appendChild(a);
+      var bookWrap = document.createElement('div'); bookWrap.className = 'modal-cta';
+      ['jukjeon', 'yatap'].forEach(function (b) {
+        var url = colorBookingUrl(b);
+        var a = document.createElement('a'); a.className = 'btn primary';
+        if (url) { a.href = url; a.target = '_blank'; a.rel = 'noopener noreferrer'; a.textContent = KO[b] + ' 네이버 예약 ↗'; }
+        else { a.href = '/reservation/?service=color&branch=' + b + '#gg7-booking-form'; a.textContent = KO[b] + ' 예약 문의 ↗'; }
+        bookWrap.appendChild(a);
+      });
+      holder.appendChild(bookWrap);
       modal.open();
     });
   });

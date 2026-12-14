@@ -165,6 +165,8 @@
 #site-art .end h2{font-size:35px;margin:10px 0;letter-spacing:-.06em}
 #site-art .end p{font-size:14px;color:var(--sub);line-height:1.85}
 #site-art .end .btn{margin-top:15px}
+#site-art .end .cta-pair{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:18px}
+#site-art .end .cta-pair .btn{margin-top:0}
 #site-art .footer{border-top:1px solid #e7e7e4;background:#fff;padding:36px 0}
 #site-art .footer-inner{display:flex;justify-content:space-between;gap:30px;align-items:center}
 #site-art .footer p{color:#8f8f8b;font-size:12px;margin:9px 0}
@@ -184,6 +186,8 @@
 #site-art .summary p{margin:4px 0 0}
 #site-art .dialog small{color:#8f8f8b;font-size:11px;display:block;margin-top:15px}
 #site-art .dialog .btn{width:100%}
+#site-art .dialog .modal-cta{display:grid;gap:8px;margin-top:16px}
+#site-art #infoBody .modal-cta .btn{margin-top:0}
 #site-art .dialog ul{color:#6e6e6a;padding-left:20px;font-size:13px;line-height:2}
 #site-art .float-cta{display:none}
 @media (max-width:1000px){
