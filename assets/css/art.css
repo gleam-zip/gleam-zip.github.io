@@ -314,3 +314,15 @@
 #site-art .hero-paper,#site-art .sticker{z-index:3}
 #site-art .art-thumb img{width:100%;height:100%;object-fit:cover}
 #site-art .branch-view img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+@media (max-width:750px){
+#site-art .hero{padding-bottom:20px}
+#site-art .hero-copy{padding:42px 22px 18px}
+#site-art .hero-visual{height:auto;min-height:0;padding:0 18px 18px}
+#site-art .gg-hero-photo{max-width:none;width:100%;aspect-ratio:1080/771;box-shadow:0 10px 26px rgba(44,44,42,.07)}
+}
+@media (max-width:540px){
+#site-art .program{grid-template-columns:1fr;min-height:0}
+#site-art .program-art{min-height:0;aspect-ratio:4/3;width:100%}
+#site-art .program-art.one,#site-art .program-art.two{min-height:0}
+#site-art .program-body{padding:19px 17px 20px}
+}

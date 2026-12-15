@@ -52,3 +52,13 @@ window.ggMenu = function (button, nav, openClass, iconSwap) {
   nav.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { set(false); }); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && nav.classList.contains(openClass)) { set(false); button.focus(); } });
 };
+(function () {
+  'use strict';
+  if (!window.matchMedia || !window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var videos = document.querySelectorAll('video[autoplay]');
+  Array.prototype.forEach.call(videos, function (v) {
+    v.removeAttribute('autoplay');
+    if (v.pause) { try { v.pause(); } catch (e) {} }
+    v.controls = true;
+  });
+})();

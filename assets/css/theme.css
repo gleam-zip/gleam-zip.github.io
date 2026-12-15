@@ -352,3 +352,45 @@ h1{font-weight:600!important}
   #site-art .float-cta{display:none!important}
   #site-color .float-reserve{display:none}
 }
+#site-home span.pill,
+#site-color span.pill,
+#site-art .program-body .spec span,
+#site-art .owner-grid .tag,
+#site-owner .ow-badges span,
+#site-owner .ow-chip,
+.site-location .lb-tags span,
+.site-reviews .rg-sourcechips b{
+  display:inline-block;
+  background:none!important;
+  border:0!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+  padding:0!important;
+  margin:0!important;
+  color:var(--gg-ink);
+  font-weight:700;
+  letter-spacing:-.005em;
+  white-space:nowrap;
+  line-height:1.45;
+}
+#site-home span.pill::before,
+#site-color span.pill::before,
+#site-art .program-body .spec span::before,
+#site-art .owner-grid .tag::before,
+#site-owner .ow-badges span::before,
+#site-owner .ow-chip::before,
+.site-location .lb-tags span::before,
+.site-reviews .rg-sourcechips b::before{
+  content:"#";
+  font-weight:700;
+  margin-right:.5px;
+  opacity:.72;
+}
+#site-home .pills{gap:3px 14px}
+#site-color .pills{gap:3px 13px}
+#site-art .program-body .spec{gap:3px 12px}
+#site-art .owner-grid .tags{gap:3px 12px}
+#site-owner .ow-badges{gap:3px 14px}
+#site-owner .ow-chip-wrap{gap:4px 12px}
+.site-location .lb-tags{gap:3px 14px}
+.site-reviews .rg-sourcechips{gap:3px 14px}
