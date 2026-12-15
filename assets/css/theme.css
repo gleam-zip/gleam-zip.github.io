@@ -354,6 +354,7 @@ h1{font-weight:600!important}
 }
 #site-home span.pill,
 #site-color span.pill,
+#site-color .branch-points span,
 #site-art .program-body .spec span,
 #site-art .owner-grid .tag,
 #site-owner .ow-badges span,
@@ -375,6 +376,7 @@ h1{font-weight:600!important}
 }
 #site-home span.pill::before,
 #site-color span.pill::before,
+#site-color .branch-points span::before,
 #site-art .program-body .spec span::before,
 #site-art .owner-grid .tag::before,
 #site-owner .ow-badges span::before,
@@ -388,6 +390,7 @@ h1{font-weight:600!important}
 }
 #site-home .pills{gap:3px 14px}
 #site-color .pills{gap:3px 13px}
+#site-color .branch-points{gap:3px 13px;margin-bottom:22px}
 #site-art .program-body .spec{gap:3px 12px}
 #site-art .owner-grid .tags{gap:3px 12px}
 #site-owner .ow-badges{gap:3px 14px}
