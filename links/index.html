@@ -1,465 +1,142 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>그림꽃집 | 예약 및 안내</title>
-  <link rel="icon" type="image/png" href="logo.png" />
-  <meta name="description" content="100% 이아 원장 직강 · 성인취미미술(정규·원데이) & 퍼스널컬러 진단 | 분당 야탑점 · 용인 죽전점" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Serif+KR:wght@500;600;700&display=swap" rel="stylesheet" />
-  <style>
-    :root {
-      --bg: #FAF6F1;
-      --bg-accent: #F4ECE3;
-      --card: #FFFFFF;
-      --text: #382C2A;
-      --muted: #7C6D69;
-      --pink: #D86C88;
-      --pink-soft: #FCEEF2;
-      --pink-border: #F3CBD6;
-      --brown: #4E3B37;
-      --border: #EAE0D5;
-      --shadow: 0 10px 30px rgba(56, 44, 42, 0.06);
-    }
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>그림꽃집 | 예약·안내 링크</title>
+<meta name="description" content="그림꽃집 미술공방(성인 정규반·원데이 클래스)과 퍼스널컬러 진단 예약, 카카오톡 상담, 실제 후기 모음. 분당 야탑점 · 용인 죽전점.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="/assets/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="/assets/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/gg-serif-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/gg-wordmark.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+  @font-face{font-family:"GG Serif";src:url('/assets/fonts/gg-serif-500.woff2') format('woff2');font-weight:500;font-display:swap}
+  @font-face{font-family:"GG Serif";src:url('/assets/fonts/gg-serif-600.woff2') format('woff2');font-weight:600;font-display:swap}
+  @font-face{font-family:"GG Wordmark";src:url('/assets/fonts/gg-wordmark.woff2') format('woff2');font-weight:500;font-display:swap}
+  :root{
+    --ink:#181818;--ink-2:#2c2c2a;--sub:#5a5a57;--mute:#8a8a86;
+    --soft:#f7f7f5;--soft-2:#f3f3f1;--line:#e5e5e3;--line-2:#d8d8d5;
+    --serif:"GG Serif","Nanum Myeongjo","Noto Serif KR",Batang,Georgia,serif;
+    --sans:"Pretendard","Apple SD Gothic Neo","Noto Sans KR",system-ui,Arial,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%}
+  body{background:#fff;color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.7;word-break:keep-all;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .wrap{width:min(560px,100% - 40px);margin:0 auto;padding:56px 0 64px}
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+  .top{text-align:center;padding-bottom:34px;border-bottom:1px solid var(--line)}
+  .brand{display:inline-flex;align-items:center;gap:10px}
+  .brand img{width:34px;height:auto;display:block}
+  .brand span{font-family:var(--serif);font-size:23px;font-weight:600;letter-spacing:.02em}
+  .tagline{margin-top:10px;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--mute);font-weight:600}
+  .lead{margin-top:20px;font-size:13.5px;color:var(--sub);line-height:1.9}
 
-    body {
-      font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
-      background:
-        radial-gradient(circle at 15% 10%, rgba(216, 108, 136, 0.09), transparent 40%),
-        radial-gradient(circle at 85% 20%, rgba(214, 188, 160, 0.14), transparent 42%),
-        var(--bg);
-      color: var(--text);
-      line-height: 1.55;
-      min-height: 100vh;
-      padding: 28px 16px 48px;
-    }
+  .sec{padding-top:42px}
+  .sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:16px}
+  .sec-label{font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--mute);font-weight:600}
+  .sec-title{font-family:var(--serif);font-size:19px;font-weight:600;letter-spacing:-.01em;margin-top:8px}
+  .sec-count{font-size:11px;color:var(--mute);letter-spacing:.06em}
 
-    .wrap {
-      max-width: 480px;
-      margin: 0 auto;
-    }
+  .row{display:flex;align-items:center;justify-content:space-between;gap:14px;border:1px solid var(--line);border-radius:4px;padding:17px 18px;background:#fff;transition:border-color .18s,background .18s}
+  .row + .row{margin-top:9px}
+  .row:hover,.row:focus-visible{border-color:var(--ink);background:var(--soft)}
+  .row-name{font-size:14.5px;font-weight:600;letter-spacing:-.01em}
+  .row-sub{margin-top:3px;font-size:11.5px;color:var(--mute);letter-spacing:.01em}
+  .go{flex:none;display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:36px;padding:0 14px;border-radius:6px;background:var(--ink);color:#fff;font-size:11.5px;font-weight:600;letter-spacing:.04em}
+  .go.ghost{background:#fff;color:var(--ink);border:1px solid var(--line-2)}
+  .row:hover .go.ghost{border-color:var(--ink)}
 
-    /* Header */
-    .header {
-      text-align: center;
-      margin-bottom: 22px;
-    }
+  .legend{margin-top:12px;font-size:11px;color:var(--mute);line-height:1.8}
 
-    .brand-logo {
-      display: block;
-      width: 56px;
-      height: auto;
-      margin: 0 auto 12px;
-    }
+  .review{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:4px}
+  .review a{border:1px solid var(--line);border-radius:4px;padding:15px 16px;background:var(--soft);transition:border-color .18s,background .18s}
+  .review a:hover{border-color:var(--ink);background:#fff}
+  .review b{display:block;font-family:var(--serif);font-size:16px;font-weight:600}
+  .review small{display:block;margin-top:4px;font-size:11px;color:var(--mute)}
+  .review .all{grid-column:1 / -1;background:#fff}
 
-    .badge-top {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: var(--pink-soft);
-      color: #B44D69;
-      border: 1px solid var(--pink-border);
-      font-size: 12px;
-      font-weight: 600;
-      padding: 5px 12px;
-      border-radius: 999px;
-      margin-bottom: 12px;
-    }
+  .channels{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+  .channels a{border:1px solid var(--line);border-radius:4px;padding:13px 14px;font-size:12.5px;color:var(--sub);display:flex;justify-content:space-between;align-items:center;gap:8px}
+  .channels a:hover{border-color:var(--ink);color:var(--ink)}
 
-    .brand-title {
-      font-family: 'Noto Serif KR', serif;
-      font-size: 28px;
-      font-weight: 700;
-      letter-spacing: -0.02em;
-      color: var(--text);
-      margin-bottom: 6px;
-    }
+  .visit{display:grid;gap:9px}
+  .visit div{border-top:1px solid var(--line);padding-top:11px;display:grid;grid-template-columns:62px 1fr;gap:10px;font-size:12.5px}
+  .visit div:first-child{border-top:0;padding-top:0}
+  .visit span{font-size:10.5px;letter-spacing:.1em;color:var(--mute);font-weight:600;padding-top:3px}
+  .visit b{font-weight:500;color:var(--ink-2);line-height:1.75}
 
-    .brand-sub {
-      font-size: 14px;
-      color: var(--muted);
-      font-weight: 500;
-    }
+  footer{margin-top:48px;padding-top:22px;border-top:1px solid var(--line);font-size:11px;color:var(--mute);line-height:1.9}
+  footer a{border-bottom:1px solid var(--line-2)}
+  footer p + p{margin-top:6px}
 
-    /* Branch Filter Tabs */
-    .tabs {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 6px;
-      background: var(--bg-accent);
-      padding: 5px;
-      border-radius: 14px;
-      margin-bottom: 18px;
-      border: 1px solid var(--border);
-    }
-
-    .tab-btn {
-      border: none;
-      background: transparent;
-      color: var(--muted);
-      font-family: inherit;
-      font-size: 13.5px;
-      font-weight: 600;
-      padding: 9px 6px;
-      border-radius: 10px;
-      cursor: pointer;
-      transition: all 0.18s ease;
-    }
-
-    .tab-btn.active {
-      background: var(--card);
-      color: var(--text);
-      box-shadow: 0 2px 8px rgba(56, 44, 42, 0.08);
-    }
-
-    /* Branch Cards */
-    .branch-card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 20px 18px;
-      margin-bottom: 14px;
-      box-shadow: var(--shadow);
-      transition: transform 0.18s ease;
-    }
-
-    .branch-card.hidden {
-      display: none;
-    }
-
-    .branch-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 10px;
-      margin-bottom: 14px;
-      padding-bottom: 12px;
-      border-bottom: 1px dashed var(--border);
-    }
-
-    .branch-name {
-      font-size: 18px;
-      font-weight: 700;
-      color: var(--text);
-      margin-bottom: 3px;
-    }
-
-    .branch-info {
-      font-size: 12.5px;
-      color: var(--muted);
-    }
-
-    .branch-tag {
-      flex-shrink: 0;
-      font-size: 11.5px;
-      font-weight: 600;
-      padding: 4px 10px;
-      border-radius: 999px;
-      background: #F4EFE9;
-      color: var(--brown);
-    }
-
-    .btn-stack {
-      display: flex;
-      flex-direction: column;
-      gap: 11px;
-    }
-
-    .link-btn {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      text-decoration: none;
-      padding: 14px 15px;
-      border-radius: 15px;
-      font-size: 14.5px;
-      font-weight: 700;
-      box-shadow: 0 4px 12px rgba(56, 44, 42, 0.08);
-      transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
-    }
-
-    .link-btn:active {
-      transform: scale(0.985);
-    }
-
-    .btn-art {
-      background: #4E3B37;
-      color: #FFFFFF;
-      border: 1px solid #3D2D2A;
-    }
-
-    .btn-art:hover {
-      filter: brightness(1.06);
-    }
-
-    .btn-color {
-      background: #D86C88;
-      color: #FFFFFF;
-      border: 1px solid #C45673;
-    }
-
-    .btn-color:hover {
-      filter: brightness(1.05);
-    }
-
-    .btn-kakao {
-      background: #FEE500;
-      color: #391B1B;
-      border: 1px solid #EBD300;
-    }
-
-    .btn-kakao:hover {
-      filter: brightness(0.98);
-    }
-
-    .btn-left {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .btn-sub {
-      display: block;
-      font-size: 11.5px;
-      font-weight: 400;
-      opacity: 0.88;
-      margin-top: 2px;
-    }
-
-    .arrow {
-      flex-shrink: 0;
-      font-size: 12px;
-      font-weight: 700;
-      padding: 5px 11px;
-      border-radius: 999px;
-      background: rgba(255, 255, 255, 0.22);
-    }
-
-    .btn-kakao .arrow {
-      background: rgba(57, 27, 27, 0.1);
-    }
-
-    /* Reviews Highlight Banner */
-    .reviews-banner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      text-decoration: none;
-      background: linear-gradient(135deg, #4B3834 0%, #6A4E48 100%);
-      color: #FFFDFB;
-      padding: 17px 18px;
-      border-radius: 18px;
-      margin: 18px 0 20px;
-      box-shadow: 0 12px 24px rgba(75, 56, 52, 0.18);
-      transition: transform 0.15s ease;
-    }
-
-    .reviews-banner:active {
-      transform: scale(0.985);
-    }
-
-    .reviews-title {
-      font-size: 15.5px;
-      font-weight: 700;
-      margin-bottom: 2px;
-    }
-
-    .reviews-desc {
-      font-size: 12.5px;
-      color: rgba(255, 253, 251, 0.82);
-    }
-
-    .reviews-pill {
-      flex-shrink: 0;
-      background: rgba(255, 255, 255, 0.18);
-      padding: 6px 11px;
-      border-radius: 999px;
-      font-size: 12px;
-      font-weight: 600;
-    }
-
-    /* Social Channels */
-    .channels-box {
-      background: rgba(255, 255, 255, 0.72);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 16px;
-      text-align: center;
-    }
-
-    .channels-title {
-      font-size: 12.5px;
-      font-weight: 600;
-      color: var(--muted);
-      margin-bottom: 11px;
-    }
-
-    .channel-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 8px;
-    }
-
-    .channel-chip {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-      text-decoration: none;
-      background: var(--card);
-      border: 1px solid var(--border);
-      color: var(--text);
-      font-size: 12.5px;
-      font-weight: 500;
-      padding: 9px 10px;
-      border-radius: 11px;
-      transition: background 0.15s ease;
-    }
-
-    .channel-chip:hover {
-      background: var(--bg-accent);
-    }
-
-    .footer {
-      text-align: center;
-      margin-top: 22px;
-      font-size: 11.5px;
-      color: var(--muted);
-    }
-  </style>
+  @media (max-width:420px){
+    .wrap{width:min(560px,100% - 32px);padding:40px 0 52px}
+    .row{padding:15px 15px}
+    .review,.channels{grid-template-columns:1fr}
+    .brand span{font-size:21px}
+  }
+</style>
 </head>
 <body>
-  <main class="wrap">
-    <header class="header">
-      <img class="brand-logo" src="logo.png" alt="그림꽃집 로고" />
-      <h1 class="brand-title">그림꽃집</h1>
-      <p class="brand-sub" style="margin-top: 6px; color: #A64D66; font-weight: 600;">100% 이아 원장 직강</p>
-      <p class="brand-sub">성인취미미술(정규 · 원데이) &amp; 퍼스널컬러 진단</p>
-    </header>
+<main class="wrap">
+  <header class="top">
+    <a class="brand" href="/"><img src="/assets/logo-mark.png" alt="그림꽃집 로고"><span>그림꽃집</span></a>
+    <div class="tagline">ART &amp; COLOR STUDIO</div>
+    <p class="lead">미술공방(성인 정규반 · 원데이 클래스)과 퍼스널컬러 진단을<br>죽전점과 야탑점에서 만나보세요. 이아 원장이 직접 진행합니다.</p>
+  </header>
 
-    <div class="tabs" role="tablist" aria-label="지점 선택">
-      <button class="tab-btn active" data-branch="all" type="button">전체 보기</button>
-      <button class="tab-btn" data-branch="jukjeon" type="button">용인 죽전점</button>
-      <button class="tab-btn" data-branch="yatap" type="button">분당 야탑점</button>
+  <section class="sec">
+    <div class="sec-head"><div><div class="sec-label">BOOKING</div><div class="sec-title">예약</div></div><span class="sec-count">네이버 예약</span></div>
+    <a class="row" href="https://m.booking.naver.com/booking/6/bizes/795256" target="_blank" rel="noopener"><span><span class="row-name">죽전점 · 미술공방</span><span class="row-sub">성인 정규반 · 원데이 클래스</span></span><span class="go">예약 ↗</span></a>
+    <a class="row" href="https://m.booking.naver.com/booking/6/bizes/1586284" target="_blank" rel="noopener"><span><span class="row-name">야탑점 · 미술공방</span><span class="row-sub">성인 정규반 · 원데이 클래스</span></span><span class="go">예약 ↗</span></a>
+    <a class="row" href="https://m.booking.naver.com/booking/6/bizes/1491328" target="_blank" rel="noopener"><span><span class="row-name">죽전점 · 퍼스널컬러</span><span class="row-sub">퍼스널컬러 · 얼굴형 · 골격 체형 · 패키지 · 2DAY</span></span><span class="go">예약 ↗</span></a>
+    <a class="row" href="https://m.booking.naver.com/booking/6/bizes/1617825" target="_blank" rel="noopener"><span><span class="row-name">야탑점 · 퍼스널컬러</span><span class="row-sub">퍼스널컬러 · 얼굴형 · 골격 체형 · 패키지 · 2DAY</span></span><span class="go">예약 ↗</span></a>
+    <p class="legend">가격과 할인 혜택, 예약 가능한 시간은 네이버 예약에서 확인하실 수 있습니다.</p>
+  </section>
+
+  <section class="sec">
+    <div class="sec-head"><div><div class="sec-label">CONTACT</div><div class="sec-title">카카오톡 상담</div></div><span class="sec-count">지점 채널</span></div>
+    <a class="row" href="https://pf.kakao.com/_zxcAsxj/chat" target="_blank" rel="noopener"><span><span class="row-name">죽전점 상담</span><span class="row-sub">0507-1381-0717 (미술) · 0507-1409-1743 (컬러)</span></span><span class="go ghost">상담 ↗</span></a>
+    <a class="row" href="https://pf.kakao.com/_xmGyRX/chat" target="_blank" rel="noopener"><span><span class="row-name">야탑점 상담</span><span class="row-sub">0507-1477-0792 (미술) · 0507-1304-6052 (컬러)</span></span><span class="go ghost">상담 ↗</span></a>
+  </section>
+
+  <section class="sec">
+    <div class="sec-head"><div><div class="sec-label">REVIEWS</div><div class="sec-title">실제 방문자 후기</div></div><span class="sec-count">496건</span></div>
+    <div class="review">
+      <a href="/reviews/art/"><b>미술 수업 후기</b><small>정규반 · 원데이 397건</small></a>
+      <a href="/reviews/color/"><b>퍼스널컬러 후기</b><small>진단 · 얼굴형 99건</small></a>
+      <a class="all" href="/reviews/"><b>후기 전체 보기</b><small>네이버 · 타 플랫폼에 남겨주신 후기를 원본 캡처로 모았습니다</small></a>
     </div>
+  </section>
 
-    <!-- 용인 죽전점 -->
-    <section class="branch-card" data-branch-card="jukjeon">
-      <div class="branch-head">
-        <div>
-          <h2 class="branch-name">용인 죽전점</h2>
-          <p class="branch-info">죽전동 2층 · 주차 안내는 카톡 문의</p>
-        </div>
-        <span class="branch-tag">죽전</span>
-      </div>
-      <div class="btn-stack">
-        <a class="link-btn btn-art" href="https://m.booking.naver.com/booking/6/bizes/795256" target="_blank" rel="noopener">
-          <span class="btn-left">
-            <span>
-              미술공방 네이버 예약
-              <span class="btn-sub">그림 정규반 · 원데이 클래스</span>
-            </span>
-          </span>
-          <span class="arrow">예약 →</span>
-        </a>
-        <a class="link-btn btn-color" href="https://m.booking.naver.com/booking/6/bizes/1491328" target="_blank" rel="noopener">
-          <span class="btn-left">
-            <span>퍼스널컬러 네이버 예약</span>
-          </span>
-          <span class="arrow">예약 →</span>
-        </a>
-        <a class="link-btn btn-kakao" href="http://pf.kakao.com/_zxcAsxj/chat" target="_blank" rel="noopener">
-          <span class="btn-left">
-            <span>카카오톡 문의</span>
-          </span>
-          <span class="arrow">문의 →</span>
-        </a>
-      </div>
-    </section>
+  <section class="sec">
+    <div class="sec-head"><div><div class="sec-label">CHANNELS</div><div class="sec-title">그림꽃집 채널</div></div></div>
+    <div class="channels">
+      <a href="https://www.instagram.com/gleam.zip/" target="_blank" rel="noopener">미술 인스타그램 <span>↗</span></a>
+      <a href="https://www.instagram.com/gleam.zip_color/" target="_blank" rel="noopener">퍼스널컬러 인스타그램 <span>↗</span></a>
+      <a href="https://blog.naver.com/grim-flower" target="_blank" rel="noopener">네이버 블로그 <span>↗</span></a>
+      <a href="https://www.youtube.com/@gleamzip" target="_blank" rel="noopener">유튜브 <span>↗</span></a>
+    </div>
+  </section>
 
-    <!-- 분당 야탑점 -->
-    <section class="branch-card" data-branch-card="yatap">
-      <div class="branch-head">
-        <div>
-          <h2 class="branch-name">분당 야탑점</h2>
-          <p class="branch-info">야탑역 인근 · 건물 무료 주차 가능</p>
-        </div>
-        <span class="branch-tag">야탑</span>
-      </div>
-      <div class="btn-stack">
-        <a class="link-btn btn-art" href="https://m.booking.naver.com/booking/6/bizes/1586284" target="_blank" rel="noopener">
-          <span class="btn-left">
-            <span>
-              미술공방 네이버 예약
-              <span class="btn-sub">그림 정규반 · 원데이 클래스</span>
-            </span>
-          </span>
-          <span class="arrow">예약 →</span>
-        </a>
-        <a class="link-btn btn-color" href="https://m.booking.naver.com/booking/6/bizes/1617825" target="_blank" rel="noopener">
-          <span class="btn-left">
-            <span>퍼스널컬러 네이버 예약</span>
-          </span>
-          <span class="arrow">예약 →</span>
-        </a>
-        <a class="link-btn btn-kakao" href="http://pf.kakao.com/_xmGyRX/chat" target="_blank" rel="noopener">
-          <span class="btn-left">
-            <span>카카오톡 문의</span>
-          </span>
-          <span class="arrow">문의 →</span>
-        </a>
-      </div>
-    </section>
+  <section class="sec">
+    <div class="sec-head"><div><div class="sec-label">VISIT</div><div class="sec-title">오시는 길</div></div></div>
+    <div class="visit">
+      <div><span>죽전점</span><b>경기도 용인시 수지구 현암로 15 2층<br>미술공방 매일 10:00~22:00 · 퍼스널컬러 예약제</b></div>
+      <div><span>야탑점</span><b>경기도 성남시 분당구 야탑로161번길 10 1층<br>미술공방 매일 10:30~21:30 · 퍼스널컬러 예약제</b></div>
+      <div><span>주차</span><b>무료 주차 (예약 후 안내)</b></div>
+      <div><span>홈페이지</span><b><a href="/">gleam-zip.github.io ↗</a></b></div>
+    </div>
+  </section>
 
-    <!-- 실제 방문자 후기 모음 -->
-    <a class="reviews-banner" href="https://gleam-zip.github.io/reviews/" target="_blank" rel="noopener">
-      <div>
-        <div class="reviews-title">실제 방문자 후기 460+ 모아보기</div>
-        <div class="reviews-desc">네이버 플레이스 · 솜씨당 실후기 그대로 확인하기</div>
-      </div>
-      <span class="reviews-pill">보러가기 →</span>
-    </a>
-
-    <!-- 공식 채널 -->
-    <section class="channels-box">
-      <div class="channels-title">그림꽃집 공식 채널</div>
-      <div class="channel-grid">
-        <a class="channel-chip" href="https://www.instagram.com/gleam.zip/" target="_blank" rel="noopener">미술 인스타그램</a>
-        <a class="channel-chip" href="https://www.instagram.com/gleam.zip_color/" target="_blank" rel="noopener">퍼컬 인스타그램</a>
-        <a class="channel-chip" href="https://blog.naver.com/grim-flower" target="_blank" rel="noopener">네이버 블로그</a>
-        <a class="channel-chip" href="https://www.youtube.com/@gleamzip" target="_blank" rel="noopener">유튜브</a>
-      </div>
-    </section>
-
-    <footer class="footer">
-      그림꽃집 미술공방 · 퍼스널컬러 스튜디오
-    </footer>
-  </main>
-
-  <script>
-    const buttons = document.querySelectorAll('.tab-btn');
-    const cards = document.querySelectorAll('[data-branch-card]');
-
-    buttons.forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const target = btn.dataset.branch;
-        buttons.forEach((b) => b.classList.toggle('active', b === btn));
-        cards.forEach((card) => {
-          const match = target === 'all' || card.dataset.branchCard === target;
-          card.classList.toggle('hidden', !match);
-        });
-      });
-    });
-  </script>
+  <footer>
+    <p>그림꽃집 · 대표 김다연 · 사업자등록번호 죽전 706-05-02625 · 야탑 536-17-02432<br>용인시 수지구 현암로 15 2층(죽전) · 성남시 분당구 야탑로161번길 10 1층(야탑) · dyeon.artist@gmail.com</p>
+    <p><a href="/privacy/">개인정보 처리방침</a> · <a href="/reservation/">예약 안내</a> · <a href="/">홈페이지</a></p>
+    <p>© 2026 그림꽃집. All rights reserved.</p>
+  </footer>
+</main>
 </body>
 </html>
