@@ -86,6 +86,13 @@
       $('pw').value = '';
       $('lockBtn').hidden = true;
     });
+    $('changeTokenBtn').addEventListener('click', function () {
+      localStorage.removeItem(TOKEN_KEY);
+      state.token = '';
+      state.readOnly = false;
+      $('setupMsg').textContent = '';
+      show('setup');
+    });
 
     $('edBack').addEventListener('click', backToList);
     $('edPick').addEventListener('click', function () { $('edFile').click(); });
