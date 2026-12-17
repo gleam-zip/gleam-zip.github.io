@@ -76,8 +76,8 @@
 #site-art .program-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
 #site-art .program{border-radius:4px;overflow:hidden;background:white;border:1px solid #e7e7e4;display:grid;grid-template-columns:42% 58%;min-height:275px;box-shadow:0 10px 30px rgba(44,44,42,.025)}
 #site-art .program-art{position:relative;overflow:hidden;min-height:0;display:flex;align-items:center;justify-content:center}
-#site-art .program-art.one{background:linear-gradient(145deg,#d8d8d5,#d8d8d5)}
-#site-art .program-art.two{background:linear-gradient(145deg,#e7e7e4,#e7e7e4)}
+#site-art .program-art.one{background:linear-gradient(145deg,#f2f2ef,#f2f2ef)}
+#site-art .program-art.two{background:linear-gradient(145deg,#f2f2ef,#f2f2ef)}
 #site-art .program-art.three{background:linear-gradient(145deg,#d8d8d5,#e7e7e4)}
 #site-art .program-art.four{background:linear-gradient(145deg,#e7e7e4,#e7e7e4)}
 #site-art .mini-canvas{width:130px;height:165px;background:#fff;border:10px solid #f7f7f5;box-shadow:0 13px 22px rgba(44,44,42,.15);transform:rotate(-8deg);position:relative;overflow:hidden}
