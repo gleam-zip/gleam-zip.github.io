@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T08:03:30+09:00",
+ "updated": "2026-12-18T08:14:02+09:00",
  "repo": "gleam-zip/gleam-zip.github.io",
  "branch": "main",
  "pages": [
@@ -66,7 +66,8 @@
    "note": "홈 맨 위 오른쪽 큰 사진",
    "occ": [
     {
-     "file": "index.html"
+     "file": "index.html",
+     "id": "home-hero-winter"
     }
    ],
    "extraFiles": []
@@ -84,7 +85,8 @@
    "note": "홈 맨 위 왼쪽 작은 사진",
    "occ": [
     {
-     "file": "index.html"
+     "file": "index.html",
+     "id": "home-hero-color"
     }
    ],
    "extraFiles": []
@@ -102,7 +104,8 @@
    "note": "",
    "occ": [
     {
-     "file": "index.html"
+     "file": "index.html",
+     "id": "home-service-art"
     }
    ],
    "extraFiles": []
@@ -120,7 +123,8 @@
    "note": "",
    "occ": [
     {
-     "file": "index.html"
+     "file": "index.html",
+     "id": "home-service-color"
     }
    ],
    "extraFiles": []
@@ -138,7 +142,8 @@
    "note": "",
    "occ": [
     {
-     "file": "index.html"
+     "file": "index.html",
+     "id": "home-feature-art"
     }
    ],
    "extraFiles": []
@@ -156,7 +161,8 @@
    "note": "",
    "occ": [
     {
-     "file": "index.html"
+     "file": "index.html",
+     "id": "home-feature-color"
     }
    ],
    "extraFiles": []
@@ -174,13 +180,16 @@
    "note": "홈 · 미술공방 · 원장 소개 페이지에 함께 나옵니다",
    "occ": [
     {
-     "file": "index.html"
+     "file": "index.html",
+     "id": "director"
     },
     {
-     "file": "art/index.html"
+     "file": "art/index.html",
+     "id": "director"
     },
     {
-     "file": "director/index.html"
+     "file": "director/index.html",
+     "id": "director"
     }
    ],
    "extraFiles": []
@@ -198,7 +207,8 @@
    "note": "",
    "occ": [
     {
-     "file": "art/index.html"
+     "file": "art/index.html",
+     "id": "art-hero"
     }
    ],
    "extraFiles": []
@@ -216,7 +226,8 @@
    "note": "",
    "occ": [
     {
-     "file": "art/index.html"
+     "file": "art/index.html",
+     "id": "art-program-regular"
     }
    ],
    "extraFiles": []
@@ -234,7 +245,8 @@
    "note": "",
    "occ": [
     {
-     "file": "art/index.html"
+     "file": "art/index.html",
+     "id": "art-program-oneday"
     }
    ],
    "extraFiles": []
@@ -252,7 +264,8 @@
    "note": "",
    "occ": [
     {
-     "file": "art/index.html"
+     "file": "art/index.html",
+     "id": "art-gallery-cat"
     }
    ],
    "extraFiles": []
@@ -270,7 +283,8 @@
    "note": "",
    "occ": [
     {
-     "file": "art/index.html"
+     "file": "art/index.html",
+     "id": "art-gallery-dog"
     }
    ],
    "extraFiles": []
@@ -288,7 +302,8 @@
    "note": "",
    "occ": [
     {
-     "file": "art/index.html"
+     "file": "art/index.html",
+     "id": "art-gallery-season"
     }
    ],
    "extraFiles": []
@@ -306,7 +321,8 @@
    "note": "",
    "occ": [
     {
-     "file": "art/index.html"
+     "file": "art/index.html",
+     "id": "art-gallery-wreath"
     }
    ],
    "extraFiles": []
@@ -324,7 +340,8 @@
    "note": "",
    "occ": [
     {
-     "file": "art/index.html"
+     "file": "art/index.html",
+     "id": "art-gallery-sunset"
     }
    ],
    "extraFiles": []
@@ -342,7 +359,8 @@
    "note": "",
    "occ": [
     {
-     "file": "art/index.html"
+     "file": "art/index.html",
+     "id": "art-gallery-cloud"
     }
    ],
    "extraFiles": []
@@ -360,7 +378,8 @@
    "note": "지점 탭에서 죽전점을 골랐을 때 보이는 사진",
    "occ": [
     {
-     "file": "art/index.html"
+     "file": "art/index.html",
+     "id": "art-branch-jukjeon"
     }
    ],
    "extraFiles": []
@@ -370,7 +389,7 @@
    "page": "art",
    "anchor": "#branches",
    "label": "지점 — 야탑점 공간 (탭 두 번째)",
-   "file": "/assets/photos/branch-yatap.webp",
+   "file": "/assets/photos/branch-yatap-arch.webp",
    "w": 1080,
    "h": 792,
    "fit": "",
@@ -394,7 +413,8 @@
    "note": "",
    "occ": [
     {
-     "file": "personal-color/index.html"
+     "file": "personal-color/index.html",
+     "id": "color-hero"
     }
    ],
    "extraFiles": []
@@ -412,7 +432,8 @@
    "note": "",
    "occ": [
     {
-     "file": "personal-color/index.html"
+     "file": "personal-color/index.html",
+     "id": "color-program-01"
     }
    ],
    "extraFiles": []
@@ -430,7 +451,8 @@
    "note": "",
    "occ": [
     {
-     "file": "personal-color/index.html"
+     "file": "personal-color/index.html",
+     "id": "color-program-02"
     }
    ],
    "extraFiles": []
@@ -448,7 +470,8 @@
    "note": "",
    "occ": [
     {
-     "file": "personal-color/index.html"
+     "file": "personal-color/index.html",
+     "id": "color-program-03"
     }
    ],
    "extraFiles": []
@@ -466,7 +489,8 @@
    "note": "",
    "occ": [
     {
-     "file": "personal-color/index.html"
+     "file": "personal-color/index.html",
+     "id": "color-program-04"
     }
    ],
    "extraFiles": []
@@ -484,7 +508,8 @@
    "note": "",
    "occ": [
     {
-     "file": "personal-color/index.html"
+     "file": "personal-color/index.html",
+     "id": "color-program-05"
     }
    ],
    "extraFiles": []
@@ -502,7 +527,8 @@
    "note": "",
    "occ": [
     {
-     "file": "personal-color/index.html"
+     "file": "personal-color/index.html",
+     "id": "color-report"
     }
    ],
    "extraFiles": []
@@ -520,7 +546,8 @@
    "note": "지점 탭에서 죽전점을 골랐을 때 보이는 사진",
    "occ": [
     {
-     "file": "personal-color/index.html"
+     "file": "personal-color/index.html",
+     "id": "color-branch-jukjeon"
     }
    ],
    "extraFiles": [
@@ -556,7 +583,8 @@
    "note": "",
    "occ": [
     {
-     "file": "reservation/index.html"
+     "file": "reservation/index.html",
+     "id": "reservation-hero"
     }
    ],
    "extraFiles": []
@@ -574,7 +602,8 @@
    "note": "영상이 재생되기 전에 보이는 사진입니다",
    "occ": [
     {
-     "file": "locations/jukjeon/index.html"
+     "file": "locations/jukjeon/index.html",
+     "id": "jukjeon-video-poster"
     }
    ],
    "extraFiles": []
@@ -592,7 +621,8 @@
    "note": "",
    "occ": [
     {
-     "file": "locations/jukjeon/index.html"
+     "file": "locations/jukjeon/index.html",
+     "id": "jukjeon-photo-1"
     }
    ],
    "extraFiles": []
@@ -610,7 +640,8 @@
    "note": "",
    "occ": [
     {
-     "file": "locations/jukjeon/index.html"
+     "file": "locations/jukjeon/index.html",
+     "id": "jukjeon-photo-2"
     }
    ],
    "extraFiles": []
@@ -628,7 +659,8 @@
    "note": "",
    "occ": [
     {
-     "file": "locations/jukjeon/index.html"
+     "file": "locations/jukjeon/index.html",
+     "id": "jukjeon-photo-3"
     }
    ],
    "extraFiles": []
@@ -646,7 +678,8 @@
    "note": "",
    "occ": [
     {
-     "file": "locations/yatap/index.html"
+     "file": "locations/yatap/index.html",
+     "id": "yatap-hero"
     }
    ],
    "extraFiles": []
@@ -664,7 +697,8 @@
    "note": "",
    "occ": [
     {
-     "file": "locations/yatap/index.html"
+     "file": "locations/yatap/index.html",
+     "id": "yatap-photo-1"
     }
    ],
    "extraFiles": []
@@ -682,7 +716,8 @@
    "note": "",
    "occ": [
     {
-     "file": "locations/yatap/index.html"
+     "file": "locations/yatap/index.html",
+     "id": "yatap-photo-2"
     }
    ],
    "extraFiles": []
@@ -700,7 +735,8 @@
    "note": "",
    "occ": [
     {
-     "file": "locations/yatap/index.html"
+     "file": "locations/yatap/index.html",
+     "id": "yatap-photo-3"
     }
    ],
    "extraFiles": []
@@ -718,7 +754,8 @@
    "note": "",
    "occ": [
     {
-     "file": "locations/yatap/index.html"
+     "file": "locations/yatap/index.html",
+     "id": "yatap-photo-4"
     }
    ],
    "extraFiles": []
@@ -736,10 +773,12 @@
    "note": "홈 · 미술공방 후기 영역에 함께 나옵니다",
    "occ": [
     {
-     "file": "index.html"
+     "file": "index.html",
+     "id": "review-art-oneday"
     },
     {
-     "file": "art/index.html"
+     "file": "art/index.html",
+     "id": "review-art-oneday"
     }
    ],
    "extraFiles": []
@@ -757,10 +796,12 @@
    "note": "홈 · 미술공방 후기 영역에 함께 나옵니다",
    "occ": [
     {
-     "file": "index.html"
+     "file": "index.html",
+     "id": "review-art-backdrop"
     },
     {
-     "file": "art/index.html"
+     "file": "art/index.html",
+     "id": "review-art-backdrop"
     }
    ],
    "extraFiles": []
@@ -778,10 +819,12 @@
    "note": "홈 · 미술공방 후기 영역에 함께 나옵니다",
    "occ": [
     {
-     "file": "index.html"
+     "file": "index.html",
+     "id": "review-art-regular"
     },
     {
-     "file": "art/index.html"
+     "file": "art/index.html",
+     "id": "review-art-regular"
     }
    ],
    "extraFiles": []
@@ -799,10 +842,12 @@
    "note": "홈 · 퍼스널컬러 후기 영역에 함께 나옵니다",
    "occ": [
     {
-     "file": "index.html"
+     "file": "index.html",
+     "id": "review-color-package"
     },
     {
-     "file": "personal-color/index.html"
+     "file": "personal-color/index.html",
+     "id": "review-color-package"
     }
    ],
    "extraFiles": []
@@ -820,10 +865,12 @@
    "note": "홈 · 퍼스널컬러 후기 영역에 함께 나옵니다",
    "occ": [
     {
-     "file": "index.html"
+     "file": "index.html",
+     "id": "review-color-1on1"
     },
     {
-     "file": "personal-color/index.html"
+     "file": "personal-color/index.html",
+     "id": "review-color-1on1"
     }
    ],
    "extraFiles": []
@@ -841,10 +888,12 @@
    "note": "홈 · 퍼스널컬러 후기 영역에 함께 나옵니다",
    "occ": [
     {
-     "file": "index.html"
+     "file": "index.html",
+     "id": "review-color-jukjeon"
     },
     {
-     "file": "personal-color/index.html"
+     "file": "personal-color/index.html",
+     "id": "review-color-jukjeon"
     }
    ],
    "extraFiles": []
