@@ -399,6 +399,12 @@
   function renderChips() {
     var box = $('edRatios');
     box.textContent = '';
+    if (state.slot && state.slot.id === 'og-image') {
+      box.hidden = true;
+      $('ratioNote').textContent = '공유 카드는 1200×630 비율로만 저장됩니다. 사진을 골라 가운데를 맞춰 주세요.';
+      return;
+    }
+    box.hidden = false;
     C.RATIO_ORDER.forEach(function (r) {
       var b = document.createElement('button');
       b.type = 'button';
@@ -411,6 +417,7 @@
   }
 
   function updateRatioNote() {
+    if (state.slot && state.slot.id === 'og-image') return;
     var r = state.ratio;
     var note = $('ratioNote');
     var base = state.slot && state.slot.fit === ''
