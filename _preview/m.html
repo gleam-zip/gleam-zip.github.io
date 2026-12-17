@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>preview</title>
+<style>html,body{margin:0;padding:0;background:#fff}iframe{display:block;width:390px;border:0;margin:0}</style>
+</head>
+<body>
+<iframe id="f" scrolling="no"></iframe>
+<script>
+var q = new URLSearchParams(location.search);
+var u = q.get('u') || '/links/';
+var w = q.get('w') || '390';
+var f = document.getElementById('f');
+f.style.width = w + 'px';
+f.src = u;
+function fit(){
+  try{
+    var d = f.contentDocument;
+    var h = Math.max(d.documentElement.scrollHeight, d.body.scrollHeight);
+    f.style.height = h + 'px';
+  }catch(e){}
+}
+f.addEventListener('load', function(){ fit(); setTimeout(fit, 500); setTimeout(fit, 1500); setTimeout(fit, 3000); });
+</script>
+</body>
+</html>
