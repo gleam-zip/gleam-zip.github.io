@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#fdfcfe">
+<title>사진 관리 · 그림꽃집</title>
+<link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="stylesheet" href="/admin/admin.css?v=1">
+</head>
+<body>
+
+<header class="bar">
+  <a class="mark" href="/admin/">그림꽃집</a>
+  <span class="bar-sub">사진 관리</span>
+  <button class="link" id="lockBtn" type="button" hidden>잠그기</button>
+</header>
+
+<main id="app">
+
+  <!-- 1. 비밀번호 -->
+  <section class="screen gate" id="gate" hidden>
+    <h1>사진 관리</h1>
+    <p class="lead">홈페이지에 들어간 모든 사진을 이 화면에서 보고, 바꾸고, 비율을 정할 수 있습니다.</p>
+    <form id="gateForm" autocomplete="on">
+      <label for="pw">관리자 비밀번호</label>
+      <input id="pw" name="password" type="password" inputmode="text" autocomplete="current-password" required>
+      <button class="btn" type="submit" id="gateBtn">들어가기</button>
+    </form>
+    <p class="msg" id="gateMsg" role="alert"></p>
+  </section>
+
+  <!-- 2. 토큰 설정 -->
+  <section class="screen" id="setup" hidden>
+    <h1>처음 한 번만 설정</h1>
+    <p class="lead">사진을 실제로 바꾸려면 GitHub 열쇠(토큰)가 필요합니다. 토큰은 이 기기 브라우저에만 저장되고, 서버에는 보내지 않습니다.</p>
+
+    <details class="steps" id="stepsBox">
+      <summary>토큰 만드는 순서 (1분)</summary>
+      <ol>
+        <li>아래 <b>GitHub에서 토큰 만들기</b>를 누릅니다. (로그인이 안 되어 있으면 먼저 로그인)</li>
+        <li><b>Token name</b> 칸에 <code>gleamflower-photo-admin</code> 이라고 적습니다.</li>
+        <li><b>Expiration</b>은 원하는 기간(예: 1년)으로 둡니다.</li>
+        <li><b>Repository access</b>에서 <b>Only select repositories</b>를 고르고 <code>gleam-zip/gleam-zip.github.io</code> 하나만 선택합니다.</li>
+        <li><b>Repository permissions</b>에서 <b>Contents</b>를 <b>Read and write</b>로 바꿉니다. 다른 권한은 건드리지 않습니다.</li>
+        <li>맨 아래 <b>Generate token</b>을 누르고, 화면에 한 번만 보이는 <code>github_pat_…</code> 값을 복사합니다.</li>
+        <li>아래 칸에 붙여넣고 <b>연결하기</b>를 누릅니다.</li>
+      </ol>
+    </details>
+
+    <a class="btn ghost" href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer" id="patLink">GitHub에서 토큰 만들기 ↗</a>
+
+    <form id="tokenForm">
+      <label for="token">토큰 (github_pat_…)</label>
+      <input id="token" type="password" autocomplete="off" spellcheck="false" autocapitalize="off" placeholder="github_pat_">
+      <button class="btn" type="submit" id="tokenBtn">연결하기</button>
+    </form>
+    <p class="msg" id="setupMsg" role="alert"></p>
+
+    <button class="link" type="button" id="skipToken">토큰 없이 목록만 보기</button>
+  </section>
+
+  <!-- 3. 사진 목록 -->
+  <section class="screen" id="list" hidden>
+    <div class="list-head">
+      <h1>사진 목록</h1>
+      <p class="lead" id="listLead"></p>
+    </div>
+    <nav class="pagenav" id="pageNav" aria-label="페이지"></nav>
+    <div id="groups"></div>
+    <p class="foot-note">저장하면 홈페이지에 바로 반영됩니다(보통 1분 안에). 잘못 바꿨다면 같은 자리에서 다시 고르면 됩니다.</p>
+  </section>
+
+  <!-- 4. 사진 편집 -->
+  <section class="screen editor" id="editor" hidden>
+    <div class="ed-top">
+      <button class="link" type="button" id="edBack">← 목록</button>
+      <a class="link" id="edPageLink" href="/" target="_blank" rel="noopener noreferrer">페이지 보기 ↗</a>
+    </div>
+    <h2 id="edTitle">사진 바꾸기</h2>
+    <p class="note" id="edNote"></p>
+
+    <div class="canvas-wrap" id="canvasWrap">
+      <canvas id="edCanvas" aria-label="사진 미리보기"></canvas>
+    </div>
+
+    <div class="chips" id="edRatios" role="group" aria-label="사진 비율"></div>
+    <p class="ratio-note" id="ratioNote"></p>
+
+    <div class="zoom-row">
+      <label for="edZoom">확대</label>
+      <input id="edZoom" type="range" min="1" max="3" step="0.01" value="1" aria-label="확대 정도">
+    </div>
+    <p class="hint">사진을 손가락으로 끌어 위치를 맞출 수 있습니다. 원본 그대로를 고르면 잘리지 않고 전체가 보입니다.</p>
+
+    <div class="ed-actions">
+      <button class="btn ghost" type="button" id="edPick">다른 사진 고르기</button>
+      <input id="edFile" type="file" accept="image/*" hidden>
+      <button class="btn" type="button" id="edSave">저장하고 홈페이지에 반영</button>
+    </div>
+
+    <div class="status" id="edStatus" role="status" aria-live="polite"></div>
+  </section>
+
+</main>
+
+<script src="/admin/admin-core.js?v=1"></script>
+<script src="/admin/admin.js?v=1"></script>
+</body>
+</html>
