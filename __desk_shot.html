@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>desktop shot harness</title>
+<style>
+  html,body{margin:0;padding:0;background:#fff}
+  #f{display:block;width:1440px;border:0;margin:0}
+</style>
+</head>
+<body>
+<iframe id="f" src="/?shot=1" scrolling="no"></iframe>
+<script>
+  var f = document.getElementById('f');
+  f.addEventListener('load', function () {
+    try {
+      var d = f.contentDocument;
+      var h = Math.max(d.body.scrollHeight, d.documentElement.scrollHeight);
+      f.style.height = h + 'px';
+      document.title = 'shot ' + h;
+    } catch (e) { document.title = 'shot error'; }
+  });
+</script>
+</body>
+</html>
