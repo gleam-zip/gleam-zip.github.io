@@ -4,22 +4,34 @@
 <meta charset="utf-8">
 <title>desktop shot harness</title>
 <style>
-  html,body{margin:0;padding:0;background:#fff}
+  html,body{margin:0;padding:0;background:#fff;overflow:hidden}
   #f{display:block;width:1440px;border:0;margin:0}
 </style>
 </head>
 <body>
-<iframe id="f" title="그림꽃집 홈 전체 화면" aria-label="그림꽃집 홈 전체 화면" src="/?shot=1" scrolling="no"></iframe>
+<iframe id="f" title="그림꽃집 홈 전체 화면" src="/?shot=1"></iframe>
 <script>
-  var f = document.getElementById('f');
-  f.addEventListener('load', function () {
-    try {
-      var d = f.contentDocument;
-      var h = Math.max(d.body.scrollHeight, d.documentElement.scrollHeight);
-      f.style.height = h + 'px';
-      document.title = 'shot ' + h;
-    } catch (e) { document.title = 'shot error'; }
-  });
+  (function () {
+    var q = new URLSearchParams(location.search);
+    var f = document.getElementById('f');
+    var h = Number(q.get('h') || 0);
+    var y = Number(q.get('y') || 0);
+    var cta = q.get('cta') === '1';
+    if (h) f.style.height = h + 'px';
+    f.addEventListener('load', function () {
+      try {
+        var d = f.contentDocument;
+        if (!h) f.style.height = Math.max(d.body.scrollHeight, d.documentElement.scrollHeight) + 'px';
+        if (!cta) {
+          var s = d.createElement('style');
+          s.textContent = '#gg7-floating,.float-cta,.float-reserve{display:none!important}';
+          d.head.appendChild(s);
+        }
+        f.contentWindow.scrollTo(0, y);
+        document.title = 'shot h=' + f.style.height + ' y=' + y;
+      } catch (e) { document.title = 'shot error ' + e.message; }
+    });
+  })();
 </script>
 </body>
 </html>
