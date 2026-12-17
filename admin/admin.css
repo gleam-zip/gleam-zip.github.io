@@ -231,6 +231,7 @@ input:focus-visible, button:focus-visible, a:focus-visible, summary:focus-visibl
 .foot-note { font-size: 12px; color: var(--ink-soft); border-top: 1px solid var(--line); padding-top: 16px; margin-top: 34px; }
 
 /* 편집 */
+#editor { padding-bottom: 108px; }
 .editor .ed-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
 .editor h2 { margin-top: 10px; }
 .note { font-size: 12.5px; color: var(--ink-soft); margin: 0 0 14px; }
