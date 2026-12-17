@@ -15,14 +15,20 @@ var w = q.get('w') || '390';
 var f = document.getElementById('f');
 f.style.width = w + 'px';
 f.src = u;
+function eager(d){
+  try{
+    d.querySelectorAll('img[loading="lazy"]').forEach(function(i){ i.loading = 'eager'; });
+  }catch(e){}
+}
 function fit(){
   try{
     var d = f.contentDocument;
+    eager(d);
     var h = Math.max(d.documentElement.scrollHeight, d.body.scrollHeight);
     f.style.height = h + 'px';
   }catch(e){}
 }
-f.addEventListener('load', function(){ fit(); setTimeout(fit, 500); setTimeout(fit, 1500); setTimeout(fit, 3000); });
+f.addEventListener('load', function(){ fit(); setTimeout(fit, 400); setTimeout(fit, 1200); setTimeout(fit, 2500); setTimeout(fit, 4500); });
 </script>
 </body>
 </html>
