@@ -88,14 +88,14 @@
 #site-color .philosophy p{font-size:14px;color:#6e6e6a;line-height:2;margin:0}
 #site-color .programs{background:#f7f7f5}
 #site-color .program-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
-#site-color .program{background:white;border:1px solid #e7e7e4;border-radius:4px;overflow:hidden;box-shadow:0 8px 27px rgba(44,44,42,.025);min-height:270px;display:grid;grid-template-columns:39% 61%}
+#site-color .program{background:white;border:1px solid #e7e7e4;border-radius:4px;overflow:hidden;box-shadow:0 8px 27px rgba(44,44,42,.025);min-height:270px;display:grid;grid-template-columns:1fr}
 #site-color .program-art{display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;min-height:0}
 #site-color .program-art.one{background:linear-gradient(155deg,#d8d8d5,#e7e7e4)}
 #site-color .program-art.two{background:linear-gradient(155deg,#d8d8d5,#f7f7f5)}
 #site-color .program-art.three{background:linear-gradient(155deg,#e7e7e4,#e7e7e4)}
 #site-color .program-art{background:#efefec}
 #site-color .program-art img.gg-photo{display:block;width:100%;height:auto;object-fit:contain}
-#site-color .program.wide{grid-column:1/-1;grid-template-columns:32% 68%}
+#site-color .program.wide{grid-column:1/-1;grid-template-columns:1fr}
 #site-color .program.wide .program-art{min-height:0}
 #site-color .program.wide .program-copy{padding:33px 36px 31px}
 #site-color .program.wide .program-copy h3{font-size:25px}
