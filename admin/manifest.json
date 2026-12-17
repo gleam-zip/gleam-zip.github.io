@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T08:56:17+09:00",
+ "updated": "2026-12-18T08:58:49+09:00",
  "repo": "gleam-zip/gleam-zip.github.io",
  "branch": "main",
  "pages": [
@@ -58,10 +58,10 @@
    "page": "home",
    "anchor": "#home",
    "label": "히어로 — 겨울 오두막 큰 사진",
-   "file": "/assets/photos/home-hero-winter-20261218085617.webp",
-   "w": 1163,
-   "h": 1600,
-   "fit": "original",
+   "file": "/assets/photos/home-hero-winter.webp",
+   "w": 1100,
+   "h": 1467,
+   "fit": "",
    "box": "home-hero-winter",
    "note": "홈 맨 위 오른쪽 큰 사진",
    "occ": [
@@ -134,10 +134,10 @@
    "page": "home",
    "anchor": "#art",
    "label": "미술공방 소개 — 수강생 작품",
-   "file": "/assets/photos/art-studio-cherry-back.webp",
-   "w": 1300,
-   "h": 1142,
-   "fit": "",
+   "file": "/assets/photos/home-feature-art-20261218085849.webp",
+   "w": 1600,
+   "h": 1200,
+   "fit": "original",
    "box": "home-feature-art",
    "note": "",
    "occ": [
