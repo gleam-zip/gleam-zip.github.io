@@ -41,10 +41,11 @@
   .sec-count{font-size:11px;color:var(--mute);letter-spacing:.06em}
 
   .row{display:flex;align-items:center;justify-content:space-between;gap:14px;border:1px solid var(--line);border-radius:4px;padding:17px 18px;background:#fff;transition:border-color .18s,background .18s}
+  .row > span:first-child{min-width:0}
   .row + .row{margin-top:9px}
   .row:hover,.row:focus-visible{border-color:var(--ink);background:var(--soft)}
-  .row-name{font-size:14.5px;font-weight:600;letter-spacing:-.01em}
-  .row-sub{margin-top:3px;font-size:11.5px;color:var(--mute);letter-spacing:.01em}
+  .row-name{display:block;font-size:14.5px;font-weight:600;letter-spacing:-.01em}
+  .row-sub{display:block;margin-top:4px;font-size:11.5px;color:var(--mute);letter-spacing:.01em;line-height:1.6}
   .go{flex:none;display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:36px;padding:0 14px;border-radius:6px;background:var(--ink);color:#fff;font-size:11.5px;font-weight:600;letter-spacing:.04em}
   .go.ghost{background:#fff;color:var(--ink);border:1px solid var(--line-2)}
   .row:hover .go.ghost{border-color:var(--ink)}
