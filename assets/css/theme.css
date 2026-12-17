@@ -441,3 +441,13 @@ h1{font-weight:600!important}
   #site-art .review-visual{height:420px}
   #site-art .review-mosaic > :nth-child(n+2){display:none}
 }
+#site-art .gallery-grid{grid-template-columns:repeat(3,1fr);gap:16px}
+#site-art .art-thumb{height:330px}
+@media (max-width:1080px){
+  #site-art .gallery-grid{grid-template-columns:repeat(2,1fr)}
+  #site-art .art-thumb{height:280px}
+}
+@media (max-width:600px){
+  #site-art .gallery-grid{grid-template-columns:repeat(2,1fr);gap:8px}
+  #site-art .art-thumb{height:205px}
+}
