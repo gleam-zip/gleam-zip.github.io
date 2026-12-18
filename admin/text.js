@@ -528,6 +528,13 @@
         return;
       }
     }
+    var badLink = fields.filter(function (f) {
+      return f.kind === 'link' && !/^https?:\/\//i.test(String(state.values[f.id] || '').trim());
+    });
+    if (badLink.length) {
+      msg('주소는 http:// 또는 https:// 로 시작해야 합니다: ' + badLink[0].label, 'err');
+      return;
+    }
 
     setBusy(true, '바뀐 내용을 정리하는 중…');
     try {
