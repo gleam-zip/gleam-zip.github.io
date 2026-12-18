@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T08:58:49+09:00",
+ "updated": "2026-12-18T09:03:04+09:00",
  "repo": "gleam-zip/gleam-zip.github.io",
  "branch": "main",
  "pages": [
@@ -172,10 +172,10 @@
    "page": "home",
    "anchor": "#owner",
    "label": "원장 소개 — 이아 원장",
-   "file": "/assets/photos/director.webp",
-   "w": 900,
-   "h": 1234,
-   "fit": "",
+   "file": "/assets/photos/director-20261218090304.webp",
+   "w": 1600,
+   "h": 1200,
+   "fit": "original",
    "box": "director",
    "note": "홈 · 미술공방 · 원장 소개 페이지에 함께 나옵니다",
    "occ": [
