@@ -300,6 +300,116 @@ input:focus-visible, button:focus-visible, a:focus-visible, summary:focus-visibl
 .status.err { color: #a33; }
 .status.ok { color: #3a6b45; }
 
+/* 탭 */
+.tabs {
+  display: flex;
+  position: sticky;
+  top: 54px;
+  z-index: 9;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  margin: 0 0 4px;
+}
+.tabs[hidden] { display: none; }
+.tabs button {
+  flex: 1 1 0;
+  background: none;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  padding: 12px 4px;
+  font: inherit;
+  font-size: 14px;
+  letter-spacing: .04em;
+  color: var(--ink-soft);
+  cursor: pointer;
+}
+.tabs button[aria-pressed="true"] {
+  color: var(--ink);
+  border-bottom-color: var(--ink);
+  font-weight: 600;
+}
+
+/* 글·내용 */
+#text .list-head .msg { margin-top: 4px; }
+.tgroup { border-top: 1px solid var(--line); padding: 20px 0 4px; }
+#textGroups .tgroup:first-child { border-top: 0; padding-top: 8px; }
+.tgroup-head { display: flex; align-items: baseline; gap: 10px; margin-bottom: 8px; }
+.tgroup-head h2 { font-size: 16.5px; }
+.tgroup-head a {
+  margin-left: auto;
+  font-size: 12px;
+  color: var(--ink-soft);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  white-space: nowrap;
+}
+.tgroup-note { font-size: 12px; color: var(--ink-soft); margin: 0 0 12px; }
+.tfields { display: grid; gap: 16px; }
+.tfield { position: relative; min-width: 0; }
+.tfield label { margin-bottom: 6px; }
+.tfield input,
+.tfield textarea,
+.faq-item input,
+.faq-item textarea {
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  background: #fff;
+  font-family: inherit;
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--ink);
+}
+.tfield textarea { resize: vertical; min-height: 68px; overflow: hidden; }
+.tfield.changed input,
+.tfield.changed textarea { border-color: #c3bda9; background: #fffdf6; }
+.tfield-note { font-size: 11.5px; color: var(--ink-soft); margin: 6px 0 0; line-height: 1.6; }
+.tdirty {
+  position: absolute;
+  top: 0;
+  right: 0;
+  font-size: 10.5px;
+  letter-spacing: .06em;
+  color: #8a6a2f;
+}
+.tdirty[hidden] { display: none; }
+
+.faq-list { display: grid; gap: 12px; margin: 4px 0 8px; }
+.faq-item {
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  background: #fff;
+  padding: 12px 12px 14px;
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+}
+.faq-item-head { display: flex; align-items: center; justify-content: space-between; }
+.faq-num { font-size: 11px; letter-spacing: .1em; color: var(--ink-soft); }
+.faq-item textarea { resize: vertical; min-height: 64px; overflow: hidden; }
+
+.save-bar {
+  position: sticky;
+  bottom: 0;
+  z-index: 6;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 26px;
+  padding: 12px 0 calc(10px + env(safe-area-inset-bottom, 0px));
+  background: var(--paper);
+  border-top: 1px solid var(--line);
+}
+.save-bar #textChanged { font-size: 12px; color: var(--ink-soft); }
+.save-bar #textChanged.on { color: var(--ink); }
+.save-bar .btn { margin: 0; }
+
+@media (min-width: 640px) {
+  .save-bar { flex-direction: row; align-items: center; justify-content: space-between; }
+  .save-bar .btn { width: auto; padding: 11px 22px; }
+}
+
 @media (min-width: 640px) {
   main { padding: 30px 24px 80px; }
   h1 { font-size: 27px; }

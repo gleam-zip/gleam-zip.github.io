@@ -1,0 +1,684 @@
+/* 그림꽃집 글·내용 관리자 — 페이지 문구·지점 정보·FAQ를 고쳐서 한 번에 커밋한다.
+   사진 관리자(admin.js)와 같은 비밀번호·토큰을 쓴다. */
+(function () {
+  'use strict';
+
+  var C = window.GGTextCore;
+  var API = window.GG_API_BASE || 'https://api.github.com';
+  var TOKEN_KEY = 'gg.admin.token';
+  var MANIFEST_PATH = 'admin/text-manifest.json';
+
+  var state = {
+    manifest: null,
+    files: {},
+    values: {},
+    original: {},
+    faq: {},
+    faqOriginal: {},
+    fieldById: {},
+    groupsByPage: {},
+    page: 'home',
+    busy: false,
+    loaded: false,
+    loading: false
+  };
+
+  var $ = function (id) { return document.getElementById(id); };
+
+  document.addEventListener('DOMContentLoaded', function () {
+    loadManifest().catch(function () { /* 탭을 열 때 다시 시도한다 */ });
+  });
+  window.GGText = { open: open };
+
+  /* ---------- 준비 ---------- */
+
+  async function loadManifest() {
+    if (state.manifest) return state.manifest;
+    var res = await fetch('/' + MANIFEST_PATH, { cache: 'no-store' });
+    if (!res.ok) throw new Error('글 목록을 불러오지 못했습니다. 잠시 뒤 새로고침해 주세요.');
+    state.manifest = await res.json();
+    state.fieldById = {};
+    state.groupsByPage = {};
+    state.manifest.groups.forEach(function (g) {
+      (state.groupsByPage[g.page] = state.groupsByPage[g.page] || []).push(g);
+      g.fields.forEach(function (f) { state.fieldById[f.id] = f; });
+    });
+    return state.manifest;
+  }
+
+  function open() {
+    if (state.loaded) { render(); return; }
+    if (state.loading) return;
+    state.loading = true;
+    msg('페이지 글자를 불러오는 중…');
+    boot().then(function () {
+      state.loading = false;
+      msg('');
+      render();
+    }).catch(function (err) {
+      state.loading = false;
+      msg(err && err.message ? err.message : '불러오지 못했습니다.');
+    });
+  }
+
+  async function boot() {
+    await loadManifest();
+    var files = collectFiles();
+    var texts = await Promise.all(files.map(function (f) {
+      return fetch('/' + f, { cache: 'no-store' }).then(function (r) {
+        if (!r.ok) throw new Error(f + ' 페이지를 불러오지 못했습니다 (' + r.status + ').');
+        return r.text();
+      });
+    }));
+    files.forEach(function (f, i) { state.files[f] = texts[i]; });
+    readAll();
+    state.loaded = true;
+  }
+
+  function collectFiles() {
+    var set = {};
+    state.manifest.pages.forEach(function (p) { if (p.file) set[p.file] = 1; });
+    state.manifest.groups.forEach(function (g) {
+      g.fields.forEach(function (f) {
+        (f.occ || []).forEach(function (o) { if (o.file) set[o.file] = 1; });
+        (f.files || []).forEach(function (x) { set[x] = 1; });
+      });
+    });
+    (state.manifest.faq || []).forEach(function (f) { set[f.file] = 1; });
+    return Object.keys(set);
+  }
+
+  function readAll() {
+    Object.keys(state.fieldById).forEach(function (id) {
+      var f = state.fieldById[id];
+      var v = readField(f);
+      state.values[id] = v;
+      state.original[id] = clone(v);
+    });
+    (state.manifest.faq || []).forEach(function (fc) {
+      var items = C.faqItems(state.files[fc.file], fc.list) || [];
+      state.faq[fc.list] = clone(items);
+      state.faqOriginal[fc.list] = clone(items);
+    });
+  }
+
+  function readField(f) {
+    var occ = (f.occ || [])[0];
+    if (!occ) return emptyValue(f.kind);
+    var html = state.files[occ.file];
+    var v = null;
+    if (occ.link) v = C.readLink(html, occ.link);
+    else if (occ.tags) v = C.readTags(html, occ.tags);
+    else if (occ.json) v = C.readJson(html, occ.json);
+    else if (occ.edit) v = C.readText(html, occ.edit);
+    return normalize(f.kind, v);
+  }
+
+  function emptyValue(kind) {
+    if (kind === 'tags' || kind === 'json-array') return [];
+    return '';
+  }
+
+  function normalize(kind, v) {
+    if (kind === 'tags') return Array.isArray(v) ? v.slice() : (v ? String(v).split(',').map(function (s) { return s.trim(); }) : []);
+    if (kind === 'json-array') return Array.isArray(v) ? v.slice() : (v ? [String(v)] : []);
+    return v == null ? '' : String(v);
+  }
+
+  function clone(v) { return JSON.parse(JSON.stringify(v)); }
+
+  function msg(text, kind) {
+    var el = $('textMsg');
+    if (!el) return;
+    el.textContent = text || '';
+    el.className = 'msg' + (kind ? ' ' + kind : '');
+  }
+
+  /* ---------- 화면 ---------- */
+
+  function render() {
+    var pages = state.manifest.pages.filter(function (p) {
+      return (state.groupsByPage[p.id] && state.groupsByPage[p.id].length) || (state.manifest.faq || []).some(function (f) { return f.page === p.id; });
+    });
+    if (!pages.some(function (p) { return p.id === state.page; })) state.page = pages.length ? pages[0].id : 'home';
+
+    var nav = $('textNav');
+    nav.textContent = '';
+    pages.forEach(function (p) {
+      var a = document.createElement('a');
+      a.href = '#' + p.id;
+      a.textContent = p.title;
+      a.dataset.page = p.id;
+      if (p.id === state.page) a.className = 'on';
+      nav.appendChild(a);
+    });
+
+    var wrap = $('textGroups');
+    wrap.textContent = '';
+
+    var groups = state.groupsByPage[state.page] || [];
+    groups.forEach(function (g) {
+      var sec = document.createElement('section');
+      sec.className = 'tgroup';
+      var head = document.createElement('div');
+      head.className = 'tgroup-head';
+      var h = document.createElement('h2');
+      h.textContent = g.title;
+      head.appendChild(h);
+      var page = state.manifest.pages.find(function (p) { return p.id === g.page; });
+      if (page && page.path) {
+        var pl = document.createElement('a');
+        pl.href = page.path;
+        pl.target = '_blank';
+        pl.rel = 'noopener noreferrer';
+        pl.textContent = '페이지 열기 ↗';
+        head.appendChild(pl);
+      }
+      sec.appendChild(head);
+      if (g.note) {
+        var gn = document.createElement('p');
+        gn.className = 'tgroup-note';
+        gn.textContent = g.note;
+        sec.appendChild(gn);
+      }
+      var body = document.createElement('div');
+      body.className = 'tfields';
+      g.fields.forEach(function (f) { body.appendChild(fieldRow(f)); });
+      sec.appendChild(body);
+      wrap.appendChild(sec);
+    });
+
+    (state.manifest.faq || []).forEach(function (fc) {
+      if (fc.page !== state.page) return;
+      wrap.appendChild(faqBlock(fc));
+    });
+
+    updateBar();
+  }
+
+  var seq = 0;
+
+  function fieldRow(f) {
+    var id = 'tf' + (++seq);
+    var box = document.createElement('div');
+    box.className = 'tfield';
+    box.dataset.fieldBox = f.id;
+
+    var label = document.createElement('label');
+    label.setAttribute('for', id);
+    label.textContent = f.label;
+    box.appendChild(label);
+
+    var v = state.values[f.id];
+    var input;
+    if (f.kind === 'line' || f.kind === 'link') {
+      input = document.createElement('input');
+      input.type = f.kind === 'link' ? 'url' : 'text';
+      input.inputMode = f.kind === 'link' ? 'url' : 'text';
+      input.value = v;
+    } else if (f.kind === 'tags') {
+      input = document.createElement('input');
+      input.type = 'text';
+      input.value = (v || []).join(', ');
+      input.placeholder = '쉼표로 구분';
+    } else if (f.kind === 'json-array') {
+      input = document.createElement('textarea');
+      input.rows = Math.min(10, Math.max(3, (v || []).length + 1));
+      input.value = (v || []).join('\n');
+    } else {
+      input = document.createElement('textarea');
+      input.rows = 3;
+      input.value = v;
+      autoGrow(input);
+    }
+    input.id = id;
+    input.dataset.field = f.id;
+    box.appendChild(input);
+
+    var help = document.createElement('p');
+    help.className = 'tfield-note';
+    var bits = [];
+    if (f.kind === 'tags') bits.push('태그는 쉼표(,)로 나눠 적습니다.');
+    if (f.kind === 'json-array') bits.push('한 줄에 하나씩 적습니다.');
+    if (f.kind === 'text' || f.kind === 'json-array') bits.push('줄바꿈한 곳은 그대로 줄이 바뀝니다.');
+    if (f.kind === 'link') bits.push('주소를 바꾸면 이 주소를 쓰는 모든 페이지 버튼이 함께 바뀝니다.');
+    if (f.note) bits.push(f.note);
+    help.textContent = bits.join(' ');
+    if (help.textContent) box.appendChild(help);
+
+    var stateTag = document.createElement('span');
+    stateTag.className = 'tdirty';
+    var changedNow = !sameValue(state.values[f.id], state.original[f.id]);
+    stateTag.hidden = !changedNow;
+    stateTag.textContent = '바뀜';
+    box.appendChild(stateTag);
+    if (changedNow) box.classList.add('changed');
+    return box;
+  }
+
+  function autoGrow(el) {
+    var fit = function () {
+      el.style.height = 'auto';
+      el.style.height = Math.min(320, el.scrollHeight + 2) + 'px';
+    };
+    el.addEventListener('input', fit);
+    setTimeout(fit, 0);
+  }
+
+  function faqBlock(fc) {
+    var sec = document.createElement('section');
+    sec.className = 'tgroup';
+    sec.dataset.faqBlock = fc.list;
+
+    var head = document.createElement('div');
+    head.className = 'tgroup-head';
+    var h = document.createElement('h2');
+    h.textContent = fc.title;
+    head.appendChild(h);
+    var page = state.manifest.pages.find(function (p) { return p.id === fc.page; });
+    if (page) {
+      var pl = document.createElement('a');
+      pl.href = page.path + '#faq';
+      pl.target = '_blank';
+      pl.rel = 'noopener noreferrer';
+      pl.textContent = 'FAQ 보기 ↗';
+      head.appendChild(pl);
+    }
+    sec.appendChild(head);
+
+    var items = state.faq[fc.list] || [];
+    var list = document.createElement('div');
+    list.className = 'faq-list';
+    items.forEach(function (it, i) { list.appendChild(faqItem(fc, it, i)); });
+    if (!items.length) {
+      var empty = document.createElement('p');
+      empty.className = 'tfield-note';
+      empty.textContent = '등록된 질문이 없습니다. 아래에서 추가할 수 있습니다.';
+      list.appendChild(empty);
+    }
+    sec.appendChild(list);
+
+    var add = document.createElement('button');
+    add.type = 'button';
+    add.className = 'btn ghost';
+    add.dataset.faqAdd = fc.list;
+    add.textContent = '+ 질문 추가';
+    sec.appendChild(add);
+
+    var note = document.createElement('p');
+    note.className = 'tfield-note';
+    note.textContent = '답변 끝에 붙은 카카오톡 링크는 그대로 유지됩니다. 질문을 비우면 저장되지 않습니다.';
+    sec.appendChild(note);
+    return sec;
+  }
+
+  function faqItem(fc, it, index) {
+    var box = document.createElement('div');
+    box.className = 'faq-item';
+    box.dataset.item = it.id;
+
+    var head = document.createElement('div');
+    head.className = 'faq-item-head';
+    var num = document.createElement('span');
+    num.className = 'faq-num';
+    num.textContent = 'Q' + (index + 1);
+    head.appendChild(num);
+    var del = document.createElement('button');
+    del.type = 'button';
+    del.className = 'link';
+    del.dataset.faqDel = it.id;
+    del.dataset.faqList = fc.list;
+    del.textContent = '삭제';
+    head.appendChild(del);
+    box.appendChild(head);
+
+    var q = document.createElement('input');
+    q.type = 'text';
+    q.value = it.q || '';
+    q.placeholder = '질문';
+    q.dataset.faqQ = it.id;
+    q.setAttribute('aria-label', '질문');
+    box.appendChild(q);
+
+    var a = document.createElement('textarea');
+    a.rows = 3;
+    a.value = it.a || '';
+    a.placeholder = '답변';
+    a.dataset.faqA = it.id;
+    a.setAttribute('aria-label', '답변');
+    box.appendChild(a);
+    autoGrow(a);
+
+    if (it.tail) {
+      var n = document.createElement('p');
+      n.className = 'tfield-note';
+      n.textContent = '이 답변 뒤에 링크가 그대로 붙습니다.';
+      box.appendChild(n);
+    }
+    return box;
+  }
+
+  /* ---------- 입력 ---------- */
+
+  document.addEventListener('DOMContentLoaded', function () {
+    var wrap = $('textGroups');
+    if (!wrap) return;
+
+    wrap.addEventListener('input', function (e) {
+      var el = e.target;
+      if (el.dataset.field) {
+        var f = state.fieldById[el.dataset.field];
+        state.values[f.id] = parseInput(f.kind, el.value);
+        syncInputs(f.id, el);
+        markDirty(f.id);
+        updateBar();
+        return;
+      }
+      if (el.dataset.faqQ || el.dataset.faqA) {
+        var id = el.dataset.faqQ || el.dataset.faqA;
+        var item = findFaq(id);
+        if (!item) return;
+        if (el.dataset.faqQ) item.q = el.value;
+        else item.a = el.value;
+        updateBar();
+      }
+    });
+
+    wrap.addEventListener('click', function (e) {
+      var add = e.target.closest('button[data-faq-add]');
+      if (add) {
+        var listId = add.dataset.faqAdd;
+        var items = state.faq[listId] || [];
+        items.push({ id: C.nextFaqId(listId, items), q: '', a: '', tail: '' });
+        state.faq[listId] = items;
+        render();
+        return;
+      }
+      var del = e.target.closest('button[data-faq-del]');
+      if (del) {
+        var lid = del.dataset.faqList;
+        state.faq[lid] = (state.faq[lid] || []).filter(function (it) { return it.id !== del.dataset.faqDel; });
+        render();
+        return;
+      }
+    });
+
+    $('textNav').addEventListener('click', function (e) {
+      var a = e.target.closest('a');
+      if (!a) return;
+      state.page = a.dataset.page;
+      render();
+    });
+
+    $('textSave').addEventListener('click', save);
+  });
+
+  function parseInput(kind, raw) {
+    if (kind === 'tags') {
+      return String(raw).split(',').map(function (s) { return s.trim(); }).filter(function (s) { return s !== ''; });
+    }
+    if (kind === 'json-array') {
+      return String(raw).replace(/\r\n?/g, '\n').split('\n').map(function (s) { return s.trim(); }).filter(function (s) { return s !== ''; });
+    }
+    return String(raw);
+  }
+
+  function syncInputs(id, from) {
+    document.querySelectorAll('[data-field]').forEach(function (el) {
+      if (el === from || el.dataset.field !== id) return;
+      var v = state.values[id];
+      el.value = Array.isArray(v) ? v.join(', ') : v;
+    });
+  }
+
+  function findFaq(id) {
+    var found = null;
+    Object.keys(state.faq).forEach(function (k) {
+      (state.faq[k] || []).forEach(function (it) { if (it.id === id) found = it; });
+    });
+    return found;
+  }
+
+  function markDirty(id) {
+    var box = document.querySelector('[data-field-box="' + cssEsc(id) + '"]');
+    if (!box) return;
+    var tag = box.querySelector('.tdirty');
+    if (!tag) return;
+    var changed = !sameValue(state.values[id], state.original[id]);
+    tag.hidden = !changed;
+    box.classList.toggle('changed', changed);
+  }
+
+  function cssEsc(s) { return String(s).replace(/["\\]/g, '\\$&'); }
+
+  function sameValue(a, b) {
+    if (Array.isArray(a) || Array.isArray(b)) return JSON.stringify(a || []) === JSON.stringify(b || []);
+    return String(a == null ? '' : a) === String(b == null ? '' : b);
+  }
+
+  function changedFields() {
+    var out = [];
+    Object.keys(state.fieldById).forEach(function (id) {
+      if (!sameValue(state.values[id], state.original[id])) out.push(state.fieldById[id]);
+    });
+    return out;
+  }
+
+  function changedFaq() {
+    var out = [];
+    (state.manifest.faq || []).forEach(function (fc) {
+      if (!C.sameFaq(state.faq[fc.list] || [], state.faqOriginal[fc.list] || [])) out.push(fc);
+    });
+    return out;
+  }
+
+  function updateBar() {
+    var fields = changedFields();
+    var faqs = changedFaq();
+    var n = fields.length + faqs.length;
+    var bar = $('textChanged');
+    if (!bar) return;
+    bar.textContent = n ? '바뀐 곳 ' + n + '개' : '바뀐 내용 없음';
+    bar.classList.toggle('on', n > 0);
+    $('textSave').disabled = state.busy || n === 0;
+  }
+
+  /* ---------- 저장 ---------- */
+
+  function seoulStamp(d) {
+    var t = new Date(d.getTime() + 9 * 3600 * 1000);
+    return t.toISOString().slice(0, 19) + '+09:00';
+  }
+
+  function encText(str) {
+    var bytes = new TextEncoder().encode(str);
+    var bin = '';
+    var chunk = 0x8000;
+    for (var i = 0; i < bytes.length; i += chunk) {
+      bin += String.fromCharCode.apply(null, bytes.subarray(i, i + chunk));
+    }
+    return btoa(bin);
+  }
+
+  function setBusy(on, text) {
+    state.busy = on;
+    $('textSave').disabled = on;
+    if (text) msg(text);
+    if (!on) updateBar();
+  }
+
+  async function save() {
+    if (state.busy) return;
+    var token = localStorage.getItem(TOKEN_KEY) || '';
+    if (!token) {
+      msg('저장하려면 GitHub 토큰이 필요합니다. 위의 「사진」 탭에서 토큰을 연결해 주세요.', 'err');
+      return;
+    }
+    var fields = changedFields();
+    var faqs = changedFaq();
+    if (!fields.length && !faqs.length) {
+      msg('바뀐 내용이 없습니다.');
+      return;
+    }
+    for (var i = 0; i < faqs.length; i++) {
+      var items = state.faq[faqs[i].list] || [];
+      var blank = items.filter(function (it) { return !String(it.q || '').trim(); });
+      if (blank.length) {
+        msg('질문이 비어 있는 항목이 있습니다. 질문을 채우거나 삭제해 주세요.', 'err');
+        return;
+      }
+    }
+
+    setBusy(true, '바뀐 내용을 정리하는 중…');
+    try {
+      var files = {};
+      fields.forEach(function (f) {
+        if (f.kind === 'link') (f.files || []).forEach(function (x) { files[x] = 1; });
+        else (f.occ || []).forEach(function (o) { files[o.file] = 1; });
+      });
+      faqs.forEach(function (fc) { files[fc.file] = 1; });
+
+      var fresh = {};
+      var names = Object.keys(files);
+      for (var k = 0; k < names.length; k++) {
+        msg('홈페이지 파일을 읽는 중… (' + (k + 1) + '/' + names.length + ')');
+        fresh[names[k]] = await getText(names[k], token);
+      }
+
+      var touched = {};
+      state.manifest.groups.forEach(function (g) {
+        g.fields.forEach(function (field) {
+          if (!fields.some(function (f) { return f.id === field.id; })) return;
+          if (field.kind === 'link') {
+            var oldV = String(state.original[field.id] || '');
+            var newV = String(state.values[field.id] || '').trim();
+            if (!oldV || !newV || oldV === newV) return;
+            (field.files || []).forEach(function (f) {
+              if (fresh[f] == null) return;
+              var t = fresh[f].split(oldV).join(newV);
+              if (t !== fresh[f]) { fresh[f] = t; touched[f] = 1; }
+            });
+          } else {
+            (field.occ || []).forEach(function (occ) {
+              if (fresh[occ.file] == null) return;
+              var before = fresh[occ.file];
+              fresh[occ.file] = C.applyField(fresh[occ.file], occ, state.values[field.id]);
+              if (fresh[occ.file] !== before) touched[occ.file] = 1;
+            });
+          }
+        });
+      });
+
+      faqs.forEach(function (fc) {
+        var before = fresh[fc.file];
+        fresh[fc.file] = C.writeFaq(fresh[fc.file], fc.list, state.faq[fc.list]);
+        if (fresh[fc.file] !== before) touched[fc.file] = 1;
+      });
+
+      var touchedNames = Object.keys(touched);
+      if (!touchedNames.length) throw new Error('바뀐 내용을 페이지에서 찾지 못했습니다. 새로고침한 뒤 다시 시도해 주세요.');
+
+      var manifestNext = JSON.parse(JSON.stringify(state.manifest));
+      manifestNext.updated = seoulStamp(new Date());
+
+      var payload = touchedNames.map(function (p) { return { path: p, b64: encText(fresh[p]) }; });
+      payload.push({ path: MANIFEST_PATH, b64: encText(JSON.stringify(manifestNext, null, 1) + '\n') });
+
+      var labels = fields.map(function (f) { return f.label; }).slice(0, 3);
+      if (faqs.length) labels.push('FAQ');
+      var message = '글·내용 수정: ' + (labels.join(' · ') || '페이지 문구');
+
+      var commit = await commitAll(payload, message, token);
+
+      touchedNames.forEach(function (p) { state.files[p] = fresh[p]; });
+      state.manifest.updated = manifestNext.updated;
+      Object.keys(state.fieldById).forEach(function (id) {
+        state.original[id] = clone(state.values[id]);
+      });
+      faqs.forEach(function (fc) {
+        state.faqOriginal[fc.list] = clone(state.faq[fc.list]);
+      });
+      render();
+      msg('저장했습니다. 홈페이지에 1분 안에 반영됩니다.' + (commit && commit.html_url ? ' ' + commit.html_url : ''), 'ok');
+    } catch (err) {
+      msg(err && err.message ? err.message : String(err), 'err');
+    }
+    setBusy(false);
+  }
+
+  /* ---------- GitHub ---------- */
+
+  function fileError(code, path) {
+    if (code === 401) return '토큰이 만료되었거나 올바르지 않습니다. 「사진」 탭에서 토큰을 다시 넣어 주세요.';
+    if (code === 403) return '이 토큰에 쓰기 권한이 없습니다. Contents 권한이 Read and write 인지 확인해 주세요.';
+    if (code === 404) return '저장소에서 ' + path + ' 파일을 찾지 못했습니다.';
+    if (code === 409 || code === 422) return '방금 다른 곳에서 홈페이지가 수정되었습니다. 잠시 뒤 다시 저장해 주세요.';
+    return 'GitHub에서 오류가 났습니다 (' + code + ').';
+  }
+
+  async function getText(path, token) {
+    var res = await fetch(API + '/repos/' + state.manifest.repo + '/contents/' + path + '?ref=' + state.manifest.branch, {
+      headers: {
+        'Authorization': 'Bearer ' + token,
+        'Accept': 'application/vnd.github.raw',
+        'X-GitHub-Api-Version': '2022-11-28'
+      },
+      cache: 'no-store'
+    });
+    if (!res.ok) throw new Error(fileError(res.status, path));
+    return await res.text();
+  }
+
+  async function gh(path, opts, token) {
+    opts = opts || {};
+    var headers = {
+      'Authorization': 'Bearer ' + token,
+      'Accept': 'application/vnd.github+json',
+      'X-GitHub-Api-Version': '2022-11-28'
+    };
+    if (opts.body) headers['Content-Type'] = 'application/json';
+    var res = await fetch(API + path, {
+      method: opts.method || 'GET',
+      headers: headers,
+      body: opts.body ? JSON.stringify(opts.body) : undefined,
+      cache: 'no-store'
+    });
+    if (!res.ok) throw new Error(fileError(res.status, path));
+    return await res.json();
+  }
+
+  async function commitAll(changes, message, token) {
+    var repo = state.manifest.repo;
+    var branch = state.manifest.branch;
+
+    msg('변경 내용을 만드는 중…');
+    var ref = await gh('/repos/' + repo + '/git/ref/heads/' + branch, {}, token);
+    var baseSha = ref.object.sha;
+    var baseCommit = await gh('/repos/' + repo + '/git/commits/' + baseSha, {}, token);
+
+    var tree = [];
+    for (var i = 0; i < changes.length; i++) {
+      msg('파일을 보내는 중… (' + (i + 1) + '/' + changes.length + ')');
+      var blob = await gh('/repos/' + repo + '/git/blobs', {
+        method: 'POST',
+        body: { content: changes[i].b64, encoding: 'base64' }
+      }, token);
+      tree.push({ path: changes[i].path, mode: '100644', type: 'blob', sha: blob.sha });
+    }
+
+    msg('커밋하는 중…');
+    var newTree = await gh('/repos/' + repo + '/git/trees', {
+      method: 'POST',
+      body: { base_tree: baseCommit.tree.sha, tree: tree }
+    }, token);
+    var commit = await gh('/repos/' + repo + '/git/commits', {
+      method: 'POST',
+      body: { message: message, tree: newTree.sha, parents: [baseSha] }
+    }, token);
+    await gh('/repos/' + repo + '/git/refs/heads/' + branch, {
+      method: 'PATCH',
+      body: { sha: commit.sha, force: false }
+    }, token);
+    return commit;
+  }
+})();

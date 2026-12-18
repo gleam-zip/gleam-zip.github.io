@@ -65,10 +65,30 @@
   }
 
   function show(name) {
-    ['gate', 'setup', 'list', 'editor'].forEach(function (n) {
+    ['gate', 'setup', 'list', 'editor', 'text'].forEach(function (n) {
       $(n).hidden = n !== name;
     });
+    var tabs = $('tabs');
+    if (tabs) {
+      tabs.hidden = name === 'gate';
+      $('tabPhotos').setAttribute('aria-pressed', String(name !== 'text'));
+      $('tabText').setAttribute('aria-pressed', String(name === 'text'));
+    }
     window.scrollTo(0, 0);
+  }
+
+  function toPhotos() {
+    if (state.token) {
+      state.readOnly = false;
+      renderList();
+      show('list');
+    } else if (state.readOnly) {
+      renderList();
+      show('list');
+    } else {
+      $('setupMsg').textContent = '';
+      show('setup');
+    }
   }
 
   function bind() {
@@ -94,8 +114,18 @@
       show('setup');
     });
 
-    $('edBack').addEventListener('click', backToList);
-    $('edPick').addEventListener('click', function () { $('edFile').click(); });
+    $('tabs').addEventListener('click', function (e) {
+      var b = e.target.closest('button[data-tab]');
+      if (!b) return;
+      if (b.dataset.tab === 'text') {
+        show('text');
+        if (window.GGText) window.GGText.open();
+      } else {
+        toPhotos();
+      }
+    });
+
+    $('edBack').addEventListener('click', backToList);    $('edPick').addEventListener('click', function () { $('edFile').click(); });
     $('edFile').addEventListener('change', onPickFile);
     $('edSave').addEventListener('click', onSave);
     $('edZoom').addEventListener('input', function (e) {
