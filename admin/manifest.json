@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T09:03:04+09:00",
+ "updated": "2026-12-18T09:04:44+09:00",
  "repo": "gleam-zip/gleam-zip.github.io",
  "branch": "main",
  "pages": [
@@ -218,10 +218,10 @@
    "page": "art",
    "anchor": "#programs",
    "label": "프로그램 — 성인 정규반",
-   "file": "/assets/photos/art-regular-chandelier.webp",
-   "w": 1075,
-   "h": 1335,
-   "fit": "",
+   "file": "/assets/photos/art-program-regular-20261218090444.webp",
+   "w": 1600,
+   "h": 1200,
+   "fit": "original",
    "box": "art-program-regular",
    "note": "",
    "occ": [
