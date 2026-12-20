@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:58:44+09:00",
+ "updated": "2026-12-21T06:00:57+09:00",
  "repo": "gleam-zip/gleam-zip.github.io",
  "branch": "main",
  "pages": [
@@ -58,10 +58,10 @@
    "page": "home",
    "anchor": "#home",
    "label": "히어로 — 맨 위 왼쪽 큰 사진",
-   "file": "/assets/photos/home-hero-winter-20261218085617.webp",
-   "w": 1163,
-   "h": 1600,
-   "fit": "",
+   "file": "/assets/photos/home-hero-winter-20261221060057.webp",
+   "w": 980,
+   "h": 1242,
+   "fit": "original",
    "box": "home-hero-winter",
    "note": "홈 맨 위 왼쪽 큰 사진 (이젤 앞에서 체리를 그리는 수강생)",
    "occ": [
