@@ -2,7 +2,6 @@
   'use strict';
   var data = window.ggData();
   var $ = function (id) { return document.getElementById(id); };
-  window.ggMenu($('menuTrigger'), $('mobileMenu'), 'show', true);
 
   var seasons = {
     spring: { name: 'WARM & BRIGHT · SPRING', desc: '맑고 생기 있는 웜톤 컬러 예시', c: ['#f5ae94', '#f5d6a1', '#b6d99c', '#9cc9c1', '#f29cb0'], num: '01' },

@@ -2,7 +2,6 @@
   'use strict';
   var data = window.ggData();
   var $ = function (id) { return document.getElementById(id); };
-  window.ggMenu($('menuTrigger'), $('mobileNav'), 'show', true);
 
   var KEY = { '죽전점': 'jukjeon', '야탑점': 'yatap' };
   var KO = { jukjeon: '죽전점', yatap: '야탑점' };

@@ -1,12 +1,5 @@
 (function () {
   'use strict';
-  var floating = document.getElementById('gg7-floating');
-  var footer = document.querySelector('footer');
-  if (floating && footer && 'IntersectionObserver' in window) {
-    new IntersectionObserver(function (entries) {
-      floating.classList.toggle('gg-tucked', entries[0].isIntersecting);
-    }).observe(footer);
-  }
   window.ggSeoulDate = function (now) {
     try { return new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Seoul', year: 'numeric', month: '2-digit', day: '2-digit' }).format(now || new Date()); }
     catch (e) { var d = new Date((now || new Date()).getTime() + 9 * 3600 * 1000); return d.toISOString().slice(0, 10); }

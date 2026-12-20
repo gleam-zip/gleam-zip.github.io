@@ -149,9 +149,7 @@
 .site-location .lb-section{padding:120px 0}
 #site-owner .ow-section{padding:120px 0}
 .site-reviews .rg-section{padding:100px 0}
-#gg7-floating a{background:var(--gg-ink);border-radius:4px;border:1px solid var(--gg-ink);
-  box-shadow:0 10px 24px rgba(0,0,0,.16);font-weight:600;letter-spacing:.05em}
-#gg7-floating .gg8-kakao,#site-booking .gg8-kakao{
+#site-booking .gg8-kakao{
   background:#fff;color:var(--gg-ink);border:1px solid var(--gg-line-2);font-weight:600;box-shadow:none
 }
 #site-booking .gg7-kakao,#site-color .float-reserve .btn{background:var(--gg-ink);color:#fff}
@@ -288,7 +286,6 @@ body{word-break:keep-all;overflow-wrap:break-word}
   
   #site-home .hero-art{min-height:0;padding:20px 16px 18px;gap:8px}
   
-  #gg7-floating{display:none!important}
   #site-color .float-reserve{display:none}
   #site-color .footer{padding-bottom:25px}
 }
@@ -348,7 +345,6 @@ h1{font-weight:600!important}
 }
 @media (max-width:820px){
   
-  #gg7-floating{display:none!important}
   #site-art .float-cta{display:none!important}
   #site-color .float-reserve{display:none}
 }
