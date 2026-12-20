@@ -1,438 +1,2482 @@
 {
- "updated": "2026-12-18T09:30:00+09:00",
+ "updated": "2026-12-21T01:45:00+09:00",
  "repo": "gleam-zip/gleam-zip.github.io",
  "branch": "main",
  "pages": [
-  { "id": "home", "title": "홈", "path": "/", "file": "index.html" },
-  { "id": "art", "title": "미술공방", "path": "/art/", "file": "art/index.html" },
-  { "id": "color", "title": "퍼스널컬러", "path": "/personal-color/", "file": "personal-color/index.html" },
-  { "id": "jukjeon", "title": "죽전점", "path": "/locations/jukjeon/", "file": "locations/jukjeon/index.html" },
-  { "id": "yatap", "title": "야탑점", "path": "/locations/yatap/", "file": "locations/yatap/index.html" },
-  { "id": "director", "title": "원장 소개", "path": "/director/", "file": "director/index.html" },
-  { "id": "reservation", "title": "예약 안내", "path": "/reservation/", "file": "reservation/index.html" },
-  { "id": "links", "title": "링크 허브", "path": "/links/", "file": "links/index.html" },
-  { "id": "common", "title": "공통", "path": "", "file": "" }
+  {
+   "id": "home",
+   "title": "홈",
+   "path": "/",
+   "file": "index.html"
+  },
+  {
+   "id": "art",
+   "title": "미술공방",
+   "path": "/art/",
+   "file": "art/index.html"
+  },
+  {
+   "id": "color",
+   "title": "퍼스널컬러",
+   "path": "/personal-color/",
+   "file": "personal-color/index.html"
+  },
+  {
+   "id": "jukjeon",
+   "title": "죽전점",
+   "path": "/locations/jukjeon/",
+   "file": "locations/jukjeon/index.html"
+  },
+  {
+   "id": "yatap",
+   "title": "야탑점",
+   "path": "/locations/yatap/",
+   "file": "locations/yatap/index.html"
+  },
+  {
+   "id": "director",
+   "title": "원장 소개",
+   "path": "/director/",
+   "file": "director/index.html"
+  },
+  {
+   "id": "reservation",
+   "title": "예약 안내",
+   "path": "/reservation/",
+   "file": "reservation/index.html"
+  },
+  {
+   "id": "links",
+   "title": "링크 허브",
+   "path": "/links/",
+   "file": "links/index.html"
+  },
+  {
+   "id": "common",
+   "title": "공통",
+   "path": "",
+   "file": ""
+  }
  ],
  "groups": [
   {
-   "id": "home-hero", "page": "home", "title": "히어로 (맨 위)",
+   "id": "home-hero",
+   "page": "home",
+   "title": "히어로 (맨 위)",
    "fields": [
-    { "id": "home.hero.title1", "label": "제목 — 앞줄", "kind": "line", "occ": [{ "file": "index.html", "edit": "home.hero.title1" }] },
-    { "id": "home.hero.title2", "label": "제목 — 강조줄", "kind": "line", "occ": [{ "file": "index.html", "edit": "home.hero.title2" }] },
-    { "id": "home.hero.desc", "label": "소개 문구", "kind": "text", "occ": [{ "file": "index.html", "edit": "home.hero.desc" }] }
+    {
+     "id": "home.hero.title1",
+     "label": "제목 — 앞줄",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "edit": "home.hero.title1"
+      }
+     ]
+    },
+    {
+     "id": "home.hero.title2",
+     "label": "제목 — 강조줄",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "edit": "home.hero.title2"
+      }
+     ]
+    },
+    {
+     "id": "home.hero.desc",
+     "label": "소개 문구",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "index.html",
+       "edit": "home.hero.desc"
+      }
+     ]
+    }
    ]
   },
   {
-   "id": "home-experiences", "page": "home", "title": "두 가지 경험 (서비스 카드)",
+   "id": "home-experiences",
+   "page": "home",
+   "title": "두 가지 경험 — 이름",
    "fields": [
-    { "id": "home.experiences.title", "label": "섹션 제목", "kind": "line", "occ": [{ "file": "index.html", "edit": "home.experiences.title" }] },
-    { "id": "home.experiences.sub", "label": "섹션 설명", "kind": "line", "occ": [{ "file": "index.html", "edit": "home.experiences.sub" }] },
-    { "id": "home.experiences.art.title", "label": "미술공방 카드 — 이름", "kind": "line", "occ": [{ "file": "index.html", "edit": "home.experiences.art.title" }] },
-    { "id": "home.experiences.art.desc", "label": "미술공방 카드 — 설명", "kind": "text", "occ": [{ "file": "index.html", "edit": "home.experiences.art.desc" }] },
-    { "id": "home.experiences.art.tags", "label": "미술공방 카드 — 태그", "kind": "tags", "occ": [{ "file": "index.html", "tags": "home.experiences.art.tags" }] },
-    { "id": "home.experiences.color.title", "label": "퍼스널컬러 카드 — 이름", "kind": "line", "occ": [{ "file": "index.html", "edit": "home.experiences.color.title" }] },
-    { "id": "home.experiences.color.desc", "label": "퍼스널컬러 카드 — 설명", "kind": "text", "occ": [{ "file": "index.html", "edit": "home.experiences.color.desc" }] },
-    { "id": "home.experiences.color.tags", "label": "퍼스널컬러 카드 — 태그", "kind": "tags", "occ": [{ "file": "index.html", "tags": "home.experiences.color.tags" }] }
+    {
+     "id": "home.experiences.title",
+     "label": "섹션 제목",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "edit": "home.experiences.title"
+      }
+     ]
+    },
+    {
+     "id": "home.experiences.sub",
+     "label": "섹션 설명",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "edit": "home.experiences.sub"
+      }
+     ]
+    },
+    {
+     "id": "home.experiences.art.title",
+     "label": "미술공방 카드 — 이름",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "edit": "home.experiences.art.title"
+      }
+     ]
+    },
+    {
+     "id": "home.experiences.color.title",
+     "label": "퍼스널컬러 카드 — 이름",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "edit": "home.experiences.color.title"
+      }
+     ]
+    }
    ]
   },
   {
-   "id": "home-feature", "page": "home", "title": "미술 · 컬러 소개",
+   "id": "home-feature",
+   "page": "home",
+   "title": "미술 · 컬러 소개",
    "fields": [
-    { "id": "home.feature.art.title", "label": "미술 소개 제목", "kind": "text", "occ": [{ "file": "index.html", "edit": "home.feature.art.title" }] },
-    { "id": "home.feature.art.desc", "label": "미술 소개 문구", "kind": "text", "occ": [{ "file": "index.html", "edit": "home.feature.art.desc" }] },
-    { "id": "home.feature.color.title", "label": "컬러 소개 제목", "kind": "text", "occ": [{ "file": "index.html", "edit": "home.feature.color.title" }] },
-    { "id": "home.feature.color.desc", "label": "컬러 소개 문구", "kind": "text", "occ": [{ "file": "index.html", "edit": "home.feature.color.desc" }] }
+    {
+     "id": "home.feature.art.title",
+     "label": "미술 소개 제목",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "index.html",
+       "edit": "home.feature.art.title"
+      }
+     ]
+    },
+    {
+     "id": "home.feature.art.desc",
+     "label": "미술 소개 문구",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "index.html",
+       "edit": "home.feature.art.desc"
+      }
+     ]
+    },
+    {
+     "id": "home.feature.color.title",
+     "label": "컬러 소개 제목",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "index.html",
+       "edit": "home.feature.color.title"
+      }
+     ]
+    },
+    {
+     "id": "home.feature.color.desc",
+     "label": "컬러 소개 문구",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "index.html",
+       "edit": "home.feature.color.desc"
+      }
+     ]
+    }
    ]
   },
   {
-   "id": "home-reviews", "page": "home", "title": "후기",
+   "id": "home-reviews",
+   "page": "home",
+   "title": "후기",
    "fields": [
-    { "id": "home.reviews.sub", "label": "후기 섹션 설명 (건수 포함)", "kind": "text", "note": "후기 건수가 바뀌면 이 문장의 숫자도 함께 고쳐 주세요.", "occ": [{ "file": "index.html", "edit": "home.reviews.sub" }] },
-    { "id": "home.reviews.pill", "label": "후기 건수 표시", "kind": "line", "occ": [{ "file": "index.html", "edit": "home.reviews.pill" }] }
+    {
+     "id": "home.reviews.sub",
+     "label": "후기 섹션 설명 (건수 포함)",
+     "kind": "text",
+     "note": "후기 건수가 바뀌면 이 문장의 숫자도 함께 고쳐 주세요.",
+     "occ": [
+      {
+       "file": "index.html",
+       "edit": "home.reviews.sub"
+      }
+     ]
+    },
+    {
+     "id": "home.reviews.pill",
+     "label": "후기 건수 표시",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "edit": "home.reviews.pill"
+      }
+     ]
+    }
    ]
   },
   {
-   "id": "home-owner", "page": "home", "title": "원장 소개",
+   "id": "home-owner",
+   "page": "home",
+   "title": "원장 소개",
    "fields": [
-    { "id": "home.owner.title", "label": "제목", "kind": "text", "occ": [{ "file": "index.html", "edit": "home.owner.title" }] },
-    { "id": "home.owner.desc", "label": "소개 문구", "kind": "text", "occ": [{ "file": "index.html", "edit": "home.owner.desc" }] }
+    {
+     "id": "home.owner.title",
+     "label": "제목",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "index.html",
+       "edit": "home.owner.title"
+      }
+     ]
+    },
+    {
+     "id": "home.owner.desc",
+     "label": "소개 문구",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "index.html",
+       "edit": "home.owner.desc"
+      }
+     ]
+    }
    ]
   },
   {
-   "id": "home-branch", "page": "home", "title": "지점 안내",
+   "id": "home-branch",
+   "page": "home",
+   "title": "지점 안내",
    "fields": [
-    { "id": "home.branches.title", "label": "제목", "kind": "line", "occ": [{ "file": "index.html", "edit": "home.branches.title" }] },
-    { "id": "home.branches.sub", "label": "설명", "kind": "text", "occ": [{ "file": "index.html", "edit": "home.branches.sub" }] }
+    {
+     "id": "home.branches.title",
+     "label": "제목",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "edit": "home.branches.title"
+      }
+     ]
+    },
+    {
+     "id": "home.branches.sub",
+     "label": "설명",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "index.html",
+       "edit": "home.branches.sub"
+      }
+     ]
+    }
    ]
   },
   {
-   "id": "home-end", "page": "home", "title": "마무리 문구",
+   "id": "home-end",
+   "page": "home",
+   "title": "마무리 문구",
    "fields": [
-    { "id": "home.cta.title", "label": "제목", "kind": "line", "occ": [{ "file": "index.html", "edit": "home.cta.title" }] },
-    { "id": "home.cta.desc", "label": "문구", "kind": "text", "occ": [{ "file": "index.html", "edit": "home.cta.desc" }] }
-   ]
-  },
-
-  {
-   "id": "art-hero", "page": "art", "title": "히어로 (맨 위)",
-   "fields": [
-    { "id": "art.hero.title1", "label": "제목 — 앞줄", "kind": "line", "occ": [{ "file": "art/index.html", "edit": "art.hero.title1" }] },
-    { "id": "art.hero.title2", "label": "제목 — 강조줄", "kind": "line", "occ": [{ "file": "art/index.html", "edit": "art.hero.title2" }] },
-    { "id": "art.hero.desc", "label": "소개 문구", "kind": "text", "occ": [{ "file": "art/index.html", "edit": "art.hero.desc" }] }
-   ]
-  },
-  {
-   "id": "art-about", "page": "art", "title": "공방 소개 문구",
-   "fields": [
-    { "id": "art.quote.title1", "label": "제목 — 앞줄", "kind": "line", "occ": [{ "file": "art/index.html", "edit": "art.quote.title1" }] },
-    { "id": "art.quote.title2", "label": "제목 — 강조줄", "kind": "line", "occ": [{ "file": "art/index.html", "edit": "art.quote.title2" }] },
-    { "id": "art.quote.desc", "label": "소개 문구", "kind": "text", "occ": [{ "file": "art/index.html", "edit": "art.quote.desc" }] }
-   ]
-  },
-  {
-   "id": "art-programs", "page": "art", "title": "프로그램 안내",
-   "fields": [
-    { "id": "art.programs.title", "label": "섹션 제목", "kind": "line", "occ": [{ "file": "art/index.html", "edit": "art.programs.title" }] },
-    { "id": "art.programs.sub", "label": "섹션 설명", "kind": "text", "occ": [{ "file": "art/index.html", "edit": "art.programs.sub" }] },
-    { "id": "art.program.adult.title", "label": "성인 정규반 — 카드 이름", "kind": "line", "occ": [{ "file": "art/index.html", "edit": "art.program.adult.title" }] },
-    { "id": "art.program.adult.desc", "label": "성인 정규반 — 카드 설명", "kind": "text", "occ": [{ "file": "art/index.html", "edit": "art.program.adult.desc" }] },
-    { "id": "art.program.adult.tags", "label": "성인 정규반 — 카드 태그 (카드와 상세 창 함께)", "kind": "tags", "occ": [{ "file": "art/index.html", "tags": "art.program.adult.tags" }, { "file": "art/index.html", "json": "programs.adult.tags" }] },
-    { "id": "art.program.adult.summary", "label": "성인 정규반 — 상세 창 요약", "kind": "text", "occ": [{ "file": "art/index.html", "json": "programs.adult.summary" }] },
-    { "id": "art.program.adult.details", "label": "성인 정규반 — 상세 안내 (한 줄에 하나)", "kind": "json-array", "occ": [{ "file": "art/index.html", "json": "programs.adult.details" }] },
-    { "id": "art.program.oneday.title", "label": "원데이 클래스 — 카드 이름", "kind": "line", "occ": [{ "file": "art/index.html", "edit": "art.program.oneday.title" }] },
-    { "id": "art.program.oneday.desc", "label": "원데이 클래스 — 카드 설명", "kind": "text", "occ": [{ "file": "art/index.html", "edit": "art.program.oneday.desc" }] },
-    { "id": "art.program.oneday.tags", "label": "원데이 클래스 — 카드 태그 (카드와 상세 창 함께)", "kind": "tags", "occ": [{ "file": "art/index.html", "tags": "art.program.oneday.tags" }, { "file": "art/index.html", "json": "programs.oneday.tags" }] },
-    { "id": "art.program.oneday.summary", "label": "원데이 클래스 — 상세 창 요약", "kind": "text", "occ": [{ "file": "art/index.html", "json": "programs.oneday.summary" }] },
-    { "id": "art.program.oneday.details", "label": "원데이 클래스 — 상세 안내 (한 줄에 하나)", "kind": "json-array", "occ": [{ "file": "art/index.html", "json": "programs.oneday.details" }] },
-    { "id": "art.programs.note", "label": "프로그램 아래 안내 문구", "kind": "text", "occ": [{ "file": "art/index.html", "edit": "art.programs.note" }] }
+    {
+     "id": "home.cta.title",
+     "label": "제목",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "edit": "home.cta.title"
+      }
+     ]
+    },
+    {
+     "id": "home.cta.desc",
+     "label": "문구",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "index.html",
+       "edit": "home.cta.desc"
+      }
+     ]
+    }
    ]
   },
   {
-   "id": "art-reviews", "page": "art", "title": "후기 · 원장 소개",
+   "id": "art-hero",
+   "page": "art",
+   "title": "히어로 (맨 위)",
    "fields": [
-    { "id": "art.reviews.title", "label": "후기 제목", "kind": "text", "occ": [{ "file": "art/index.html", "edit": "art.reviews.title" }] },
-    { "id": "art.reviews.desc", "label": "후기 설명", "kind": "text", "occ": [{ "file": "art/index.html", "edit": "art.reviews.desc" }] },
-    { "id": "art.owner.title", "label": "원장 소개 제목", "kind": "text", "occ": [{ "file": "art/index.html", "edit": "art.owner.title" }] },
-    { "id": "art.owner.desc", "label": "원장 소개 문구", "kind": "text", "occ": [{ "file": "art/index.html", "edit": "art.owner.desc" }] }
+    {
+     "id": "art.hero.title1",
+     "label": "제목 — 앞줄",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "art/index.html",
+       "edit": "art.hero.title1"
+      }
+     ]
+    },
+    {
+     "id": "art.hero.title2",
+     "label": "제목 — 강조줄",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "art/index.html",
+       "edit": "art.hero.title2"
+      }
+     ]
+    },
+    {
+     "id": "art.hero.desc",
+     "label": "소개 문구",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "art/index.html",
+       "edit": "art.hero.desc"
+      }
+     ]
+    }
    ]
   },
   {
-   "id": "art-end", "page": "art", "title": "마무리 문구",
+   "id": "art-about",
+   "page": "art",
+   "title": "공방 소개 문구",
    "fields": [
-    { "id": "art.cta.title", "label": "제목", "kind": "line", "occ": [{ "file": "art/index.html", "edit": "art.cta.title" }] },
-    { "id": "art.cta.desc", "label": "문구", "kind": "text", "occ": [{ "file": "art/index.html", "edit": "art.cta.desc" }] }
-   ]
-  },
-
-  {
-   "id": "color-hero", "page": "color", "title": "히어로 (맨 위)",
-   "fields": [
-    { "id": "color.hero.title1", "label": "제목 — 앞줄", "kind": "line", "occ": [{ "file": "personal-color/index.html", "edit": "color.hero.title1" }] },
-    { "id": "color.hero.title2", "label": "제목 — 강조줄", "kind": "line", "occ": [{ "file": "personal-color/index.html", "edit": "color.hero.title2" }] },
-    { "id": "color.hero.desc", "label": "소개 문구", "kind": "text", "occ": [{ "file": "personal-color/index.html", "edit": "color.hero.desc" }] }
-   ]
-  },
-  {
-   "id": "color-about", "page": "color", "title": "진단 소개 문구",
-   "fields": [
-    { "id": "color.philosophy.title1", "label": "제목 — 앞줄", "kind": "line", "occ": [{ "file": "personal-color/index.html", "edit": "color.philosophy.title1" }] },
-    { "id": "color.philosophy.title2", "label": "제목 — 강조줄", "kind": "line", "occ": [{ "file": "personal-color/index.html", "edit": "color.philosophy.title2" }] },
-    { "id": "color.philosophy.desc", "label": "소개 문구", "kind": "text", "occ": [{ "file": "personal-color/index.html", "edit": "color.philosophy.desc" }] }
-   ]
-  },
-  {
-   "id": "color-programs", "page": "color", "title": "프로그램 5가지",
-   "fields": [
-    { "id": "color.programs.title", "label": "섹션 제목", "kind": "line", "occ": [{ "file": "personal-color/index.html", "edit": "color.programs.title" }] },
-    { "id": "color.programs.sub", "label": "섹션 설명", "kind": "text", "occ": [{ "file": "personal-color/index.html", "edit": "color.programs.sub" }] },
-    { "id": "color.program.01.title", "label": "01 퍼스널컬러 — 이름 (카드·상세 창)", "kind": "line", "occ": [{ "file": "personal-color/index.html", "edit": "color.program.01.title" }, { "file": "personal-color/index.html", "json": "tiers[0].label" }] },
-    { "id": "color.program.01.desc", "label": "01 퍼스널컬러 — 카드 설명", "kind": "text", "occ": [{ "file": "personal-color/index.html", "edit": "color.program.01.desc" }] },
-    { "id": "color.program.01.tags", "label": "01 퍼스널컬러 — 태그", "kind": "tags", "occ": [{ "file": "personal-color/index.html", "tags": "color.program.01.tags" }] },
-    { "id": "color.program.01.details", "label": "01 퍼스널컬러 — 상세 안내 (한 줄에 하나)", "kind": "json-array", "occ": [{ "file": "personal-color/index.html", "json": "tiers[0].details" }] },
-    { "id": "color.program.02.title", "label": "02 얼굴형 — 이름 (카드·상세 창)", "kind": "line", "occ": [{ "file": "personal-color/index.html", "edit": "color.program.02.title" }, { "file": "personal-color/index.html", "json": "tiers[1].label" }] },
-    { "id": "color.program.02.desc", "label": "02 얼굴형 — 카드 설명", "kind": "text", "occ": [{ "file": "personal-color/index.html", "edit": "color.program.02.desc" }] },
-    { "id": "color.program.02.tags", "label": "02 얼굴형 — 태그", "kind": "tags", "occ": [{ "file": "personal-color/index.html", "tags": "color.program.02.tags" }] },
-    { "id": "color.program.02.details", "label": "02 얼굴형 — 상세 안내 (한 줄에 하나)", "kind": "json-array", "occ": [{ "file": "personal-color/index.html", "json": "tiers[1].details" }] },
-    { "id": "color.program.03.title", "label": "03 골격·체형 — 이름 (카드·상세 창)", "kind": "line", "occ": [{ "file": "personal-color/index.html", "edit": "color.program.03.title" }, { "file": "personal-color/index.html", "json": "tiers[2].label" }] },
-    { "id": "color.program.03.desc", "label": "03 골격·체형 — 카드 설명", "kind": "text", "occ": [{ "file": "personal-color/index.html", "edit": "color.program.03.desc" }] },
-    { "id": "color.program.03.tags", "label": "03 골격·체형 — 태그", "kind": "tags", "occ": [{ "file": "personal-color/index.html", "tags": "color.program.03.tags" }] },
-    { "id": "color.program.03.details", "label": "03 골격·체형 — 상세 안내 (한 줄에 하나)", "kind": "json-array", "occ": [{ "file": "personal-color/index.html", "json": "tiers[2].details" }] },
-    { "id": "color.program.04.title", "label": "04 패키지 — 이름 (카드·상세 창)", "kind": "line", "occ": [{ "file": "personal-color/index.html", "edit": "color.program.04.title" }, { "file": "personal-color/index.html", "json": "tiers[3].label" }] },
-    { "id": "color.program.04.desc", "label": "04 패키지 — 카드 설명", "kind": "text", "occ": [{ "file": "personal-color/index.html", "edit": "color.program.04.desc" }] },
-    { "id": "color.program.04.tags", "label": "04 패키지 — 태그", "kind": "tags", "occ": [{ "file": "personal-color/index.html", "tags": "color.program.04.tags" }] },
-    { "id": "color.program.04.details", "label": "04 패키지 — 상세 안내 (한 줄에 하나)", "kind": "json-array", "occ": [{ "file": "personal-color/index.html", "json": "tiers[3].details" }] },
-    { "id": "color.program.05.title", "label": "05 프리미엄 2DAY — 이름 (카드·상세 창)", "kind": "line", "occ": [{ "file": "personal-color/index.html", "edit": "color.program.05.title" }, { "file": "personal-color/index.html", "json": "tiers[4].label" }] },
-    { "id": "color.program.05.desc", "label": "05 프리미엄 2DAY — 카드 설명", "kind": "text", "occ": [{ "file": "personal-color/index.html", "edit": "color.program.05.desc" }] },
-    { "id": "color.program.05.tags", "label": "05 프리미엄 2DAY — 태그", "kind": "tags", "occ": [{ "file": "personal-color/index.html", "tags": "color.program.05.tags" }] },
-    { "id": "color.program.05.details", "label": "05 프리미엄 2DAY — 상세 안내 (한 줄에 하나)", "kind": "json-array", "occ": [{ "file": "personal-color/index.html", "json": "tiers[4].details" }] },
-    { "id": "color.programs.notice", "label": "프로그램 아래 안내 문구", "kind": "text", "occ": [{ "file": "personal-color/index.html", "edit": "color.programs.notice" }] }
+    {
+     "id": "art.quote.title1",
+     "label": "제목 — 앞줄",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "art/index.html",
+       "edit": "art.quote.title1"
+      }
+     ]
+    },
+    {
+     "id": "art.quote.title2",
+     "label": "제목 — 강조줄",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "art/index.html",
+       "edit": "art.quote.title2"
+      }
+     ]
+    },
+    {
+     "id": "art.quote.desc",
+     "label": "소개 문구",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "art/index.html",
+       "edit": "art.quote.desc"
+      }
+     ]
+    }
    ]
   },
   {
-   "id": "color-director", "page": "color", "title": "원장 소개",
+   "id": "art-programs",
+   "page": "art",
+   "title": "프로그램 안내",
    "fields": [
-    { "id": "color.director.title", "label": "제목", "kind": "line", "occ": [{ "file": "personal-color/index.html", "edit": "color.director.title" }] },
-    { "id": "color.director.desc", "label": "소개 문구", "kind": "text", "occ": [{ "file": "personal-color/index.html", "edit": "color.director.desc" }] }
+    {
+     "id": "art.programs.title",
+     "label": "섹션 제목",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "art/index.html",
+       "edit": "art.programs.title"
+      }
+     ]
+    },
+    {
+     "id": "art.programs.sub",
+     "label": "섹션 설명",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "art/index.html",
+       "edit": "art.programs.sub"
+      }
+     ]
+    },
+    {
+     "id": "art.program.adult.title",
+     "label": "성인 정규반 — 카드 이름",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "art/index.html",
+       "edit": "art.program.adult.title"
+      }
+     ]
+    },
+    {
+     "id": "art.program.adult.desc",
+     "label": "성인 정규반 — 카드 설명",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "art/index.html",
+       "edit": "art.program.adult.desc"
+      }
+     ]
+    },
+    {
+     "id": "art.program.adult.tags",
+     "label": "성인 정규반 — 카드 태그 (카드와 상세 창 함께)",
+     "kind": "tags",
+     "occ": [
+      {
+       "file": "art/index.html",
+       "tags": "art.program.adult.tags"
+      },
+      {
+       "file": "art/index.html",
+       "json": "programs.adult.tags"
+      }
+     ]
+    },
+    {
+     "id": "art.program.adult.summary",
+     "label": "성인 정규반 — 상세 창 요약",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "art/index.html",
+       "json": "programs.adult.summary"
+      }
+     ]
+    },
+    {
+     "id": "art.program.adult.details",
+     "label": "성인 정규반 — 상세 안내 (한 줄에 하나)",
+     "kind": "json-array",
+     "occ": [
+      {
+       "file": "art/index.html",
+       "json": "programs.adult.details"
+      }
+     ]
+    },
+    {
+     "id": "art.program.oneday.title",
+     "label": "원데이 클래스 — 카드 이름",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "art/index.html",
+       "edit": "art.program.oneday.title"
+      }
+     ]
+    },
+    {
+     "id": "art.program.oneday.desc",
+     "label": "원데이 클래스 — 카드 설명",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "art/index.html",
+       "edit": "art.program.oneday.desc"
+      }
+     ]
+    },
+    {
+     "id": "art.program.oneday.tags",
+     "label": "원데이 클래스 — 카드 태그 (카드와 상세 창 함께)",
+     "kind": "tags",
+     "occ": [
+      {
+       "file": "art/index.html",
+       "tags": "art.program.oneday.tags"
+      },
+      {
+       "file": "art/index.html",
+       "json": "programs.oneday.tags"
+      }
+     ]
+    },
+    {
+     "id": "art.program.oneday.summary",
+     "label": "원데이 클래스 — 상세 창 요약",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "art/index.html",
+       "json": "programs.oneday.summary"
+      }
+     ]
+    },
+    {
+     "id": "art.program.oneday.details",
+     "label": "원데이 클래스 — 상세 안내 (한 줄에 하나)",
+     "kind": "json-array",
+     "occ": [
+      {
+       "file": "art/index.html",
+       "json": "programs.oneday.details"
+      }
+     ]
+    },
+    {
+     "id": "art.programs.note",
+     "label": "프로그램 아래 안내 문구",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "art/index.html",
+       "edit": "art.programs.note"
+      }
+     ]
+    }
    ]
   },
   {
-   "id": "color-reviews", "page": "color", "title": "후기",
+   "id": "art-reviews",
+   "page": "art",
+   "title": "후기 · 원장 소개",
    "fields": [
-    { "id": "color.reviews.title", "label": "제목", "kind": "text", "occ": [{ "file": "personal-color/index.html", "edit": "color.reviews.title" }] },
-    { "id": "color.reviews.link", "label": "후기 전체 보기 버튼 문구", "kind": "line", "note": "버튼 글자만 바뀝니다. 연결 주소는 후기 사이트 주소 그대로입니다.", "occ": [{ "file": "personal-color/index.html", "edit": "color.reviews.link" }] }
+    {
+     "id": "art.reviews.title",
+     "label": "후기 제목",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "art/index.html",
+       "edit": "art.reviews.title"
+      }
+     ]
+    },
+    {
+     "id": "art.reviews.desc",
+     "label": "후기 설명",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "art/index.html",
+       "edit": "art.reviews.desc"
+      }
+     ]
+    },
+    {
+     "id": "art.owner.title",
+     "label": "원장 소개 제목",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "art/index.html",
+       "edit": "art.owner.title"
+      }
+     ]
+    },
+    {
+     "id": "art.owner.desc",
+     "label": "원장 소개 문구",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "art/index.html",
+       "edit": "art.owner.desc"
+      }
+     ]
+    }
    ]
   },
   {
-   "id": "color-branch", "page": "color", "title": "지점 안내",
+   "id": "art-end",
+   "page": "art",
+   "title": "마무리 문구",
    "fields": [
-    { "id": "color.branches.title", "label": "제목", "kind": "line", "occ": [{ "file": "personal-color/index.html", "edit": "color.branches.title" }] },
-    { "id": "color.branches.sub", "label": "설명", "kind": "text", "occ": [{ "file": "personal-color/index.html", "edit": "color.branches.sub" }] },
-    { "id": "color.branches.desc", "label": "지점 카드 설명 (죽전·야탑 함께)", "kind": "text", "occ": [{ "file": "personal-color/index.html", "json": "branches.jukjeon.desc" }, { "file": "personal-color/index.html", "json": "branches.yatap.desc" }] }
+    {
+     "id": "art.cta.title",
+     "label": "제목",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "art/index.html",
+       "edit": "art.cta.title"
+      }
+     ]
+    },
+    {
+     "id": "art.cta.desc",
+     "label": "문구",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "art/index.html",
+       "edit": "art.cta.desc"
+      }
+     ]
+    }
    ]
   },
   {
-   "id": "color-end", "page": "color", "title": "마무리 문구",
+   "id": "color-hero",
+   "page": "color",
+   "title": "히어로 (맨 위)",
    "fields": [
-    { "id": "color.cta.title", "label": "제목", "kind": "line", "occ": [{ "file": "personal-color/index.html", "edit": "color.cta.title" }] },
-    { "id": "color.cta.desc", "label": "문구", "kind": "text", "occ": [{ "file": "personal-color/index.html", "edit": "color.cta.desc" }] }
-   ]
-  },
-
-  {
-   "id": "jukjeon-hero", "page": "jukjeon", "title": "히어로 (맨 위)",
-   "fields": [
-    { "id": "jukjeon.hero.title1", "label": "제목 — 앞줄", "kind": "line", "occ": [{ "file": "locations/jukjeon/index.html", "edit": "jukjeon.hero.title1" }] },
-    { "id": "jukjeon.hero.title2", "label": "제목 — 강조줄", "kind": "line", "occ": [{ "file": "locations/jukjeon/index.html", "edit": "jukjeon.hero.title2" }] },
-    { "id": "jukjeon.hero.desc", "label": "소개 문구", "kind": "text", "occ": [{ "file": "locations/jukjeon/index.html", "edit": "jukjeon.hero.desc" }] }
-   ]
-  },
-  {
-   "id": "jukjeon-story", "page": "jukjeon", "title": "공간 소개",
-   "fields": [
-    { "id": "jukjeon.story.title", "label": "섹션 제목", "kind": "line", "occ": [{ "file": "locations/jukjeon/index.html", "edit": "jukjeon.story.title" }] },
-    { "id": "jukjeon.story.desc", "label": "섹션 설명", "kind": "text", "occ": [{ "file": "locations/jukjeon/index.html", "edit": "jukjeon.story.desc" }] },
-    { "id": "jukjeon.story.one.title", "label": "01 제목", "kind": "line", "occ": [{ "file": "locations/jukjeon/index.html", "edit": "jukjeon.story.one.title" }] },
-    { "id": "jukjeon.story.one.desc", "label": "01 문구", "kind": "text", "occ": [{ "file": "locations/jukjeon/index.html", "edit": "jukjeon.story.one.desc" }] },
-    { "id": "jukjeon.story.two.title", "label": "02 제목", "kind": "line", "occ": [{ "file": "locations/jukjeon/index.html", "edit": "jukjeon.story.two.title" }] },
-    { "id": "jukjeon.story.two.desc", "label": "02 문구", "kind": "text", "occ": [{ "file": "locations/jukjeon/index.html", "edit": "jukjeon.story.two.desc" }] }
-   ]
-  },
-  {
-   "id": "jukjeon-programs", "page": "jukjeon", "title": "프로그램 안내 제목",
-   "fields": [
-    { "id": "jukjeon.programs.title", "label": "제목", "kind": "line", "occ": [{ "file": "locations/jukjeon/index.html", "edit": "jukjeon.programs.title" }] },
-    { "id": "jukjeon.programs.desc", "label": "설명", "kind": "text", "occ": [{ "file": "locations/jukjeon/index.html", "edit": "jukjeon.programs.desc" }] }
-   ]
-  },
-  {
-   "id": "jukjeon-info", "page": "jukjeon", "title": "STUDIO INFORMATION · 지점 정보표",
-   "fields": [
-    { "id": "jukjeon.info.space", "label": "공간", "kind": "line", "occ": [{ "file": "locations/jukjeon/index.html", "edit": "jukjeon.info.space" }] },
-    { "id": "common.jukjeon.address", "label": "주소", "kind": "line", "note": "홈 지점 카드·퍼스널컬러 지점 안내·지도 카드에도 함께 반영됩니다.", "occ": [{ "file": "index.html", "edit": "common.jukjeon.address" }, { "file": "locations/jukjeon/index.html", "edit": "common.jukjeon.address" }, { "file": "personal-color/index.html", "edit": "common.jukjeon.address" }, { "file": "personal-color/index.html", "json": "branches.jukjeon.address" }, { "file": "art/index.html", "json": "branches.jukjeon.address" }] },
-    { "id": "common.parking", "label": "주차", "kind": "line", "note": "야탑점·링크 허브의 주차 안내에도 함께 반영됩니다.", "occ": [{ "file": "locations/jukjeon/index.html", "edit": "common.parking" }, { "file": "locations/yatap/index.html", "edit": "common.parking" }, { "file": "links/index.html", "edit": "common.parking" }] },
-    { "id": "common.jukjeon.transport", "label": "교통", "kind": "line", "note": "지도 카드의 교통 안내에도 함께 반영됩니다.", "occ": [{ "file": "locations/jukjeon/index.html", "edit": "common.jukjeon.transport" }] },
-    { "id": "jukjeon.info.hours", "label": "운영 시간", "kind": "text", "occ": [{ "file": "locations/jukjeon/index.html", "edit": "jukjeon.info.hours" }] },
-    { "id": "jukjeon.info.phone", "label": "전화", "kind": "text", "occ": [{ "file": "locations/jukjeon/index.html", "edit": "jukjeon.info.phone" }] },
-    { "id": "jukjeon.info.guide", "label": "이용 안내", "kind": "text", "occ": [{ "file": "locations/jukjeon/index.html", "edit": "jukjeon.info.guide" }] }
+    {
+     "id": "color.hero.title1",
+     "label": "제목 — 앞줄",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "personal-color/index.html",
+       "edit": "color.hero.title1"
+      }
+     ]
+    },
+    {
+     "id": "color.hero.title2",
+     "label": "제목 — 강조줄",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "personal-color/index.html",
+       "edit": "color.hero.title2"
+      }
+     ]
+    },
+    {
+     "id": "color.hero.desc",
+     "label": "소개 문구",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "personal-color/index.html",
+       "edit": "color.hero.desc"
+      }
+     ]
+    }
    ]
   },
   {
-   "id": "jukjeon-visit", "page": "jukjeon", "title": "오시는 길 · 마무리",
+   "id": "color-about",
+   "page": "color",
+   "title": "진단 소개 문구",
    "fields": [
-    { "id": "jukjeon.visit.title", "label": "오시는 길 제목", "kind": "line", "occ": [{ "file": "locations/jukjeon/index.html", "edit": "jukjeon.visit.title" }] },
-    { "id": "jukjeon.visit.desc", "label": "오시는 길 설명", "kind": "text", "occ": [{ "file": "locations/jukjeon/index.html", "edit": "jukjeon.visit.desc" }] },
-    { "id": "jukjeon.cta.title", "label": "마지막 제목", "kind": "line", "occ": [{ "file": "locations/jukjeon/index.html", "edit": "jukjeon.cta.title" }] },
-    { "id": "jukjeon.cta.desc", "label": "마지막 문구", "kind": "text", "occ": [{ "file": "locations/jukjeon/index.html", "edit": "jukjeon.cta.desc" }] }
-   ]
-  },
-
-  {
-   "id": "yatap-hero", "page": "yatap", "title": "히어로 (맨 위)",
-   "fields": [
-    { "id": "yatap.hero.title1", "label": "제목 — 앞줄", "kind": "line", "occ": [{ "file": "locations/yatap/index.html", "edit": "yatap.hero.title1" }] },
-    { "id": "yatap.hero.title2", "label": "제목 — 강조줄", "kind": "line", "occ": [{ "file": "locations/yatap/index.html", "edit": "yatap.hero.title2" }] },
-    { "id": "yatap.hero.desc", "label": "소개 문구", "kind": "text", "occ": [{ "file": "locations/yatap/index.html", "edit": "yatap.hero.desc" }] }
-   ]
-  },
-  {
-   "id": "yatap-story", "page": "yatap", "title": "공간 소개",
-   "fields": [
-    { "id": "yatap.story.title", "label": "섹션 제목", "kind": "line", "occ": [{ "file": "locations/yatap/index.html", "edit": "yatap.story.title" }] },
-    { "id": "yatap.story.desc", "label": "섹션 설명", "kind": "text", "occ": [{ "file": "locations/yatap/index.html", "edit": "yatap.story.desc" }] },
-    { "id": "yatap.story.one.title", "label": "01 제목", "kind": "line", "occ": [{ "file": "locations/yatap/index.html", "edit": "yatap.story.one.title" }] },
-    { "id": "yatap.story.one.desc", "label": "01 문구", "kind": "text", "occ": [{ "file": "locations/yatap/index.html", "edit": "yatap.story.one.desc" }] },
-    { "id": "yatap.story.two.title", "label": "02 제목", "kind": "line", "occ": [{ "file": "locations/yatap/index.html", "edit": "yatap.story.two.title" }] },
-    { "id": "yatap.story.two.desc", "label": "02 문구", "kind": "text", "occ": [{ "file": "locations/yatap/index.html", "edit": "yatap.story.two.desc" }] }
-   ]
-  },
-  {
-   "id": "yatap-programs", "page": "yatap", "title": "프로그램 안내 제목",
-   "fields": [
-    { "id": "yatap.programs.title", "label": "제목", "kind": "line", "occ": [{ "file": "locations/yatap/index.html", "edit": "yatap.programs.title" }] },
-    { "id": "yatap.programs.desc", "label": "설명", "kind": "text", "occ": [{ "file": "locations/yatap/index.html", "edit": "yatap.programs.desc" }] }
-   ]
-  },
-  {
-   "id": "yatap-info", "page": "yatap", "title": "STUDIO INFORMATION · 지점 정보표",
-   "fields": [
-    { "id": "yatap.info.space", "label": "공간", "kind": "line", "occ": [{ "file": "locations/yatap/index.html", "edit": "yatap.info.space" }] },
-    { "id": "common.yatap.address", "label": "주소", "kind": "line", "note": "홈 지점 카드·퍼스널컬러 지점 안내·지도 카드에도 함께 반영됩니다.", "occ": [{ "file": "index.html", "edit": "common.yatap.address" }, { "file": "locations/yatap/index.html", "edit": "common.yatap.address" }, { "file": "personal-color/index.html", "json": "branches.yatap.address" }, { "file": "art/index.html", "json": "branches.yatap.address" }] },
-    { "id": "common.parking", "label": "주차", "kind": "line", "note": "죽전점·링크 허브의 주차 안내에도 함께 반영됩니다.", "occ": [{ "file": "locations/jukjeon/index.html", "edit": "common.parking" }, { "file": "locations/yatap/index.html", "edit": "common.parking" }, { "file": "links/index.html", "edit": "common.parking" }] },
-    { "id": "common.yatap.transport", "label": "교통", "kind": "line", "note": "지도 카드의 교통 안내에도 함께 반영됩니다.", "occ": [{ "file": "locations/yatap/index.html", "edit": "common.yatap.transport" }] },
-    { "id": "yatap.info.hours", "label": "운영 시간", "kind": "text", "occ": [{ "file": "locations/yatap/index.html", "edit": "yatap.info.hours" }] },
-    { "id": "yatap.info.phone", "label": "전화", "kind": "text", "occ": [{ "file": "locations/yatap/index.html", "edit": "yatap.info.phone" }] },
-    { "id": "yatap.info.guide", "label": "이용 안내", "kind": "text", "occ": [{ "file": "locations/yatap/index.html", "edit": "yatap.info.guide" }] }
+    {
+     "id": "color.philosophy.title1",
+     "label": "제목 — 앞줄",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "personal-color/index.html",
+       "edit": "color.philosophy.title1"
+      }
+     ]
+    },
+    {
+     "id": "color.philosophy.title2",
+     "label": "제목 — 강조줄",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "personal-color/index.html",
+       "edit": "color.philosophy.title2"
+      }
+     ]
+    },
+    {
+     "id": "color.philosophy.desc",
+     "label": "소개 문구",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "personal-color/index.html",
+       "edit": "color.philosophy.desc"
+      }
+     ]
+    }
    ]
   },
   {
-   "id": "yatap-visit", "page": "yatap", "title": "오시는 길 · 마무리",
+   "id": "color-programs",
+   "page": "color",
+   "title": "프로그램 5가지",
    "fields": [
-    { "id": "yatap.visit.title", "label": "오시는 길 제목", "kind": "line", "occ": [{ "file": "locations/yatap/index.html", "edit": "yatap.visit.title" }] },
-    { "id": "yatap.visit.desc", "label": "오시는 길 설명", "kind": "text", "occ": [{ "file": "locations/yatap/index.html", "edit": "yatap.visit.desc" }] },
-    { "id": "yatap.cta.title", "label": "마지막 제목", "kind": "line", "occ": [{ "file": "locations/yatap/index.html", "edit": "yatap.cta.title" }] },
-    { "id": "yatap.cta.desc", "label": "마지막 문구", "kind": "text", "occ": [{ "file": "locations/yatap/index.html", "edit": "yatap.cta.desc" }] }
+    {
+     "id": "color.programs.title",
+     "label": "섹션 제목",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "personal-color/index.html",
+       "edit": "color.programs.title"
+      }
+     ]
+    },
+    {
+     "id": "color.programs.sub",
+     "label": "섹션 설명",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "personal-color/index.html",
+       "edit": "color.programs.sub"
+      }
+     ]
+    },
+    {
+     "id": "color.program.01.title",
+     "label": "01 퍼스널컬러 — 이름 (카드·상세 창)",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "personal-color/index.html",
+       "edit": "color.program.01.title"
+      },
+      {
+       "file": "personal-color/index.html",
+       "json": "tiers[0].label"
+      }
+     ]
+    },
+    {
+     "id": "color.program.01.desc",
+     "label": "01 퍼스널컬러 — 카드 설명",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "personal-color/index.html",
+       "edit": "color.program.01.desc"
+      }
+     ]
+    },
+    {
+     "id": "color.program.01.tags",
+     "label": "01 퍼스널컬러 — 태그",
+     "kind": "tags",
+     "occ": [
+      {
+       "file": "personal-color/index.html",
+       "tags": "color.program.01.tags"
+      }
+     ]
+    },
+    {
+     "id": "color.program.01.details",
+     "label": "01 퍼스널컬러 — 상세 안내 (한 줄에 하나)",
+     "kind": "json-array",
+     "occ": [
+      {
+       "file": "personal-color/index.html",
+       "json": "tiers[0].details"
+      }
+     ]
+    },
+    {
+     "id": "color.program.02.title",
+     "label": "02 얼굴형 — 이름 (카드·상세 창)",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "personal-color/index.html",
+       "edit": "color.program.02.title"
+      },
+      {
+       "file": "personal-color/index.html",
+       "json": "tiers[1].label"
+      }
+     ]
+    },
+    {
+     "id": "color.program.02.desc",
+     "label": "02 얼굴형 — 카드 설명",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "personal-color/index.html",
+       "edit": "color.program.02.desc"
+      }
+     ]
+    },
+    {
+     "id": "color.program.02.tags",
+     "label": "02 얼굴형 — 태그",
+     "kind": "tags",
+     "occ": [
+      {
+       "file": "personal-color/index.html",
+       "tags": "color.program.02.tags"
+      }
+     ]
+    },
+    {
+     "id": "color.program.02.details",
+     "label": "02 얼굴형 — 상세 안내 (한 줄에 하나)",
+     "kind": "json-array",
+     "occ": [
+      {
+       "file": "personal-color/index.html",
+       "json": "tiers[1].details"
+      }
+     ]
+    },
+    {
+     "id": "color.program.03.title",
+     "label": "03 골격·체형 — 이름 (카드·상세 창)",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "personal-color/index.html",
+       "edit": "color.program.03.title"
+      },
+      {
+       "file": "personal-color/index.html",
+       "json": "tiers[2].label"
+      }
+     ]
+    },
+    {
+     "id": "color.program.03.desc",
+     "label": "03 골격·체형 — 카드 설명",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "personal-color/index.html",
+       "edit": "color.program.03.desc"
+      }
+     ]
+    },
+    {
+     "id": "color.program.03.tags",
+     "label": "03 골격·체형 — 태그",
+     "kind": "tags",
+     "occ": [
+      {
+       "file": "personal-color/index.html",
+       "tags": "color.program.03.tags"
+      }
+     ]
+    },
+    {
+     "id": "color.program.03.details",
+     "label": "03 골격·체형 — 상세 안내 (한 줄에 하나)",
+     "kind": "json-array",
+     "occ": [
+      {
+       "file": "personal-color/index.html",
+       "json": "tiers[2].details"
+      }
+     ]
+    },
+    {
+     "id": "color.program.04.title",
+     "label": "04 패키지 — 이름 (카드·상세 창)",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "personal-color/index.html",
+       "edit": "color.program.04.title"
+      },
+      {
+       "file": "personal-color/index.html",
+       "json": "tiers[3].label"
+      }
+     ]
+    },
+    {
+     "id": "color.program.04.desc",
+     "label": "04 패키지 — 카드 설명",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "personal-color/index.html",
+       "edit": "color.program.04.desc"
+      }
+     ]
+    },
+    {
+     "id": "color.program.04.tags",
+     "label": "04 패키지 — 태그",
+     "kind": "tags",
+     "occ": [
+      {
+       "file": "personal-color/index.html",
+       "tags": "color.program.04.tags"
+      }
+     ]
+    },
+    {
+     "id": "color.program.04.details",
+     "label": "04 패키지 — 상세 안내 (한 줄에 하나)",
+     "kind": "json-array",
+     "occ": [
+      {
+       "file": "personal-color/index.html",
+       "json": "tiers[3].details"
+      }
+     ]
+    },
+    {
+     "id": "color.program.05.title",
+     "label": "05 프리미엄 2DAY — 이름 (카드·상세 창)",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "personal-color/index.html",
+       "edit": "color.program.05.title"
+      },
+      {
+       "file": "personal-color/index.html",
+       "json": "tiers[4].label"
+      }
+     ]
+    },
+    {
+     "id": "color.program.05.desc",
+     "label": "05 프리미엄 2DAY — 카드 설명",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "personal-color/index.html",
+       "edit": "color.program.05.desc"
+      }
+     ]
+    },
+    {
+     "id": "color.program.05.tags",
+     "label": "05 프리미엄 2DAY — 태그",
+     "kind": "tags",
+     "occ": [
+      {
+       "file": "personal-color/index.html",
+       "tags": "color.program.05.tags"
+      }
+     ]
+    },
+    {
+     "id": "color.program.05.details",
+     "label": "05 프리미엄 2DAY — 상세 안내 (한 줄에 하나)",
+     "kind": "json-array",
+     "occ": [
+      {
+       "file": "personal-color/index.html",
+       "json": "tiers[4].details"
+      }
+     ]
+    },
+    {
+     "id": "color.programs.notice",
+     "label": "프로그램 아래 안내 문구",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "personal-color/index.html",
+       "edit": "color.programs.notice"
+      }
+     ]
+    }
    ]
   },
-
   {
-   "id": "director-hero", "page": "director", "title": "히어로 (맨 위)",
+   "id": "color-director",
+   "page": "color",
+   "title": "원장 소개",
    "fields": [
-    { "id": "director.hero.title1", "label": "제목 — 앞줄", "kind": "line", "occ": [{ "file": "director/index.html", "edit": "director.hero.title1" }] },
-    { "id": "director.hero.title2", "label": "제목 — 강조줄", "kind": "line", "occ": [{ "file": "director/index.html", "edit": "director.hero.title2" }] },
-    { "id": "director.hero.desc", "label": "소개 문구", "kind": "text", "occ": [{ "file": "director/index.html", "edit": "director.hero.desc" }] }
+    {
+     "id": "color.director.title",
+     "label": "제목",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "personal-color/index.html",
+       "edit": "color.director.title"
+      }
+     ]
+    },
+    {
+     "id": "color.director.desc",
+     "label": "소개 문구",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "personal-color/index.html",
+       "edit": "color.director.desc"
+      }
+     ]
+    }
    ]
   },
   {
-   "id": "director-about", "page": "director", "title": "원장 이야기",
+   "id": "color-reviews",
+   "page": "color",
+   "title": "후기",
    "fields": [
-    { "id": "director.quote", "label": "인용 문구", "kind": "text", "occ": [{ "file": "director/index.html", "edit": "director.quote" }] },
-    { "id": "director.intro", "label": "소개 문구", "kind": "text", "occ": [{ "file": "director/index.html", "edit": "director.intro" }] }
+    {
+     "id": "color.reviews.title",
+     "label": "제목",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "personal-color/index.html",
+       "edit": "color.reviews.title"
+      }
+     ]
+    },
+    {
+     "id": "color.reviews.link",
+     "label": "후기 전체 보기 버튼 문구",
+     "kind": "line",
+     "note": "버튼 글자만 바뀝니다. 연결 주소는 후기 사이트 주소 그대로입니다.",
+     "occ": [
+      {
+       "file": "personal-color/index.html",
+       "edit": "color.reviews.link"
+      }
+     ]
+    }
    ]
   },
   {
-   "id": "director-fields", "page": "director", "title": "두 분야 소개",
+   "id": "color-branch",
+   "page": "color",
+   "title": "지점 안내",
    "fields": [
-    { "id": "director.fields.title", "label": "제목", "kind": "line", "occ": [{ "file": "director/index.html", "edit": "director.fields.title" }] },
-    { "id": "director.fields.sub", "label": "설명", "kind": "text", "occ": [{ "file": "director/index.html", "edit": "director.fields.sub" }] },
-    { "id": "director.persona.art.desc", "label": "미술 · 교육 소개 문구", "kind": "text", "occ": [{ "file": "director/index.html", "edit": "director.persona.art.desc" }] },
-    { "id": "director.persona.color.desc", "label": "퍼스널컬러 소개 문구", "kind": "text", "occ": [{ "file": "director/index.html", "edit": "director.persona.color.desc" }] }
+    {
+     "id": "color.branches.title",
+     "label": "제목",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "personal-color/index.html",
+       "edit": "color.branches.title"
+      }
+     ]
+    },
+    {
+     "id": "color.branches.sub",
+     "label": "설명",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "personal-color/index.html",
+       "edit": "color.branches.sub"
+      }
+     ]
+    },
+    {
+     "id": "color.branches.desc",
+     "label": "지점 카드 설명 (죽전·야탑 함께)",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "personal-color/index.html",
+       "json": "branches.jukjeon.desc"
+      },
+      {
+       "file": "personal-color/index.html",
+       "json": "branches.yatap.desc"
+      }
+     ]
+    }
    ]
   },
   {
-   "id": "director-artist", "page": "director", "title": "작가 · 여정",
+   "id": "color-end",
+   "page": "color",
+   "title": "마무리 문구",
    "fields": [
-    { "id": "director.artist.title", "label": "작가 섹션 제목", "kind": "line", "occ": [{ "file": "director/index.html", "edit": "director.artist.title" }] },
-    { "id": "director.artist.sub", "label": "작가 섹션 설명", "kind": "text", "occ": [{ "file": "director/index.html", "edit": "director.artist.sub" }] },
-    { "id": "director.journey.title", "label": "여정 섹션 제목", "kind": "line", "occ": [{ "file": "director/index.html", "edit": "director.journey.title" }] },
-    { "id": "director.journey.sub", "label": "여정 섹션 설명", "kind": "line", "occ": [{ "file": "director/index.html", "edit": "director.journey.sub" }] }
+    {
+     "id": "color.cta.title",
+     "label": "제목",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "personal-color/index.html",
+       "edit": "color.cta.title"
+      }
+     ]
+    },
+    {
+     "id": "color.cta.desc",
+     "label": "문구",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "personal-color/index.html",
+       "edit": "color.cta.desc"
+      }
+     ]
+    }
    ]
   },
   {
-   "id": "director-end", "page": "director", "title": "마무리 문구",
+   "id": "jukjeon-hero",
+   "page": "jukjeon",
+   "title": "히어로 (맨 위)",
    "fields": [
-    { "id": "director.cta.title", "label": "제목", "kind": "line", "occ": [{ "file": "director/index.html", "edit": "director.cta.title" }] },
-    { "id": "director.cta.desc", "label": "문구", "kind": "text", "occ": [{ "file": "director/index.html", "edit": "director.cta.desc" }] }
-   ]
-  },
-
-  {
-   "id": "reservation-hero", "page": "reservation", "title": "히어로 (맨 위)",
-   "fields": [
-    { "id": "reservation.hero.title1", "label": "제목 — 앞줄", "kind": "line", "occ": [{ "file": "reservation/index.html", "edit": "reservation.hero.title1" }] },
-    { "id": "reservation.hero.title2", "label": "제목 — 강조줄", "kind": "line", "occ": [{ "file": "reservation/index.html", "edit": "reservation.hero.title2" }] },
-    { "id": "reservation.hero.desc", "label": "안내 문구", "kind": "text", "occ": [{ "file": "reservation/index.html", "edit": "reservation.hero.desc" }] }
-   ]
-  },
-  {
-   "id": "reservation-branch", "page": "reservation", "title": "지점 선택 안내",
-   "fields": [
-    { "id": "reservation.branch.title", "label": "제목", "kind": "line", "occ": [{ "file": "reservation/index.html", "edit": "reservation.branch.title" }] },
-    { "id": "reservation.branch.desc", "label": "설명", "kind": "text", "occ": [{ "file": "reservation/index.html", "edit": "reservation.branch.desc" }] },
-    { "id": "reservation.short.jukjeon", "label": "죽전점 짧은 주소 (예약 카드 2곳)", "kind": "line", "note": "예약 카드 두 곳에 함께 반영됩니다.", "occ": [{ "file": "reservation/index.html", "edit": "reservation.short.jukjeon" }] },
-    { "id": "reservation.short.yatap", "label": "야탑점 짧은 주소 (예약 카드 2곳)", "kind": "line", "note": "예약 카드 두 곳에 함께 반영됩니다.", "occ": [{ "file": "reservation/index.html", "edit": "reservation.short.yatap" }] },
-    { "id": "reservation.footnote", "label": "예약 카드 아래 안내", "kind": "text", "occ": [{ "file": "reservation/index.html", "edit": "reservation.footnote" }] }
-   ]
-  },
-  {
-   "id": "reservation-programs", "page": "reservation", "title": "프로그램 안내",
-   "fields": [
-    { "id": "reservation.programs.title", "label": "제목", "kind": "line", "occ": [{ "file": "reservation/index.html", "edit": "reservation.programs.title" }] },
-    { "id": "reservation.programs.desc", "label": "설명", "kind": "text", "occ": [{ "file": "reservation/index.html", "edit": "reservation.programs.desc" }] }
-   ]
-  },
-  {
-   "id": "reservation-help", "page": "reservation", "title": "문의 안내",
-   "fields": [
-    { "id": "reservation.help.title", "label": "제목", "kind": "line", "occ": [{ "file": "reservation/index.html", "edit": "reservation.help.title" }] },
-    { "id": "reservation.help.desc", "label": "안내 문구", "kind": "text", "occ": [{ "file": "reservation/index.html", "edit": "reservation.help.desc" }] }
-   ]
-  },
-
-  {
-   "id": "links-hero", "page": "links", "title": "소개 문구",
-   "fields": [
-    { "id": "links.hero.desc", "label": "맨 위 소개 문구", "kind": "text", "occ": [{ "file": "links/index.html", "edit": "links.hero.desc" }] }
+    {
+     "id": "jukjeon.hero.title1",
+     "label": "제목 — 앞줄",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "locations/jukjeon/index.html",
+       "edit": "jukjeon.hero.title1"
+      }
+     ]
+    },
+    {
+     "id": "jukjeon.hero.title2",
+     "label": "제목 — 강조줄",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "locations/jukjeon/index.html",
+       "edit": "jukjeon.hero.title2"
+      }
+     ]
+    },
+    {
+     "id": "jukjeon.hero.desc",
+     "label": "소개 문구",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "locations/jukjeon/index.html",
+       "edit": "jukjeon.hero.desc"
+      }
+     ]
+    }
    ]
   },
   {
-   "id": "links-booking", "page": "links", "title": "예약 안내",
+   "id": "jukjeon-story",
+   "page": "jukjeon",
+   "title": "공간 소개",
    "fields": [
-    { "id": "links.booking.note", "label": "예약 아래 안내 문구", "kind": "text", "occ": [{ "file": "links/index.html", "edit": "links.booking.note" }] }
+    {
+     "id": "jukjeon.story.title",
+     "label": "섹션 제목",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "locations/jukjeon/index.html",
+       "edit": "jukjeon.story.title"
+      }
+     ]
+    },
+    {
+     "id": "jukjeon.story.desc",
+     "label": "섹션 설명",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "locations/jukjeon/index.html",
+       "edit": "jukjeon.story.desc"
+      }
+     ]
+    },
+    {
+     "id": "jukjeon.story.one.title",
+     "label": "01 제목",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "locations/jukjeon/index.html",
+       "edit": "jukjeon.story.one.title"
+      }
+     ]
+    },
+    {
+     "id": "jukjeon.story.one.desc",
+     "label": "01 문구",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "locations/jukjeon/index.html",
+       "edit": "jukjeon.story.one.desc"
+      }
+     ]
+    },
+    {
+     "id": "jukjeon.story.two.title",
+     "label": "02 제목",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "locations/jukjeon/index.html",
+       "edit": "jukjeon.story.two.title"
+      }
+     ]
+    },
+    {
+     "id": "jukjeon.story.two.desc",
+     "label": "02 문구",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "locations/jukjeon/index.html",
+       "edit": "jukjeon.story.two.desc"
+      }
+     ]
+    }
    ]
   },
   {
-   "id": "links-reviews", "page": "links", "title": "후기 건수",
+   "id": "jukjeon-programs",
+   "page": "jukjeon",
+   "title": "프로그램 안내 제목",
    "fields": [
-    { "id": "links.reviews.count", "label": "전체 후기 건수", "kind": "line", "occ": [{ "file": "links/index.html", "edit": "links.reviews.count" }] },
-    { "id": "links.reviews.art", "label": "미술 후기 건수", "kind": "line", "occ": [{ "file": "links/index.html", "edit": "links.reviews.art" }] },
-    { "id": "links.reviews.color", "label": "퍼스널컬러 후기 건수", "kind": "line", "occ": [{ "file": "links/index.html", "edit": "links.reviews.color" }] }
+    {
+     "id": "jukjeon.programs.title",
+     "label": "제목",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "locations/jukjeon/index.html",
+       "edit": "jukjeon.programs.title"
+      }
+     ]
+    },
+    {
+     "id": "jukjeon.programs.desc",
+     "label": "설명",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "locations/jukjeon/index.html",
+       "edit": "jukjeon.programs.desc"
+      }
+     ]
+    }
    ]
   },
   {
-   "id": "links-visit", "page": "links", "title": "오시는 길",
+   "id": "jukjeon-info",
+   "page": "jukjeon",
+   "title": "STUDIO INFORMATION · 지점 정보표",
    "fields": [
-    { "id": "links.visit.jukjeon", "label": "죽전점 (주소 · 운영 시간)", "kind": "text", "occ": [{ "file": "links/index.html", "edit": "links.visit.jukjeon" }] },
-    { "id": "links.visit.yatap", "label": "야탑점 (주소 · 운영 시간)", "kind": "text", "occ": [{ "file": "links/index.html", "edit": "links.visit.yatap" }] }
+    {
+     "id": "jukjeon.info.space",
+     "label": "공간",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "locations/jukjeon/index.html",
+       "edit": "jukjeon.info.space"
+      }
+     ]
+    },
+    {
+     "id": "common.jukjeon.address",
+     "label": "주소",
+     "kind": "line",
+     "note": "홈 지점 카드·퍼스널컬러 지점 안내·지도 카드에도 함께 반영됩니다.",
+     "occ": [
+      {
+       "file": "index.html",
+       "edit": "common.jukjeon.address"
+      },
+      {
+       "file": "locations/jukjeon/index.html",
+       "edit": "common.jukjeon.address"
+      },
+      {
+       "file": "personal-color/index.html",
+       "edit": "common.jukjeon.address"
+      },
+      {
+       "file": "personal-color/index.html",
+       "json": "branches.jukjeon.address"
+      },
+      {
+       "file": "art/index.html",
+       "json": "branches.jukjeon.address"
+      }
+     ]
+    },
+    {
+     "id": "common.parking",
+     "label": "주차",
+     "kind": "line",
+     "note": "야탑점·링크 허브의 주차 안내에도 함께 반영됩니다.",
+     "occ": [
+      {
+       "file": "locations/jukjeon/index.html",
+       "edit": "common.parking"
+      },
+      {
+       "file": "locations/yatap/index.html",
+       "edit": "common.parking"
+      },
+      {
+       "file": "links/index.html",
+       "edit": "common.parking"
+      }
+     ]
+    },
+    {
+     "id": "common.jukjeon.transport",
+     "label": "교통",
+     "kind": "line",
+     "note": "지도 카드의 교통 안내에도 함께 반영됩니다.",
+     "occ": [
+      {
+       "file": "locations/jukjeon/index.html",
+       "edit": "common.jukjeon.transport"
+      }
+     ]
+    },
+    {
+     "id": "jukjeon.info.hours",
+     "label": "운영 시간",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "locations/jukjeon/index.html",
+       "edit": "jukjeon.info.hours"
+      }
+     ]
+    },
+    {
+     "id": "jukjeon.info.phone",
+     "label": "전화",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "locations/jukjeon/index.html",
+       "edit": "jukjeon.info.phone"
+      }
+     ]
+    },
+    {
+     "id": "jukjeon.info.guide",
+     "label": "이용 안내",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "locations/jukjeon/index.html",
+       "edit": "jukjeon.info.guide"
+      }
+     ]
+    }
    ]
   },
   {
-   "id": "links-footer", "page": "links", "title": "푸터",
+   "id": "jukjeon-visit",
+   "page": "jukjeon",
+   "title": "오시는 길 · 마무리",
    "fields": [
-    { "id": "links.footer.biz", "label": "사업자 정보", "kind": "text", "occ": [{ "file": "links/index.html", "edit": "links.footer.biz" }] }
+    {
+     "id": "jukjeon.visit.title",
+     "label": "오시는 길 제목",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "locations/jukjeon/index.html",
+       "edit": "jukjeon.visit.title"
+      }
+     ]
+    },
+    {
+     "id": "jukjeon.visit.desc",
+     "label": "오시는 길 설명",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "locations/jukjeon/index.html",
+       "edit": "jukjeon.visit.desc"
+      }
+     ]
+    },
+    {
+     "id": "jukjeon.cta.title",
+     "label": "마지막 제목",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "locations/jukjeon/index.html",
+       "edit": "jukjeon.cta.title"
+      }
+     ]
+    },
+    {
+     "id": "jukjeon.cta.desc",
+     "label": "마지막 문구",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "locations/jukjeon/index.html",
+       "edit": "jukjeon.cta.desc"
+      }
+     ]
+    }
    ]
   },
-
   {
-   "id": "common-links", "page": "common", "title": "예약 · 상담 링크",
+   "id": "yatap-hero",
+   "page": "yatap",
+   "title": "히어로 (맨 위)",
+   "fields": [
+    {
+     "id": "yatap.hero.title1",
+     "label": "제목 — 앞줄",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "locations/yatap/index.html",
+       "edit": "yatap.hero.title1"
+      }
+     ]
+    },
+    {
+     "id": "yatap.hero.title2",
+     "label": "제목 — 강조줄",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "locations/yatap/index.html",
+       "edit": "yatap.hero.title2"
+      }
+     ]
+    },
+    {
+     "id": "yatap.hero.desc",
+     "label": "소개 문구",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "locations/yatap/index.html",
+       "edit": "yatap.hero.desc"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "yatap-story",
+   "page": "yatap",
+   "title": "공간 소개",
+   "fields": [
+    {
+     "id": "yatap.story.title",
+     "label": "섹션 제목",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "locations/yatap/index.html",
+       "edit": "yatap.story.title"
+      }
+     ]
+    },
+    {
+     "id": "yatap.story.desc",
+     "label": "섹션 설명",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "locations/yatap/index.html",
+       "edit": "yatap.story.desc"
+      }
+     ]
+    },
+    {
+     "id": "yatap.story.one.title",
+     "label": "01 제목",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "locations/yatap/index.html",
+       "edit": "yatap.story.one.title"
+      }
+     ]
+    },
+    {
+     "id": "yatap.story.one.desc",
+     "label": "01 문구",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "locations/yatap/index.html",
+       "edit": "yatap.story.one.desc"
+      }
+     ]
+    },
+    {
+     "id": "yatap.story.two.title",
+     "label": "02 제목",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "locations/yatap/index.html",
+       "edit": "yatap.story.two.title"
+      }
+     ]
+    },
+    {
+     "id": "yatap.story.two.desc",
+     "label": "02 문구",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "locations/yatap/index.html",
+       "edit": "yatap.story.two.desc"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "yatap-programs",
+   "page": "yatap",
+   "title": "프로그램 안내 제목",
+   "fields": [
+    {
+     "id": "yatap.programs.title",
+     "label": "제목",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "locations/yatap/index.html",
+       "edit": "yatap.programs.title"
+      }
+     ]
+    },
+    {
+     "id": "yatap.programs.desc",
+     "label": "설명",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "locations/yatap/index.html",
+       "edit": "yatap.programs.desc"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "yatap-info",
+   "page": "yatap",
+   "title": "STUDIO INFORMATION · 지점 정보표",
+   "fields": [
+    {
+     "id": "yatap.info.space",
+     "label": "공간",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "locations/yatap/index.html",
+       "edit": "yatap.info.space"
+      }
+     ]
+    },
+    {
+     "id": "common.yatap.address",
+     "label": "주소",
+     "kind": "line",
+     "note": "홈 지점 카드·퍼스널컬러 지점 안내·지도 카드에도 함께 반영됩니다.",
+     "occ": [
+      {
+       "file": "index.html",
+       "edit": "common.yatap.address"
+      },
+      {
+       "file": "locations/yatap/index.html",
+       "edit": "common.yatap.address"
+      },
+      {
+       "file": "personal-color/index.html",
+       "json": "branches.yatap.address"
+      },
+      {
+       "file": "art/index.html",
+       "json": "branches.yatap.address"
+      }
+     ]
+    },
+    {
+     "id": "common.parking",
+     "label": "주차",
+     "kind": "line",
+     "note": "죽전점·링크 허브의 주차 안내에도 함께 반영됩니다.",
+     "occ": [
+      {
+       "file": "locations/jukjeon/index.html",
+       "edit": "common.parking"
+      },
+      {
+       "file": "locations/yatap/index.html",
+       "edit": "common.parking"
+      },
+      {
+       "file": "links/index.html",
+       "edit": "common.parking"
+      }
+     ]
+    },
+    {
+     "id": "common.yatap.transport",
+     "label": "교통",
+     "kind": "line",
+     "note": "지도 카드의 교통 안내에도 함께 반영됩니다.",
+     "occ": [
+      {
+       "file": "locations/yatap/index.html",
+       "edit": "common.yatap.transport"
+      }
+     ]
+    },
+    {
+     "id": "yatap.info.hours",
+     "label": "운영 시간",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "locations/yatap/index.html",
+       "edit": "yatap.info.hours"
+      }
+     ]
+    },
+    {
+     "id": "yatap.info.phone",
+     "label": "전화",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "locations/yatap/index.html",
+       "edit": "yatap.info.phone"
+      }
+     ]
+    },
+    {
+     "id": "yatap.info.guide",
+     "label": "이용 안내",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "locations/yatap/index.html",
+       "edit": "yatap.info.guide"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "yatap-visit",
+   "page": "yatap",
+   "title": "오시는 길 · 마무리",
+   "fields": [
+    {
+     "id": "yatap.visit.title",
+     "label": "오시는 길 제목",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "locations/yatap/index.html",
+       "edit": "yatap.visit.title"
+      }
+     ]
+    },
+    {
+     "id": "yatap.visit.desc",
+     "label": "오시는 길 설명",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "locations/yatap/index.html",
+       "edit": "yatap.visit.desc"
+      }
+     ]
+    },
+    {
+     "id": "yatap.cta.title",
+     "label": "마지막 제목",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "locations/yatap/index.html",
+       "edit": "yatap.cta.title"
+      }
+     ]
+    },
+    {
+     "id": "yatap.cta.desc",
+     "label": "마지막 문구",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "locations/yatap/index.html",
+       "edit": "yatap.cta.desc"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "director-hero",
+   "page": "director",
+   "title": "히어로 (맨 위)",
+   "fields": [
+    {
+     "id": "director.hero.title1",
+     "label": "제목 — 앞줄",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "director/index.html",
+       "edit": "director.hero.title1"
+      }
+     ]
+    },
+    {
+     "id": "director.hero.title2",
+     "label": "제목 — 강조줄",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "director/index.html",
+       "edit": "director.hero.title2"
+      }
+     ]
+    },
+    {
+     "id": "director.hero.desc",
+     "label": "소개 문구",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "director/index.html",
+       "edit": "director.hero.desc"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "director-about",
+   "page": "director",
+   "title": "원장 이야기",
+   "fields": [
+    {
+     "id": "director.quote",
+     "label": "인용 문구",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "director/index.html",
+       "edit": "director.quote"
+      }
+     ]
+    },
+    {
+     "id": "director.intro",
+     "label": "소개 문구",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "director/index.html",
+       "edit": "director.intro"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "director-fields",
+   "page": "director",
+   "title": "두 분야 소개",
+   "fields": [
+    {
+     "id": "director.fields.title",
+     "label": "제목",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "director/index.html",
+       "edit": "director.fields.title"
+      }
+     ]
+    },
+    {
+     "id": "director.fields.sub",
+     "label": "설명",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "director/index.html",
+       "edit": "director.fields.sub"
+      }
+     ]
+    },
+    {
+     "id": "director.persona.art.desc",
+     "label": "미술 · 교육 소개 문구",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "director/index.html",
+       "edit": "director.persona.art.desc"
+      }
+     ]
+    },
+    {
+     "id": "director.persona.color.desc",
+     "label": "퍼스널컬러 소개 문구",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "director/index.html",
+       "edit": "director.persona.color.desc"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "director-artist",
+   "page": "director",
+   "title": "작가 · 여정",
+   "fields": [
+    {
+     "id": "director.artist.title",
+     "label": "작가 섹션 제목",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "director/index.html",
+       "edit": "director.artist.title"
+      }
+     ]
+    },
+    {
+     "id": "director.artist.sub",
+     "label": "작가 섹션 설명",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "director/index.html",
+       "edit": "director.artist.sub"
+      }
+     ]
+    },
+    {
+     "id": "director.journey.title",
+     "label": "여정 섹션 제목",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "director/index.html",
+       "edit": "director.journey.title"
+      }
+     ]
+    },
+    {
+     "id": "director.journey.sub",
+     "label": "여정 섹션 설명",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "director/index.html",
+       "edit": "director.journey.sub"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "director-end",
+   "page": "director",
+   "title": "마무리 문구",
+   "fields": [
+    {
+     "id": "director.cta.title",
+     "label": "제목",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "director/index.html",
+       "edit": "director.cta.title"
+      }
+     ]
+    },
+    {
+     "id": "director.cta.desc",
+     "label": "문구",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "director/index.html",
+       "edit": "director.cta.desc"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reservation-hero",
+   "page": "reservation",
+   "title": "히어로 (맨 위)",
+   "fields": [
+    {
+     "id": "reservation.hero.title1",
+     "label": "제목 — 앞줄",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "reservation/index.html",
+       "edit": "reservation.hero.title1"
+      }
+     ]
+    },
+    {
+     "id": "reservation.hero.title2",
+     "label": "제목 — 강조줄",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "reservation/index.html",
+       "edit": "reservation.hero.title2"
+      }
+     ]
+    },
+    {
+     "id": "reservation.hero.desc",
+     "label": "안내 문구",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "reservation/index.html",
+       "edit": "reservation.hero.desc"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reservation-branch",
+   "page": "reservation",
+   "title": "지점 선택 안내",
+   "fields": [
+    {
+     "id": "reservation.branch.title",
+     "label": "제목",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "reservation/index.html",
+       "edit": "reservation.branch.title"
+      }
+     ]
+    },
+    {
+     "id": "reservation.branch.desc",
+     "label": "설명",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "reservation/index.html",
+       "edit": "reservation.branch.desc"
+      }
+     ]
+    },
+    {
+     "id": "reservation.short.jukjeon",
+     "label": "죽전점 짧은 주소 (예약 카드 2곳)",
+     "kind": "line",
+     "note": "예약 카드 두 곳에 함께 반영됩니다.",
+     "occ": [
+      {
+       "file": "reservation/index.html",
+       "edit": "reservation.short.jukjeon"
+      }
+     ]
+    },
+    {
+     "id": "reservation.short.yatap",
+     "label": "야탑점 짧은 주소 (예약 카드 2곳)",
+     "kind": "line",
+     "note": "예약 카드 두 곳에 함께 반영됩니다.",
+     "occ": [
+      {
+       "file": "reservation/index.html",
+       "edit": "reservation.short.yatap"
+      }
+     ]
+    },
+    {
+     "id": "reservation.footnote",
+     "label": "예약 카드 아래 안내",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "reservation/index.html",
+       "edit": "reservation.footnote"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reservation-programs",
+   "page": "reservation",
+   "title": "프로그램 안내",
+   "fields": [
+    {
+     "id": "reservation.programs.title",
+     "label": "제목",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "reservation/index.html",
+       "edit": "reservation.programs.title"
+      }
+     ]
+    },
+    {
+     "id": "reservation.programs.desc",
+     "label": "설명",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "reservation/index.html",
+       "edit": "reservation.programs.desc"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reservation-help",
+   "page": "reservation",
+   "title": "문의 안내",
+   "fields": [
+    {
+     "id": "reservation.help.title",
+     "label": "제목",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "reservation/index.html",
+       "edit": "reservation.help.title"
+      }
+     ]
+    },
+    {
+     "id": "reservation.help.desc",
+     "label": "안내 문구",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "reservation/index.html",
+       "edit": "reservation.help.desc"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "links-hero",
+   "page": "links",
+   "title": "소개 문구",
+   "fields": [
+    {
+     "id": "links.hero.desc",
+     "label": "맨 위 소개 문구",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "links/index.html",
+       "edit": "links.hero.desc"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "links-booking",
+   "page": "links",
+   "title": "예약 안내",
+   "fields": [
+    {
+     "id": "links.booking.note",
+     "label": "예약 아래 안내 문구",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "links/index.html",
+       "edit": "links.booking.note"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "links-reviews",
+   "page": "links",
+   "title": "후기 건수",
+   "fields": [
+    {
+     "id": "links.reviews.count",
+     "label": "전체 후기 건수",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "links/index.html",
+       "edit": "links.reviews.count"
+      }
+     ]
+    },
+    {
+     "id": "links.reviews.art",
+     "label": "미술 후기 건수",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "links/index.html",
+       "edit": "links.reviews.art"
+      }
+     ]
+    },
+    {
+     "id": "links.reviews.color",
+     "label": "퍼스널컬러 후기 건수",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "links/index.html",
+       "edit": "links.reviews.color"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "links-visit",
+   "page": "links",
+   "title": "오시는 길",
+   "fields": [
+    {
+     "id": "links.visit.jukjeon",
+     "label": "죽전점 (주소 · 운영 시간)",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "links/index.html",
+       "edit": "links.visit.jukjeon"
+      }
+     ]
+    },
+    {
+     "id": "links.visit.yatap",
+     "label": "야탑점 (주소 · 운영 시간)",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "links/index.html",
+       "edit": "links.visit.yatap"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "links-footer",
+   "page": "links",
+   "title": "푸터",
+   "fields": [
+    {
+     "id": "links.footer.biz",
+     "label": "사업자 정보",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "links/index.html",
+       "edit": "links.footer.biz"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "common-links",
+   "page": "common",
+   "title": "예약 · 상담 링크",
    "note": "주소를 바꾸면 그 주소를 쓰는 모든 페이지의 버튼과 예약 안내가 한 번에 바뀝니다.",
    "fields": [
-    { "id": "link.book.jukjeon.art", "label": "죽전점 · 미술공방 네이버 예약", "kind": "link", "occ": [{ "file": "index.html", "link": "link.book.jukjeon.art" }], "files": ["index.html", "art/index.html", "personal-color/index.html", "locations/jukjeon/index.html", "reservation/index.html", "links/index.html"] },
-    { "id": "link.book.jukjeon.color", "label": "죽전점 · 퍼스널컬러 네이버 예약", "kind": "link", "occ": [{ "file": "index.html", "link": "link.book.jukjeon.color" }], "files": ["index.html", "art/index.html", "personal-color/index.html", "locations/jukjeon/index.html", "reservation/index.html", "links/index.html"] },
-    { "id": "link.book.yatap.art", "label": "야탑점 · 미술공방 네이버 예약", "kind": "link", "occ": [{ "file": "index.html", "link": "link.book.yatap.art" }], "files": ["index.html", "art/index.html", "personal-color/index.html", "locations/yatap/index.html", "reservation/index.html", "links/index.html"] },
-    { "id": "link.book.yatap.color", "label": "야탑점 · 퍼스널컬러 네이버 예약", "kind": "link", "occ": [{ "file": "index.html", "link": "link.book.yatap.color" }], "files": ["index.html", "art/index.html", "personal-color/index.html", "locations/yatap/index.html", "reservation/index.html", "links/index.html"] },
-    { "id": "link.kakao.jukjeon", "label": "죽전점 카카오톡 채널", "kind": "link", "occ": [{ "file": "index.html", "link": "link.kakao.jukjeon" }], "files": ["index.html", "art/index.html", "personal-color/index.html", "director/index.html", "reservation/index.html", "locations/jukjeon/index.html", "links/index.html", "privacy/index.html"] },
-    { "id": "link.kakao.yatap", "label": "야탑점 카카오톡 채널", "kind": "link", "occ": [{ "file": "locations/yatap/index.html", "link": "link.kakao.yatap" }], "files": ["index.html", "art/index.html", "personal-color/index.html", "reservation/index.html", "locations/yatap/index.html", "links/index.html"] }
+    {
+     "id": "link.book.jukjeon.art",
+     "label": "죽전점 · 미술공방 네이버 예약",
+     "kind": "link",
+     "occ": [
+      {
+       "file": "index.html",
+       "link": "link.book.jukjeon.art"
+      }
+     ],
+     "files": [
+      "index.html",
+      "art/index.html",
+      "personal-color/index.html",
+      "locations/jukjeon/index.html",
+      "reservation/index.html",
+      "links/index.html"
+     ]
+    },
+    {
+     "id": "link.book.jukjeon.color",
+     "label": "죽전점 · 퍼스널컬러 네이버 예약",
+     "kind": "link",
+     "occ": [
+      {
+       "file": "index.html",
+       "link": "link.book.jukjeon.color"
+      }
+     ],
+     "files": [
+      "index.html",
+      "art/index.html",
+      "personal-color/index.html",
+      "locations/jukjeon/index.html",
+      "reservation/index.html",
+      "links/index.html"
+     ]
+    },
+    {
+     "id": "link.book.yatap.art",
+     "label": "야탑점 · 미술공방 네이버 예약",
+     "kind": "link",
+     "occ": [
+      {
+       "file": "index.html",
+       "link": "link.book.yatap.art"
+      }
+     ],
+     "files": [
+      "index.html",
+      "art/index.html",
+      "personal-color/index.html",
+      "locations/yatap/index.html",
+      "reservation/index.html",
+      "links/index.html"
+     ]
+    },
+    {
+     "id": "link.book.yatap.color",
+     "label": "야탑점 · 퍼스널컬러 네이버 예약",
+     "kind": "link",
+     "occ": [
+      {
+       "file": "index.html",
+       "link": "link.book.yatap.color"
+      }
+     ],
+     "files": [
+      "index.html",
+      "art/index.html",
+      "personal-color/index.html",
+      "locations/yatap/index.html",
+      "reservation/index.html",
+      "links/index.html"
+     ]
+    },
+    {
+     "id": "link.kakao.yatap",
+     "label": "야탑점 카카오톡 채널",
+     "kind": "link",
+     "occ": [
+      {
+       "file": "locations/yatap/index.html",
+       "link": "link.kakao.yatap"
+      }
+     ],
+     "files": [
+      "index.html",
+      "art/index.html",
+      "personal-color/index.html",
+      "reservation/index.html",
+      "locations/yatap/index.html",
+      "links/index.html"
+     ]
+    }
    ]
   },
   {
-   "id": "common-branch", "page": "common", "title": "지점 정보 (여러 페이지 함께 반영)",
+   "id": "common-branch",
+   "page": "common",
+   "title": "지점 정보 (여러 페이지 함께 반영)",
    "fields": [
-    { "id": "common.jukjeon.address", "label": "죽전점 주소", "kind": "line", "note": "홈·죽전점 표·지도 카드·퍼스널컬러·미술공방 지점 안내에 함께 반영됩니다.", "occ": [{ "file": "index.html", "edit": "common.jukjeon.address" }, { "file": "locations/jukjeon/index.html", "edit": "common.jukjeon.address" }, { "file": "personal-color/index.html", "edit": "common.jukjeon.address" }, { "file": "personal-color/index.html", "json": "branches.jukjeon.address" }, { "file": "art/index.html", "json": "branches.jukjeon.address" }] },
-    { "id": "common.yatap.address", "label": "야탑점 주소", "kind": "line", "note": "홈·야탑점 표·지도 카드·퍼스널컬러·미술공방 지점 안내에 함께 반영됩니다.", "occ": [{ "file": "index.html", "edit": "common.yatap.address" }, { "file": "locations/yatap/index.html", "edit": "common.yatap.address" }, { "file": "personal-color/index.html", "json": "branches.yatap.address" }, { "file": "art/index.html", "json": "branches.yatap.address" }] },
-    { "id": "common.jukjeon.transport", "label": "죽전점 교통", "kind": "line", "occ": [{ "file": "locations/jukjeon/index.html", "edit": "common.jukjeon.transport" }] },
-    { "id": "common.yatap.transport", "label": "야탑점 교통", "kind": "line", "occ": [{ "file": "locations/yatap/index.html", "edit": "common.yatap.transport" }] },
-    { "id": "common.parking", "label": "주차 안내", "kind": "line", "note": "죽전점·야탑점·링크 허브에 함께 반영됩니다.", "occ": [{ "file": "locations/jukjeon/index.html", "edit": "common.parking" }, { "file": "locations/yatap/index.html", "edit": "common.parking" }, { "file": "links/index.html", "edit": "common.parking" }] }
+    {
+     "id": "common.jukjeon.address",
+     "label": "죽전점 주소",
+     "kind": "line",
+     "note": "홈·죽전점 표·지도 카드·퍼스널컬러·미술공방 지점 안내에 함께 반영됩니다.",
+     "occ": [
+      {
+       "file": "index.html",
+       "edit": "common.jukjeon.address"
+      },
+      {
+       "file": "locations/jukjeon/index.html",
+       "edit": "common.jukjeon.address"
+      },
+      {
+       "file": "personal-color/index.html",
+       "edit": "common.jukjeon.address"
+      },
+      {
+       "file": "personal-color/index.html",
+       "json": "branches.jukjeon.address"
+      },
+      {
+       "file": "art/index.html",
+       "json": "branches.jukjeon.address"
+      }
+     ]
+    },
+    {
+     "id": "common.yatap.address",
+     "label": "야탑점 주소",
+     "kind": "line",
+     "note": "홈·야탑점 표·지도 카드·퍼스널컬러·미술공방 지점 안내에 함께 반영됩니다.",
+     "occ": [
+      {
+       "file": "index.html",
+       "edit": "common.yatap.address"
+      },
+      {
+       "file": "locations/yatap/index.html",
+       "edit": "common.yatap.address"
+      },
+      {
+       "file": "personal-color/index.html",
+       "json": "branches.yatap.address"
+      },
+      {
+       "file": "art/index.html",
+       "json": "branches.yatap.address"
+      }
+     ]
+    },
+    {
+     "id": "common.jukjeon.transport",
+     "label": "죽전점 교통",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "locations/jukjeon/index.html",
+       "edit": "common.jukjeon.transport"
+      }
+     ]
+    },
+    {
+     "id": "common.yatap.transport",
+     "label": "야탑점 교통",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "locations/yatap/index.html",
+       "edit": "common.yatap.transport"
+      }
+     ]
+    },
+    {
+     "id": "common.parking",
+     "label": "주차 안내",
+     "kind": "line",
+     "note": "죽전점·야탑점·링크 허브에 함께 반영됩니다.",
+     "occ": [
+      {
+       "file": "locations/jukjeon/index.html",
+       "edit": "common.parking"
+      },
+      {
+       "file": "locations/yatap/index.html",
+       "edit": "common.parking"
+      },
+      {
+       "file": "links/index.html",
+       "edit": "common.parking"
+      }
+     ]
+    }
    ]
   },
   {
-   "id": "common-footer", "page": "common", "title": "푸터 사업자 정보",
+   "id": "common-footer",
+   "page": "common",
+   "title": "푸터 사업자 정보",
    "fields": [
-    { "id": "common.footer.biz", "label": "사업자 정보 (홈·미술공방·퍼스널컬러·원장·예약·죽전·야탑)", "kind": "text", "note": "링크 허브 푸터는 지면이 달라 따로 있습니다.", "occ": [{ "file": "index.html", "edit": "common.footer.biz" }, { "file": "art/index.html", "edit": "common.footer.biz" }, { "file": "personal-color/index.html", "edit": "common.footer.biz" }, { "file": "director/index.html", "edit": "common.footer.biz" }, { "file": "reservation/index.html", "edit": "common.footer.biz" }, { "file": "locations/jukjeon/index.html", "edit": "common.footer.biz" }, { "file": "locations/yatap/index.html", "edit": "common.footer.biz" }] }
+    {
+     "id": "common.footer.biz",
+     "label": "사업자 정보 (홈·미술공방·퍼스널컬러·원장·예약·죽전·야탑)",
+     "kind": "text",
+     "note": "링크 허브 푸터는 지면이 달라 따로 있습니다.",
+     "occ": [
+      {
+       "file": "index.html",
+       "edit": "common.footer.biz"
+      },
+      {
+       "file": "art/index.html",
+       "edit": "common.footer.biz"
+      },
+      {
+       "file": "personal-color/index.html",
+       "edit": "common.footer.biz"
+      },
+      {
+       "file": "director/index.html",
+       "edit": "common.footer.biz"
+      },
+      {
+       "file": "reservation/index.html",
+       "edit": "common.footer.biz"
+      },
+      {
+       "file": "locations/jukjeon/index.html",
+       "edit": "common.footer.biz"
+      },
+      {
+       "file": "locations/yatap/index.html",
+       "edit": "common.footer.biz"
+      }
+     ]
+    }
    ]
   }
  ],
  "faq": [
-  { "page": "jukjeon", "list": "jukjeon", "file": "locations/jukjeon/index.html", "title": "방문 전 확인해 주세요 (FAQ)" },
-  { "page": "yatap", "list": "yatap", "file": "locations/yatap/index.html", "title": "방문 전 확인해 주세요 (FAQ)" }
+  {
+   "page": "jukjeon",
+   "list": "jukjeon",
+   "file": "locations/jukjeon/index.html",
+   "title": "방문 전 확인해 주세요 (FAQ)"
+  },
+  {
+   "page": "yatap",
+   "list": "yatap",
+   "file": "locations/yatap/index.html",
+   "title": "방문 전 확인해 주세요 (FAQ)"
+  }
  ]
 }

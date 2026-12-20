@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T09:04:44+09:00",
+ "updated": "2026-12-21T01:59:04+09:00",
  "repo": "gleam-zip/gleam-zip.github.io",
  "branch": "main",
  "pages": [
@@ -57,13 +57,13 @@
    "id": "home-hero-winter",
    "page": "home",
    "anchor": "#home",
-   "label": "히어로 — 겨울 오두막 큰 사진",
-   "file": "/assets/photos/home-hero-winter.webp",
-   "w": 1100,
-   "h": 1467,
+   "label": "히어로 — 맨 위 왼쪽 큰 사진",
+   "file": "/assets/photos/home-hero-winter-20261218085617.webp",
+   "w": 1163,
+   "h": 1600,
    "fit": "",
    "box": "home-hero-winter",
-   "note": "홈 맨 위 오른쪽 큰 사진",
+   "note": "홈 맨 위 왼쪽 큰 사진 (이젤 앞에서 체리를 그리는 수강생)",
    "occ": [
     {
      "file": "index.html",
@@ -76,13 +76,13 @@
    "id": "home-hero-color",
    "page": "home",
    "anchor": "#home",
-   "label": "히어로 — 퍼스널컬러 진단 작은 사진",
-   "file": "/assets/photos/home-hero-color.webp",
-   "w": 900,
-   "h": 674,
+   "label": "히어로 — 오른쪽 아래 작은 사진",
+   "file": "/assets/photos/color-2day-studio-sun.webp",
+   "w": 1000,
+   "h": 810,
    "fit": "",
    "box": "home-hero-color",
-   "note": "홈 맨 위 왼쪽 작은 사진",
+   "note": "홈 맨 위 오른쪽 아래 흰 여백을 두고 살짝 겹치는 작은 사진 (햇살 드는 퍼스널컬러 스튜디오)",
    "occ": [
     {
      "file": "index.html",
@@ -92,35 +92,16 @@
    "extraFiles": []
   },
   {
-   "id": "home-service-art",
-   "page": "home",
-   "anchor": "#services",
-   "label": "오늘의 경험 — 미술공방 카드",
-   "file": "/assets/photos/art-class-studio.webp",
-   "w": 1080,
-   "h": 540,
-   "fit": "",
-   "box": "home-service-art",
-   "note": "",
-   "occ": [
-    {
-     "file": "index.html",
-     "id": "home-service-art"
-    }
-   ],
-   "extraFiles": []
-  },
-  {
    "id": "home-service-color",
    "page": "home",
    "anchor": "#services",
-   "label": "오늘의 경험 — 퍼스널컬러 카드",
+   "label": "퍼스널컬러 소개 — 스튜디오",
    "file": "/assets/photos/service-color.webp",
    "w": 1400,
    "h": 875,
    "fit": "",
    "box": "home-service-color",
-   "note": "",
+   "note": "홈 02 퍼스널컬러 큰 사진",
    "occ": [
     {
      "file": "index.html",
@@ -133,13 +114,13 @@
    "id": "home-feature-art",
    "page": "home",
    "anchor": "#art",
-   "label": "미술공방 소개 — 수강생 작품",
+   "label": "미술공방 소개 — 수업 풍경",
    "file": "/assets/photos/home-feature-art-20261218085849.webp",
    "w": 1600,
    "h": 1200,
    "fit": "original",
    "box": "home-feature-art",
-   "note": "",
+   "note": "홈 01 미술공방 큰 사진",
    "occ": [
     {
      "file": "index.html",
@@ -158,7 +139,7 @@
    "h": 666,
    "fit": "",
    "box": "home-feature-color",
-   "note": "",
+   "note": "홈 02 퍼스널컬러 작은 사진",
    "occ": [
     {
      "file": "index.html",
@@ -773,10 +754,6 @@
    "note": "홈 · 미술공방 후기 영역에 함께 나옵니다",
    "occ": [
     {
-     "file": "index.html",
-     "id": "review-art-oneday"
-    },
-    {
      "file": "art/index.html",
      "id": "review-art-oneday"
     }
@@ -795,10 +772,6 @@
    "box": "review-art-backdrop",
    "note": "홈 · 미술공방 후기 영역에 함께 나옵니다",
    "occ": [
-    {
-     "file": "index.html",
-     "id": "review-art-backdrop"
-    },
     {
      "file": "art/index.html",
      "id": "review-art-backdrop"
@@ -819,10 +792,6 @@
    "note": "홈 · 미술공방 후기 영역에 함께 나옵니다",
    "occ": [
     {
-     "file": "index.html",
-     "id": "review-art-regular"
-    },
-    {
      "file": "art/index.html",
      "id": "review-art-regular"
     }
@@ -841,10 +810,6 @@
    "box": "review-color-package",
    "note": "홈 · 퍼스널컬러 후기 영역에 함께 나옵니다",
    "occ": [
-    {
-     "file": "index.html",
-     "id": "review-color-package"
-    },
     {
      "file": "personal-color/index.html",
      "id": "review-color-package"
@@ -865,10 +830,6 @@
    "note": "홈 · 퍼스널컬러 후기 영역에 함께 나옵니다",
    "occ": [
     {
-     "file": "index.html",
-     "id": "review-color-1on1"
-    },
-    {
      "file": "personal-color/index.html",
      "id": "review-color-1on1"
     }
@@ -887,10 +848,6 @@
    "box": "review-color-jukjeon",
    "note": "홈 · 퍼스널컬러 후기 영역에 함께 나옵니다",
    "occ": [
-    {
-     "file": "index.html",
-     "id": "review-color-jukjeon"
-    },
     {
      "file": "personal-color/index.html",
      "id": "review-color-jukjeon"
