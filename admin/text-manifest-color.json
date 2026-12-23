@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T03:07:09+09:00",
+ "updated": "2026-12-24T05:32:37+09:00",
  "site": "color",
  "repo": "gleam-zip/color",
  "branch": "main",
@@ -973,7 +973,7 @@
        "path": "html[1]/body[1]/main[1]/section[5]/div[1]/div[2]/div[1]/div[1]/ol[1]/li[1]/div[1]/p[1]"
       }
      ],
-     "hash": 2563266556
+     "hash": 2332246640
     },
     {
      "id": "color.process.b1.s2.title",
@@ -1021,7 +1021,7 @@
        "path": "html[1]/body[1]/main[1]/section[5]/div[1]/div[2]/div[1]/div[1]/ol[1]/li[3]/div[1]/p[1]"
       }
      ],
-     "hash": 1782598785
+     "hash": 3218197282
     }
    ]
   },
@@ -1113,7 +1113,7 @@
        "path": "html[1]/body[1]/main[1]/section[5]/div[1]/div[2]/div[1]/div[2]/ol[1]/li[3]/div[1]/p[1]"
       }
      ],
-     "hash": 969580378
+     "hash": 2605716464
     }
    ]
   },
@@ -1146,7 +1146,7 @@
        "part": 0
       }
      ],
-     "hash": 4222643441
+     "hash": 243436659
     },
     {
      "id": "color.process.b3.text2",
@@ -1172,7 +1172,7 @@
        "part": 2
       }
      ],
-     "hash": 919357760
+     "hash": 546211083
     }
    ]
   },
