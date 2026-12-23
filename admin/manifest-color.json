@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T01:57:25+09:00",
+ "updated": "2026-12-24T03:08:51+09:00",
  "site": "color",
  "repo": "gleam-zip/color",
  "branch": "main",
@@ -35,9 +35,9 @@
    "page": "home",
    "anchor": "#process",
    "label": "진행·리포트 — 처방지 사진",
-   "file": "assets/img/report-bright.webp",
-   "w": 1800,
-   "h": 1350,
+   "file": "assets/img/color-report-20261224030851.webp",
+   "w": 1600,
+   "h": 1122,
    "fit": "original",
    "note": "‘진행 방식과 맞춤 처방지·리포트’ 섹션 오른쪽의 처방지·리포트 예시 사진입니다.",
    "occ": [
