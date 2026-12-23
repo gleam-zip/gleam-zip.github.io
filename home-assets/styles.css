@@ -691,6 +691,11 @@ section[id],main[id]{scroll-margin-top:calc(var(--header-h) + 8px)}
   padding-bottom:2px;
 }
 .footer-copy{margin-top:6px;color:#9a9488}
+.footer-sns{display:flex;gap:14px;justify-content:flex-end;align-items:center;margin-bottom:12px}
+.footer-sns a{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;padding:0;border:1px solid rgba(244,241,234,.2);border-radius:0;color:#cfc9bd;text-decoration:none;transition:border-color .2s,color .2s}
+.footer-sns a svg{display:block}
+.footer-sns a:hover,.footer-sns a:focus-visible{border-color:#f4f1ea;color:#f4f1ea}
+.footer-sns a:focus-visible{outline:1px solid #f4f1ea;outline-offset:3px}
 
 /* ---------- Mobile tab bar (line icons) ---------- */
 
@@ -843,6 +848,7 @@ section[id],main[id]{scroll-margin-top:calc(var(--header-h) + 8px)}
   .footer{padding:44px 0 40px}
   .footer-grid{flex-direction:column;align-items:flex-start;gap:22px}
   .footer-right{text-align:left}
+  .footer-sns{justify-content:flex-start}
 
   /* tab bar */
   .tabbar{
