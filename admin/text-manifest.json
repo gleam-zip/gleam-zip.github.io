@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T03:31:35+09:00",
+ "updated": "2026-12-24T03:38:19+09:00",
  "site": "art",
  "repo": "gleam-zip/gleam-zip.github.io",
  "branch": "main",
@@ -1552,7 +1552,7 @@
        "path": "html[1]/body[1]/main[1]/section[7]/div[1]/details[1]/div[1]/p[1]"
       }
      ],
-     "hash": 4204128845
+     "hash": 3033266311
     }
    ],
    "note": "수강료 표와 아래 안내 문구입니다."
