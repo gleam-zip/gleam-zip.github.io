@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T03:38:19+09:00",
+ "updated": "2026-12-24T03:41:20+09:00",
  "site": "art",
  "repo": "gleam-zip/gleam-zip.github.io",
  "branch": "main",
@@ -264,7 +264,7 @@
        "path": "html[1]/body[1]/main[1]/section[3]/div[1]/div[2]/article[1]/div[1]/p[2]"
       }
      ],
-     "hash": 582816841
+     "hash": 1906296963
     },
     {
      "id": "art.classes.p1.desc",
@@ -348,7 +348,7 @@
        "path": "html[1]/body[1]/main[1]/section[3]/div[1]/div[2]/article[1]/div[2]/table[1]/tbody[1]/tr[3]/td[1]"
       }
      ],
-     "hash": 3632263566
+     "hash": 2334849350
     },
     {
      "id": "art.classes.p1.r4.label",
@@ -556,7 +556,7 @@
        "path": "html[1]/body[1]/main[1]/section[3]/div[1]/div[2]/article[3]/div[1]/p[3]"
       }
      ],
-     "hash": 106092506
+     "hash": 911943078
     },
     {
      "id": "art.classes.p3.r1.label",
@@ -964,7 +964,7 @@
        "path": "html[1]/body[1]/main[1]/section[4]/div[1]/div[2]/article[1]/dl[1]/div[4]/dd[1]"
       }
      ],
-     "hash": 3632263566
+     "hash": 2334849350
     },
     {
      "id": "art.regular.m1.r5.label",
@@ -1552,7 +1552,7 @@
        "path": "html[1]/body[1]/main[1]/section[7]/div[1]/details[1]/div[1]/p[1]"
       }
      ],
-     "hash": 3033266311
+     "hash": 4115403969
     }
    ],
    "note": "수강료 표와 아래 안내 문구입니다."
