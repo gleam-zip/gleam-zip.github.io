@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T08:22:02+09:00",
+ "updated": "2026-12-24T08:25:36+09:00",
  "site": "art",
  "repo": "gleam-zip/gleam-zip.github.io",
  "branch": "main",
@@ -35,7 +35,7 @@
    "page": "home",
    "anchor": "#regular",
    "label": "정규·원데이 — 정규반 사진",
-   "file": "home-assets/img/art-class-regular-20261224031126.webp",
+   "file": "home-assets/img/art-class-regular-film-20261224.webp",
    "w": 1163,
    "h": 1600,
    "fit": "original",
@@ -43,7 +43,7 @@
    "occ": [
     {
      "file": "index.html",
-     "src": "home-assets/img/class-regular.webp"
+     "src": "home-assets/img/art-class-regular-film-20261224.webp"
     }
    ],
    "extraFiles": []
