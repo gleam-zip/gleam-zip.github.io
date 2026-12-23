@@ -59,6 +59,29 @@
     });
   });
 
+  /* Back-to-top button — created in JS so index.html keeps its text nodes untouched */
+  (function () {
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'to-top';
+    btn.setAttribute('aria-label', '맨 위로 이동');
+    btn.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 19V5"></path><path d="M6 11l6-6 6 6"></path></svg>';
+    document.body.appendChild(btn);
+
+    var reduceMq = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
+    var update = function () {
+      btn.classList.toggle('is-visible', window.scrollY > 420);
+    };
+    update();
+    window.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+
+    btn.addEventListener('click', function () {
+      var reduced = reduceMq && reduceMq.matches;
+      window.scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' });
+    });
+  })();
+
   /* Scroll reveal — below-the-fold blocks fade up once as they enter the view.
      Content stays visible unless JS adds html.js-reveal; hero is never hidden. */
   (function () {

@@ -696,6 +696,37 @@ section[id],main[id]{scroll-margin-top:calc(var(--header-h) + 8px)}
 
 .tabbar{display:none}
 
+/* ---------- Back to top (gallery-tone square) ---------- */
+
+.to-top{
+  position:fixed;
+  right:24px;
+  bottom:24px;
+  z-index:90;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  width:40px;
+  height:40px;
+  padding:0;
+  border-radius:0;
+  border:1px solid var(--line-strong,rgba(20,20,20,.22));
+  background:rgba(255,255,255,.92);
+  -webkit-backdrop-filter:blur(6px);
+  backdrop-filter:blur(6px);
+  color:var(--ink,#141414);
+  cursor:pointer;
+  opacity:0;
+  pointer-events:none;
+  transform:translateY(8px);
+  transition:opacity .25s ease,transform .25s ease;
+  -webkit-tap-highlight-color:transparent;
+}
+.to-top svg{display:block;fill:none;stroke:currentColor}
+.to-top.is-visible{opacity:1;pointer-events:auto;transform:none}
+.to-top:hover{border-color:var(--ink)}
+.to-top:focus-visible{outline:1px solid var(--ink);outline-offset:3px}
+
 /* ---------- Scroll reveal (only when JS adds html.js-reveal) ---------- */
 
 .js-reveal [data-reveal]{
@@ -864,6 +895,12 @@ section[id],main[id]{scroll-margin-top:calc(var(--header-h) + 8px)}
     left:32%;right:32%;
     height:2px;
     background:var(--ink);
+  }
+
+  /* back to top: 67px tabbar (66px + 1px border) + 12px clearance */
+  .to-top{
+    right:16px;
+    bottom:calc(79px + env(safe-area-inset-bottom,0px));
   }
 }
 
