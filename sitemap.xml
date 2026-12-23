@@ -1,11 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://gleamzip.com/</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://gleamzip.com/art/</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://gleamzip.com/personal-color/</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://gleamzip.com/director/</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://gleamzip.com/locations/jukjeon/</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://gleamzip.com/locations/yatap/</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://gleamzip.com/reservation/</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://gleamzip.com/privacy/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://gleamzip.com/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://gleamzip.com/links/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://gleamzip.com/locations/jukjeon/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://gleamzip.com/locations/yatap/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://gleamzip.com/reservation/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://gleamzip.com/privacy/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://gleamzip.com/reviews/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://gleamzip.com/reviews/art/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://gleamzip.com/reviews/color/</loc><lastmod>2026-12-24</lastmod></url>
 </urlset>
