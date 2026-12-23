@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T04:53:37+09:00",
+ "updated": "2026-12-24T06:48:27+09:00",
  "site": "art",
  "repo": "gleam-zip/gleam-zip.github.io",
  "branch": "main",
@@ -1264,7 +1264,7 @@
        "path": "html[1]/body[1]/main[1]/section[5]/div[1]/div[1]/dl[1]/div[1]/dd[1]"
       }
      ],
-     "hash": 2603047687
+     "hash": 3548409934
     },
     {
      "id": "art.director.fact2.label",
