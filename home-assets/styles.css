@@ -103,18 +103,19 @@ section[id],main[id]{scroll-margin-top:calc(var(--header-h) + 8px)}
   align-items:center;
   gap:8px;
   padding:13px 20px;
-  border:1px solid var(--ink);
+  border:1px solid rgba(51,49,46,.48);
+  border-radius:999px;
   background:transparent;
-  color:var(--ink);
+  color:#33312e;
   font-family:var(--sans);
   font-size:13.5px;
   letter-spacing:.02em;
   text-decoration:none;
-  transition:background .2s,color .2s;
+  transition:background .2s,color .2s,border-color .2s;
 }
-.rect-btn:hover{background:var(--ink);color:var(--paper)}
-.rect-btn.solid{background:var(--ink);color:var(--paper)}
-.rect-btn.solid:hover{background:transparent;color:var(--ink)}
+.rect-btn:hover{background:#33312e;border-color:#33312e;color:#fbfaf7}
+.rect-btn.solid{background:#33312e;border-color:#33312e;color:#fbfaf7}
+.rect-btn.solid:hover{background:transparent;border-color:#33312e;color:#33312e}
 
 /* ---------- Top fixed bar ---------- */
 
@@ -794,7 +795,7 @@ section[id],main[id]{scroll-margin-top:calc(var(--header-h) + 8px)}
   .hero-copy h1{font-size:clamp(32px,9vw,40px)}
   .lead{font-size:15px;margin-top:22px}
   .hero-links{margin-top:28px;gap:10px}
-  .hero-links .rect-btn{height:44px;padding:0 16px;font-size:13px;letter-spacing:.01em}
+  .hero-links .rect-btn{height:44px;padding:0 20px;font-size:13px;letter-spacing:.01em}
   .hero-figure figcaption{text-align:left}
   .hero-meta{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 18px;margin-top:40px}
   .hero-meta li{font-size:12.5px;gap:8px}
