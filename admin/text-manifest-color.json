@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T01:57:25+09:00",
+ "updated": "2026-12-24T03:07:09+09:00",
  "site": "color",
  "repo": "gleam-zip/color",
  "branch": "main",
@@ -556,7 +556,7 @@
        "path": "html[1]/body[1]/main[1]/section[4]/div[1]/div[2]/article[2]/div[2]/div[1]/ul[1]/li[4]"
       }
      ],
-     "hash": 2885326232
+     "hash": 3570203660
     }
    ]
   },
@@ -648,7 +648,7 @@
        "path": "html[1]/body[1]/main[1]/section[4]/div[1]/div[2]/article[3]/div[2]/div[1]/ul[1]/li[4]"
       }
      ],
-     "hash": 2885326232
+     "hash": 3570203660
     }
    ]
   },
