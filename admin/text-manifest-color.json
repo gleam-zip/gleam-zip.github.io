@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:43:07+09:00",
+ "updated": "2026-12-24T06:44:54+09:00",
  "site": "color",
  "repo": "gleam-zip/color",
  "branch": "main",
@@ -2225,18 +2225,6 @@
       }
      ],
      "hash": 1605095530
-    },
-    {
-     "id": "color.booking.price.g5.note",
-     "label": "표 아래 안내 문구",
-     "kind": "text",
-     "occ": [
-      {
-       "file": "index.html",
-       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[5]/div[2]/p[1]"
-      }
-     ],
-     "hash": 1890181699
     }
    ]
   },
