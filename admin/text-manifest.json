@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T03:46:39+09:00",
+ "updated": "2026-12-24T04:05:41+09:00",
  "site": "art",
  "repo": "gleam-zip/gleam-zip.github.io",
  "branch": "main",
@@ -628,7 +628,7 @@
        "path": "html[1]/body[1]/main[1]/section[3]/div[1]/div[2]/article[3]/div[2]/table[1]/tbody[1]/tr[3]/td[1]"
       }
      ],
-     "hash": 3816080599
+     "hash": 2450600273
     },
     {
      "id": "art.classes.p3.r4.label",
@@ -696,7 +696,7 @@
        "path": "html[1]/body[1]/main[1]/section[3]/div[1]/div[2]/article[4]/div[1]/p[3]"
       }
      ],
-     "hash": 878140077
+     "hash": 4251098499
     },
     {
      "id": "art.classes.p4.r1.label",
@@ -1164,7 +1164,7 @@
        "path": "html[1]/body[1]/main[1]/section[4]/div[1]/div[2]/article[2]/dl[1]/div[6]/dd[1]"
       }
      ],
-     "hash": 2154919580
+     "hash": 2010511962
     }
    ]
   },
