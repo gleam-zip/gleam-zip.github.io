@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T03:13:30+09:00",
+ "updated": "2026-12-24T08:22:02+09:00",
  "site": "art",
  "repo": "gleam-zip/gleam-zip.github.io",
  "branch": "main",
@@ -16,16 +16,16 @@
    "id": "art-hero",
    "page": "home",
    "anchor": "#hero",
-   "label": "히어로 — 공방 수업 풍경",
-   "file": "home-assets/img/hero-studio.webp",
-   "w": 1482,
-   "h": 1018,
+   "label": "히어로 — 죽전 화실 저녁 공간",
+   "file": "home-assets/img/hero-jukjeon-20261224.webp",
+   "w": 1544,
+   "h": 1080,
    "fit": "original",
-   "note": "맨 위 오른쪽 큰 사진. 샹들리에와 아치문이 있는 스튜디오에서 그림을 그리는 수업 풍경입니다.",
+   "note": "맨 위 오른쪽 큰 사진. 샹들리에와 창밖 벚꽃, 이젤이 놓인 그림꽃집 죽전 화실의 저녁 공간입니다.",
    "occ": [
     {
      "file": "index.html",
-     "src": "home-assets/img/hero-studio.webp"
+     "src": "home-assets/img/hero-jukjeon-20261224.webp"
     }
    ],
    "extraFiles": []
