@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T01:57:25+09:00",
+ "updated": "2026-12-24T03:11:26+09:00",
  "site": "art",
  "repo": "gleam-zip/gleam-zip.github.io",
  "branch": "main",
@@ -35,9 +35,9 @@
    "page": "home",
    "anchor": "#regular",
    "label": "정규·원데이 — 정규반 사진",
-   "file": "home-assets/img/class-regular.webp",
-   "w": 1600,
-   "h": 1200,
+   "file": "home-assets/img/art-class-regular-20261224031126.webp",
+   "w": 1163,
+   "h": 1600,
    "fit": "original",
    "note": "‘정규반과 원데이, 두 방식의 차이’ 아래 왼쪽 사진입니다.",
    "occ": [
