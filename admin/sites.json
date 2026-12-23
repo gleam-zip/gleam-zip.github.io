@@ -1,0 +1,31 @@
+{
+ "updated": "2026-12-24T01:57:25+09:00",
+ "metaRepo": "gleam-zip/gleam-zip.github.io",
+ "metaBranch": "main",
+ "sites": [
+  {
+   "id": "art",
+   "name": "미술공방",
+   "domain": "gleamzip.com",
+   "url": "https://gleamzip.com/",
+   "repo": "gleam-zip/gleam-zip.github.io",
+   "branch": "main",
+   "page": "index.html",
+   "imgDir": "home-assets/img/",
+   "manifest": "/admin/manifest.json",
+   "textManifest": "/admin/text-manifest.json"
+  },
+  {
+   "id": "color",
+   "name": "퍼스널컬러",
+   "domain": "color.gleamzip.com",
+   "url": "https://color.gleamzip.com/",
+   "repo": "gleam-zip/color",
+   "branch": "main",
+   "page": "index.html",
+   "imgDir": "assets/img/",
+   "manifest": "/admin/manifest-color.json",
+   "textManifest": "/admin/text-manifest-color.json"
+  }
+ ]
+}

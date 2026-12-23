@@ -1,0 +1,2381 @@
+{
+ "updated": "2026-12-24T01:57:25+09:00",
+ "site": "color",
+ "repo": "gleam-zip/color",
+ "branch": "main",
+ "pages": [
+  {
+   "id": "home",
+   "title": "홈 (index.html)",
+   "path": "https://color.gleamzip.com/",
+   "file": "index.html"
+  }
+ ],
+ "groups": [
+  {
+   "id": "color.hero",
+   "page": "home",
+   "title": "히어로 (맨 위)",
+   "anchor": "#hero",
+   "fields": [
+    {
+     "id": "color.hero.eyebrow",
+     "label": "영문 작은 제목",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[1]/div[1]/div[1]/p[1]"
+      }
+     ],
+     "hash": 818208636
+    },
+    {
+     "id": "color.hero.title1",
+     "label": "제목 — 앞줄",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[1]/div[1]/div[1]/h1[1]",
+       "part": 0
+      }
+     ],
+     "hash": 1387127619
+    },
+    {
+     "id": "color.hero.title2",
+     "label": "제목 — 강조 (기울임)",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[1]/div[1]/div[1]/h1[1]",
+       "part": 2
+      }
+     ],
+     "hash": 150031605
+    },
+    {
+     "id": "color.hero.lead",
+     "label": "소개 문구",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[1]/div[1]/div[1]/p[2]"
+      }
+     ],
+     "hash": 3911528897
+    },
+    {
+     "id": "color.hero.meta1",
+     "label": "맨 위 요약 01",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[1]/div[2]/ul[1]/li[1]",
+       "part": 1
+      }
+     ],
+     "hash": 3168911844
+    },
+    {
+     "id": "color.hero.meta2",
+     "label": "맨 위 요약 02",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[1]/div[2]/ul[1]/li[2]",
+       "part": 1
+      }
+     ],
+     "hash": 3470694001
+    },
+    {
+     "id": "color.hero.meta3",
+     "label": "맨 위 요약 03",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[1]/div[2]/ul[1]/li[3]",
+       "part": 1
+      }
+     ],
+     "hash": 243508394
+    },
+    {
+     "id": "color.hero.meta4",
+     "label": "맨 위 요약 04",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[1]/div[2]/ul[1]/li[4]",
+       "part": 1
+      }
+     ],
+     "hash": 2053925942
+    },
+    {
+     "id": "color.hero.caption",
+     "label": "사진 아래 설명",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[1]/div[1]/figure[1]/figcaption[1]"
+      }
+     ],
+     "hash": 1253104879
+    }
+   ]
+  },
+  {
+   "id": "color.statement",
+   "page": "home",
+   "title": "진단 철학 (한 줄 소개)",
+   "anchor": "",
+   "fields": [
+    {
+     "id": "color.statement.eyebrow",
+     "label": "영문 작은 제목",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[2]/div[1]/p[1]"
+      }
+     ],
+     "hash": 38201235
+    },
+    {
+     "id": "color.statement.text1",
+     "label": "큰 문구 — 앞줄",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[2]/div[1]/p[2]",
+       "part": 0
+      }
+     ],
+     "hash": 19372242
+    },
+    {
+     "id": "color.statement.text2",
+     "label": "큰 문구 — 강조",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[2]/div[1]/p[2]",
+       "part": 2
+      }
+     ],
+     "hash": 2836788660
+    },
+    {
+     "id": "color.statement.sub",
+     "label": "설명 문구",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[2]/div[1]/p[3]"
+      }
+     ],
+     "hash": 4045070418
+    }
+   ]
+  },
+  {
+   "id": "color.seasons-head",
+   "page": "home",
+   "title": "18시즌 — 머리말",
+   "anchor": "#seasons",
+   "fields": [
+    {
+     "id": "color.seasons.eyebrow",
+     "label": "영문 작은 제목",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[3]/div[1]/div[1]/div[1]/p[1]"
+      }
+     ],
+     "hash": 369010014
+    },
+    {
+     "id": "color.seasons.title",
+     "label": "제목 (줄바꿈 가능)",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[3]/div[1]/div[1]/div[1]/h2[1]"
+      }
+     ],
+     "hash": 1308724169
+    },
+    {
+     "id": "color.seasons.lead1",
+     "label": "소개 문구 — 앞부분",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[3]/div[1]/div[1]/div[2]/p[1]",
+       "part": 0
+      }
+     ],
+     "hash": 3523925603
+    },
+    {
+     "id": "color.seasons.lead2",
+     "label": "소개 문구 — 강조",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[3]/div[1]/div[1]/div[2]/p[1]",
+       "part": 1
+      }
+     ],
+     "hash": 2205079446
+    },
+    {
+     "id": "color.seasons.lead3",
+     "label": "소개 문구 — 뒷부분",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[3]/div[1]/div[1]/div[2]/p[1]",
+       "part": 2
+      }
+     ],
+     "hash": 3203028973
+    },
+    {
+     "id": "color.seasons.gridnote",
+     "label": "아래 설명 문구",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[3]/div[1]/p[1]"
+      }
+     ],
+     "hash": 2554434887
+    }
+   ]
+  },
+  {
+   "id": "color.seasons-detail",
+   "page": "home",
+   "title": "18시즌 — 계절별 설명",
+   "anchor": "#seasons",
+   "fields": [
+    {
+     "id": "color.seasons.s1.count",
+     "label": "봄 5 — 세부 시즌 수 설명",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[3]/div[1]/div[3]/article[1]/header[1]/p[2]"
+      }
+     ],
+     "hash": 3869432809
+    },
+    {
+     "id": "color.seasons.s2.count",
+     "label": "여름 5 — 세부 시즌 수 설명",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[3]/div[1]/div[3]/article[2]/header[1]/p[2]"
+      }
+     ],
+     "hash": 3869432809
+    },
+    {
+     "id": "color.seasons.s3.count",
+     "label": "가을 4 — 세부 시즌 수 설명",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[3]/div[1]/div[3]/article[3]/header[1]/p[2]"
+      }
+     ],
+     "hash": 4022582405
+    },
+    {
+     "id": "color.seasons.s4.count",
+     "label": "겨울 4 — 세부 시즌 수 설명",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[3]/div[1]/div[3]/article[4]/header[1]/p[2]"
+      }
+     ],
+     "hash": 4022582405
+    }
+   ],
+   "note": "계절 이름·색상 칩·세부 시즌 목록은 디자인과 연결되어 있어 이 화면에서 바꾸지 않습니다."
+  },
+  {
+   "id": "color.programs-head",
+   "page": "home",
+   "title": "프로그램 — 머리말",
+   "anchor": "#programs",
+   "fields": [
+    {
+     "id": "color.programs.eyebrow",
+     "label": "영문 작은 제목",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[4]/div[1]/div[1]/div[1]/p[1]"
+      }
+     ],
+     "hash": 3734767304
+    },
+    {
+     "id": "color.programs.title",
+     "label": "제목",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[4]/div[1]/div[1]/div[1]/h2[1]"
+      }
+     ],
+     "hash": 2892296567
+    },
+    {
+     "id": "color.programs.lead",
+     "label": "도입 문구",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[4]/div[1]/div[1]/div[2]/p[1]"
+      }
+     ],
+     "hash": 4085497780
+    }
+   ]
+  },
+  {
+   "id": "color.program-1",
+   "page": "home",
+   "title": "프로그램 01 · 퍼스널컬러 진단",
+   "anchor": "#programs",
+   "fields": [
+    {
+     "id": "color.programs.p1.title",
+     "label": "프로그램 이름",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[4]/div[1]/div[2]/article[1]/div[1]/h3[1]"
+      }
+     ],
+     "hash": 2299531364
+    },
+    {
+     "id": "color.programs.p1.sub",
+     "label": "한 줄 요약",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[4]/div[1]/div[2]/article[1]/div[1]/p[2]"
+      }
+     ],
+     "hash": 2070630313
+    },
+    {
+     "id": "color.programs.p1.desc",
+     "label": "설명",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[4]/div[1]/div[2]/article[1]/div[2]/p[1]"
+      }
+     ],
+     "hash": 2741536576
+    },
+    {
+     "id": "color.programs.p1.inc1",
+     "label": "포함 01",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[4]/div[1]/div[2]/article[1]/div[2]/div[1]/ul[1]/li[1]"
+      }
+     ],
+     "hash": 3168911844
+    },
+    {
+     "id": "color.programs.p1.inc2",
+     "label": "포함 02",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[4]/div[1]/div[2]/article[1]/div[2]/div[1]/ul[1]/li[2]"
+      }
+     ],
+     "hash": 482712329
+    },
+    {
+     "id": "color.programs.p1.inc3",
+     "label": "포함 03",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[4]/div[1]/div[2]/article[1]/div[2]/div[1]/ul[1]/li[3]"
+      }
+     ],
+     "hash": 286718454
+    },
+    {
+     "id": "color.programs.p1.inc4",
+     "label": "포함 04",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[4]/div[1]/div[2]/article[1]/div[2]/div[1]/ul[1]/li[4]"
+      }
+     ],
+     "hash": 3563130290
+    }
+   ]
+  },
+  {
+   "id": "color.program-2",
+   "page": "home",
+   "title": "프로그램 02 · 얼굴형 단독 진단",
+   "anchor": "#programs",
+   "fields": [
+    {
+     "id": "color.programs.p2.title",
+     "label": "프로그램 이름",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[4]/div[1]/div[2]/article[2]/div[1]/h3[1]"
+      }
+     ],
+     "hash": 385681382
+    },
+    {
+     "id": "color.programs.p2.sub",
+     "label": "한 줄 요약",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[4]/div[1]/div[2]/article[2]/div[1]/p[2]"
+      }
+     ],
+     "hash": 3767832475
+    },
+    {
+     "id": "color.programs.p2.desc",
+     "label": "설명",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[4]/div[1]/div[2]/article[2]/div[2]/p[1]"
+      }
+     ],
+     "hash": 4070292023
+    },
+    {
+     "id": "color.programs.p2.inc1",
+     "label": "포함 01",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[4]/div[1]/div[2]/article[2]/div[2]/div[1]/ul[1]/li[1]"
+      }
+     ],
+     "hash": 4032071005
+    },
+    {
+     "id": "color.programs.p2.inc2",
+     "label": "포함 02",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[4]/div[1]/div[2]/article[2]/div[2]/div[1]/ul[1]/li[2]"
+      }
+     ],
+     "hash": 3389206165
+    },
+    {
+     "id": "color.programs.p2.inc3",
+     "label": "포함 03",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[4]/div[1]/div[2]/article[2]/div[2]/div[1]/ul[1]/li[3]"
+      }
+     ],
+     "hash": 236485177
+    },
+    {
+     "id": "color.programs.p2.inc4",
+     "label": "포함 04",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[4]/div[1]/div[2]/article[2]/div[2]/div[1]/ul[1]/li[4]"
+      }
+     ],
+     "hash": 2885326232
+    }
+   ]
+  },
+  {
+   "id": "color.program-3",
+   "page": "home",
+   "title": "프로그램 03 · 골격체형 단독 진단",
+   "anchor": "#programs",
+   "fields": [
+    {
+     "id": "color.programs.p3.title",
+     "label": "프로그램 이름",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[4]/div[1]/div[2]/article[3]/div[1]/h3[1]"
+      }
+     ],
+     "hash": 1848158525
+    },
+    {
+     "id": "color.programs.p3.sub",
+     "label": "한 줄 요약",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[4]/div[1]/div[2]/article[3]/div[1]/p[2]"
+      }
+     ],
+     "hash": 3767832475
+    },
+    {
+     "id": "color.programs.p3.desc",
+     "label": "설명",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[4]/div[1]/div[2]/article[3]/div[2]/p[1]"
+      }
+     ],
+     "hash": 1915190556
+    },
+    {
+     "id": "color.programs.p3.inc1",
+     "label": "포함 01",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[4]/div[1]/div[2]/article[3]/div[2]/div[1]/ul[1]/li[1]"
+      }
+     ],
+     "hash": 4032071005
+    },
+    {
+     "id": "color.programs.p3.inc2",
+     "label": "포함 02",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[4]/div[1]/div[2]/article[3]/div[2]/div[1]/ul[1]/li[2]"
+      }
+     ],
+     "hash": 3389206165
+    },
+    {
+     "id": "color.programs.p3.inc3",
+     "label": "포함 03",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[4]/div[1]/div[2]/article[3]/div[2]/div[1]/ul[1]/li[3]"
+      }
+     ],
+     "hash": 1414630050
+    },
+    {
+     "id": "color.programs.p3.inc4",
+     "label": "포함 04",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[4]/div[1]/div[2]/article[3]/div[2]/div[1]/ul[1]/li[4]"
+      }
+     ],
+     "hash": 2885326232
+    }
+   ]
+  },
+  {
+   "id": "color.program-4",
+   "page": "home",
+   "title": "프로그램 04 · 복합 · 통합 패키지",
+   "anchor": "#programs",
+   "fields": [
+    {
+     "id": "color.programs.p4.title",
+     "label": "프로그램 이름",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[4]/div[1]/div[2]/article[4]/div[1]/h3[1]"
+      }
+     ],
+     "hash": 4248941250
+    },
+    {
+     "id": "color.programs.p4.sub",
+     "label": "한 줄 요약",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[4]/div[1]/div[2]/article[4]/div[1]/p[2]"
+      }
+     ],
+     "hash": 4134175044
+    },
+    {
+     "id": "color.programs.p4.desc",
+     "label": "설명",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[4]/div[1]/div[2]/article[4]/div[2]/p[1]"
+      }
+     ],
+     "hash": 4035301485
+    },
+    {
+     "id": "color.programs.p4.inc1",
+     "label": "포함 01",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[4]/div[1]/div[2]/article[4]/div[2]/div[1]/ul[1]/li[1]"
+      }
+     ],
+     "hash": 11032943
+    },
+    {
+     "id": "color.programs.p4.inc2",
+     "label": "포함 02",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[4]/div[1]/div[2]/article[4]/div[2]/div[1]/ul[1]/li[2]"
+      }
+     ],
+     "hash": 1518225585
+    },
+    {
+     "id": "color.programs.p4.inc3",
+     "label": "포함 03",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[4]/div[1]/div[2]/article[4]/div[2]/div[1]/ul[1]/li[3]"
+      }
+     ],
+     "hash": 3385661895
+    },
+    {
+     "id": "color.programs.p4.inc4",
+     "label": "포함 04",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[4]/div[1]/div[2]/article[4]/div[2]/div[1]/ul[1]/li[4]"
+      }
+     ],
+     "hash": 2973180804
+    }
+   ]
+  },
+  {
+   "id": "color.program-5",
+   "page": "home",
+   "title": "프로그램 05 · 프리미엄 · 재진단",
+   "anchor": "#programs",
+   "fields": [
+    {
+     "id": "color.programs.p5.title",
+     "label": "프로그램 이름",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[4]/div[1]/div[2]/article[5]/div[1]/h3[1]"
+      }
+     ],
+     "hash": 2769940232
+    },
+    {
+     "id": "color.programs.p5.sub",
+     "label": "한 줄 요약",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[4]/div[1]/div[2]/article[5]/div[1]/p[2]"
+      }
+     ],
+     "hash": 24967838
+    },
+    {
+     "id": "color.programs.p5.desc",
+     "label": "설명",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[4]/div[1]/div[2]/article[5]/div[2]/p[1]"
+      }
+     ],
+     "hash": 2107835192
+    },
+    {
+     "id": "color.programs.p5.inc1",
+     "label": "포함 01",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[4]/div[1]/div[2]/article[5]/div[2]/div[1]/ul[1]/li[1]"
+      }
+     ],
+     "hash": 929376651
+    },
+    {
+     "id": "color.programs.p5.inc2",
+     "label": "포함 02",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[4]/div[1]/div[2]/article[5]/div[2]/div[1]/ul[1]/li[2]"
+      }
+     ],
+     "hash": 9792264
+    },
+    {
+     "id": "color.programs.p5.inc3",
+     "label": "포함 03",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[4]/div[1]/div[2]/article[5]/div[2]/div[1]/ul[1]/li[3]"
+      }
+     ],
+     "hash": 3621962874
+    },
+    {
+     "id": "color.programs.p5.inc4",
+     "label": "포함 04",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[4]/div[1]/div[2]/article[5]/div[2]/div[1]/ul[1]/li[4]"
+      }
+     ],
+     "hash": 2511184206
+    }
+   ]
+  },
+  {
+   "id": "color.process-head",
+   "page": "home",
+   "title": "진행·리포트 — 머리말",
+   "anchor": "#process",
+   "fields": [
+    {
+     "id": "color.process.eyebrow",
+     "label": "영문 작은 제목",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[5]/div[1]/div[1]/div[1]/p[1]"
+      }
+     ],
+     "hash": 1538777362
+    },
+    {
+     "id": "color.process.title",
+     "label": "제목 (줄바꿈 가능)",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[5]/div[1]/div[1]/div[1]/h2[1]"
+      }
+     ],
+     "hash": 3659864655
+    },
+    {
+     "id": "color.process.lead1",
+     "label": "소개 문구 ①",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[5]/div[1]/div[1]/div[2]/p[1]",
+       "part": 0
+      }
+     ],
+     "hash": 123602705
+    },
+    {
+     "id": "color.process.lead2",
+     "label": "소개 문구 ② 강조",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[5]/div[1]/div[1]/div[2]/p[1]",
+       "part": 1
+      }
+     ],
+     "hash": 1001068310
+    },
+    {
+     "id": "color.process.lead3",
+     "label": "소개 문구 ③",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[5]/div[1]/div[1]/div[2]/p[1]",
+       "part": 2
+      }
+     ],
+     "hash": 1858484640
+    },
+    {
+     "id": "color.process.lead4",
+     "label": "소개 문구 ④ 강조",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[5]/div[1]/div[1]/div[2]/p[1]",
+       "part": 3
+      }
+     ],
+     "hash": 3470694001
+    },
+    {
+     "id": "color.process.lead5",
+     "label": "소개 문구 ⑤",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[5]/div[1]/div[1]/div[2]/p[1]",
+       "part": 4
+      }
+     ],
+     "hash": 3825118005
+    }
+   ]
+  },
+  {
+   "id": "color.process-b1",
+   "page": "home",
+   "title": "진행·리포트 — 퍼스널컬러 진단 (단계)",
+   "anchor": "#process",
+   "fields": [
+    {
+     "id": "color.process.b1.kicker",
+     "label": "소제목",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[5]/div[1]/div[2]/div[1]/div[1]/p[1]"
+      }
+     ],
+     "hash": 1587482577
+    },
+    {
+     "id": "color.process.b1.s1.title",
+     "label": "01 단계 — 제목",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[5]/div[1]/div[2]/div[1]/div[1]/ol[1]/li[1]/div[1]/h3[1]"
+      }
+     ],
+     "hash": 3168911844
+    },
+    {
+     "id": "color.process.b1.s1.desc",
+     "label": "01 단계 — 설명",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[5]/div[1]/div[2]/div[1]/div[1]/ol[1]/li[1]/div[1]/p[1]"
+      }
+     ],
+     "hash": 2563266556
+    },
+    {
+     "id": "color.process.b1.s2.title",
+     "label": "02 단계 — 제목",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[5]/div[1]/div[2]/div[1]/div[1]/ol[1]/li[2]/div[1]/h3[1]"
+      }
+     ],
+     "hash": 2177574888
+    },
+    {
+     "id": "color.process.b1.s2.desc",
+     "label": "02 단계 — 설명",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[5]/div[1]/div[2]/div[1]/div[1]/ol[1]/li[2]/div[1]/p[1]"
+      }
+     ],
+     "hash": 1175935735
+    },
+    {
+     "id": "color.process.b1.s3.title",
+     "label": "03 단계 — 제목",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[5]/div[1]/div[2]/div[1]/div[1]/ol[1]/li[3]/div[1]/h3[1]"
+      }
+     ],
+     "hash": 3563130290
+    },
+    {
+     "id": "color.process.b1.s3.desc",
+     "label": "03 단계 — 설명",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[5]/div[1]/div[2]/div[1]/div[1]/ol[1]/li[3]/div[1]/p[1]"
+      }
+     ],
+     "hash": 1782598785
+    }
+   ]
+  },
+  {
+   "id": "color.process-b2",
+   "page": "home",
+   "title": "진행·리포트 — 얼굴형·골격체형 단독 진단 (단계)",
+   "anchor": "#process",
+   "fields": [
+    {
+     "id": "color.process.b2.kicker",
+     "label": "소제목",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[5]/div[1]/div[2]/div[1]/div[2]/p[1]"
+      }
+     ],
+     "hash": 946334130
+    },
+    {
+     "id": "color.process.b2.s1.title",
+     "label": "01 단계 — 제목",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[5]/div[1]/div[2]/div[1]/div[2]/ol[1]/li[1]/div[1]/h3[1]"
+      }
+     ],
+     "hash": 4032071005
+    },
+    {
+     "id": "color.process.b2.s1.desc",
+     "label": "01 단계 — 설명",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[5]/div[1]/div[2]/div[1]/div[2]/ol[1]/li[1]/div[1]/p[1]"
+      }
+     ],
+     "hash": 3313912749
+    },
+    {
+     "id": "color.process.b2.s2.title",
+     "label": "02 단계 — 제목",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[5]/div[1]/div[2]/div[1]/div[2]/ol[1]/li[2]/div[1]/h3[1]"
+      }
+     ],
+     "hash": 2589055104
+    },
+    {
+     "id": "color.process.b2.s2.desc",
+     "label": "02 단계 — 설명",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[5]/div[1]/div[2]/div[1]/div[2]/ol[1]/li[2]/div[1]/p[1]"
+      }
+     ],
+     "hash": 3591060966
+    },
+    {
+     "id": "color.process.b2.s3.title",
+     "label": "03 단계 — 제목",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[5]/div[1]/div[2]/div[1]/div[2]/ol[1]/li[3]/div[1]/h3[1]"
+      }
+     ],
+     "hash": 4180759473
+    },
+    {
+     "id": "color.process.b2.s3.desc",
+     "label": "03 단계 — 설명",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[5]/div[1]/div[2]/div[1]/div[2]/ol[1]/li[3]/div[1]/p[1]"
+      }
+     ],
+     "hash": 969580378
+    }
+   ]
+  },
+  {
+   "id": "color.process-b3",
+   "page": "home",
+   "title": "진행·리포트 — 복합·통합 진단 설명",
+   "anchor": "#process",
+   "fields": [
+    {
+     "id": "color.process.b3.kicker",
+     "label": "소제목",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[5]/div[1]/div[2]/div[1]/div[3]/p[1]"
+      }
+     ],
+     "hash": 254583363
+    },
+    {
+     "id": "color.process.b3.text1",
+     "label": "설명 — 앞부분",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[5]/div[1]/div[2]/div[1]/div[3]/p[2]",
+       "part": 0
+      }
+     ],
+     "hash": 4222643441
+    },
+    {
+     "id": "color.process.b3.text2",
+     "label": "설명 — 강조",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[5]/div[1]/div[2]/div[1]/div[3]/p[2]",
+       "part": 1
+      }
+     ],
+     "hash": 3716106974
+    },
+    {
+     "id": "color.process.b3.text3",
+     "label": "설명 — 뒷부분",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[5]/div[1]/div[2]/div[1]/div[3]/p[2]",
+       "part": 2
+      }
+     ],
+     "hash": 919357760
+    }
+   ]
+  },
+  {
+   "id": "color.process-caption",
+   "page": "home",
+   "title": "진행·리포트 — 처방지 사진 설명",
+   "anchor": "#process",
+   "fields": [
+    {
+     "id": "color.process.caption",
+     "label": "사진 아래 설명",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[5]/div[1]/div[2]/figure[1]/figcaption[1]"
+      }
+     ],
+     "hash": 791599259
+    }
+   ]
+  },
+  {
+   "id": "color.director",
+   "page": "home",
+   "title": "원장 소개",
+   "anchor": "#director",
+   "fields": [
+    {
+     "id": "color.director.eyebrow",
+     "label": "영문 작은 제목",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/p[1]"
+      }
+     ],
+     "hash": 1925212572
+    },
+    {
+     "id": "color.director.title",
+     "label": "제목",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/h2[1]"
+      }
+     ],
+     "hash": 871674452
+    },
+    {
+     "id": "color.director.role",
+     "label": "직함 표시",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/p[2]"
+      }
+     ],
+     "hash": 1581243565
+    },
+    {
+     "id": "color.director.lead",
+     "label": "한 줄 소개 (따옴표 문구)",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/p[3]"
+      }
+     ],
+     "hash": 1329067155
+    },
+    {
+     "id": "color.director.note",
+     "label": "보충 설명",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/p[4]"
+      }
+     ],
+     "hash": 3267744084
+    },
+    {
+     "id": "color.director.fact1.label",
+     "label": "소개 항목 01 — 제목",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/dl[1]/div[1]/dt[1]"
+      }
+     ],
+     "hash": 2979463892
+    },
+    {
+     "id": "color.director.fact1.value",
+     "label": "소개 항목 01 — 내용",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/dl[1]/div[1]/dd[1]"
+      }
+     ],
+     "hash": 76614591
+    },
+    {
+     "id": "color.director.fact2.label",
+     "label": "소개 항목 02 — 제목",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/dl[1]/div[2]/dt[1]"
+      }
+     ],
+     "hash": 4058764324
+    },
+    {
+     "id": "color.director.fact2.value",
+     "label": "소개 항목 02 — 내용",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/dl[1]/div[2]/dd[1]"
+      }
+     ],
+     "hash": 3951516912
+    },
+    {
+     "id": "color.director.fact3.label",
+     "label": "소개 항목 03 — 제목",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/dl[1]/div[3]/dt[1]"
+      }
+     ],
+     "hash": 3892034930
+    },
+    {
+     "id": "color.director.fact3.value",
+     "label": "소개 항목 03 — 내용",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/dl[1]/div[3]/dd[1]"
+      }
+     ],
+     "hash": 248635525
+    },
+    {
+     "id": "color.director.fact4.label",
+     "label": "소개 항목 04 — 제목",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/dl[1]/div[4]/dt[1]"
+      }
+     ],
+     "hash": 1281838819
+    },
+    {
+     "id": "color.director.fact4.value",
+     "label": "소개 항목 04 — 내용",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/dl[1]/div[4]/dd[1]"
+      }
+     ],
+     "hash": 1761111326
+    }
+   ]
+  },
+  {
+   "id": "color.reviews",
+   "page": "home",
+   "title": "후기",
+   "anchor": "#reviews",
+   "fields": [
+    {
+     "id": "color.reviews.eyebrow",
+     "label": "영문 작은 제목",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[7]/div[1]/div[1]/p[1]"
+      }
+     ],
+     "hash": 3104249206
+    },
+    {
+     "id": "color.reviews.title",
+     "label": "제목 (줄바꿈 가능)",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[7]/div[1]/div[1]/h2[1]"
+      }
+     ],
+     "hash": 2622175015
+    },
+    {
+     "id": "color.reviews.lead",
+     "label": "소개 문구",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[7]/div[1]/div[1]/p[2]"
+      }
+     ],
+     "hash": 3360519773
+    },
+    {
+     "id": "color.reviews.count",
+     "label": "후기 숫자",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[7]/div[1]/div[2]/p[1]/strong[1]"
+      }
+     ],
+     "hash": 1765005250
+    },
+    {
+     "id": "color.reviews.label",
+     "label": "후기 숫자 설명",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[7]/div[1]/div[2]/p[2]"
+      }
+     ],
+     "hash": 3776986156
+    },
+    {
+     "id": "color.reviews.note",
+     "label": "기준 안내",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[7]/div[1]/div[2]/p[3]"
+      }
+     ],
+     "hash": 3102360336
+    }
+   ]
+  },
+  {
+   "id": "color.booking-head",
+   "page": "home",
+   "title": "예약 — 머리말",
+   "anchor": "#booking",
+   "fields": [
+    {
+     "id": "color.booking.eyebrow",
+     "label": "영문 작은 제목",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[1]/div[1]/p[1]"
+      }
+     ],
+     "hash": 3248407897
+    },
+    {
+     "id": "color.booking.title",
+     "label": "제목",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[1]/div[1]/h2[1]"
+      }
+     ],
+     "hash": 335063307
+    },
+    {
+     "id": "color.booking.lead",
+     "label": "도입 문구",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[1]/div[2]/p[1]"
+      }
+     ],
+     "hash": 3893497149
+    }
+   ]
+  },
+  {
+   "id": "color.booking-price-note",
+   "page": "home",
+   "title": "예약 — 금액 안내 머리말",
+   "anchor": "#booking",
+   "fields": [
+    {
+     "id": "color.booking.price.note",
+     "label": "금액 안내 위 문구",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[1]/p[1]"
+      }
+     ],
+     "hash": 3771454877
+    }
+   ]
+  },
+  {
+   "id": "color.price-1",
+   "page": "home",
+   "title": "금액 안내 01 · 퍼스널컬러 진단",
+   "anchor": "#booking",
+   "fields": [
+    {
+     "id": "color.booking.price.g1.title",
+     "label": "프로그램 이름",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[1]/div[1]/h3[1]"
+      }
+     ],
+     "hash": 2299531364
+    },
+    {
+     "id": "color.booking.price.g1.head1",
+     "label": "표 머리 01",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[1]/div[2]/table[1]/thead[1]/tr[1]/th[1]"
+      }
+     ],
+     "hash": 2325912567
+    },
+    {
+     "id": "color.booking.price.g1.head2",
+     "label": "표 머리 02",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[1]/div[2]/table[1]/thead[1]/tr[1]/th[2]"
+      }
+     ],
+     "hash": 2828596387
+    },
+    {
+     "id": "color.booking.price.g1.head3",
+     "label": "표 머리 03",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[1]/div[2]/table[1]/thead[1]/tr[1]/th[3]"
+      }
+     ],
+     "hash": 1714041860
+    },
+    {
+     "id": "color.booking.price.g1.head4",
+     "label": "표 머리 04",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[1]/div[2]/table[1]/thead[1]/tr[1]/th[4]"
+      }
+     ],
+     "hash": 3125814062
+    },
+    {
+     "id": "color.booking.price.g1.r1c1",
+     "label": "1인 · 2026 예약가",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[1]/div[2]/table[1]/tbody[1]/tr[1]/td[1]"
+      }
+     ],
+     "hash": 2329537328
+    },
+    {
+     "id": "color.booking.price.g1.r1c2",
+     "label": "1인 · 2027년 1월 1일~",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[1]/div[2]/table[1]/tbody[1]/tr[1]/td[2]"
+      }
+     ],
+     "hash": 2574695934
+    },
+    {
+     "id": "color.booking.price.g1.r1c3",
+     "label": "1인 · 알림받기 쿠폰가",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[1]/div[2]/table[1]/tbody[1]/tr[1]/td[3]"
+      }
+     ],
+     "hash": 405329774
+    },
+    {
+     "id": "color.booking.price.g1.r2c1",
+     "label": "2인 · 2026 예약가",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[1]/div[2]/table[1]/tbody[1]/tr[2]/td[1]"
+      }
+     ],
+     "hash": 1407523156
+    },
+    {
+     "id": "color.booking.price.g1.r2c2",
+     "label": "2인 · 2027년 1월 1일~",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[1]/div[2]/table[1]/tbody[1]/tr[2]/td[2]"
+      }
+     ],
+     "hash": 1142198374
+    },
+    {
+     "id": "color.booking.price.g1.r2c3",
+     "label": "2인 · 알림받기 쿠폰가",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[1]/div[2]/table[1]/tbody[1]/tr[2]/td[3]"
+      }
+     ],
+     "hash": 2570696747
+    },
+    {
+     "id": "color.booking.price.g1.r3c1",
+     "label": "3인 · 2026 예약가",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[1]/div[2]/table[1]/tbody[1]/tr[3]/td[1]"
+      }
+     ],
+     "hash": 4033966546
+    },
+    {
+     "id": "color.booking.price.g1.r3c2",
+     "label": "3인 · 2027년 1월 1일~",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[1]/div[2]/table[1]/tbody[1]/tr[3]/td[2]"
+      }
+     ],
+     "hash": 287816058
+    },
+    {
+     "id": "color.booking.price.g1.r3c3",
+     "label": "3인 · 알림받기 쿠폰가",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[1]/div[2]/table[1]/tbody[1]/tr[3]/td[3]"
+      }
+     ],
+     "hash": 274422089
+    },
+    {
+     "id": "color.booking.price.g1.r4c1",
+     "label": "4인 · 2026 예약가",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[1]/div[2]/table[1]/tbody[1]/tr[4]/td[1]"
+      }
+     ],
+     "hash": 3710086768
+    },
+    {
+     "id": "color.booking.price.g1.r4c2",
+     "label": "4인 · 2027년 1월 1일~",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[1]/div[2]/table[1]/tbody[1]/tr[4]/td[2]"
+      }
+     ],
+     "hash": 2410478585
+    },
+    {
+     "id": "color.booking.price.g1.r4c3",
+     "label": "4인 · 알림받기 쿠폰가",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[1]/div[2]/table[1]/tbody[1]/tr[4]/td[3]"
+      }
+     ],
+     "hash": 1219518186
+    },
+    {
+     "id": "color.booking.price.g1.note",
+     "label": "표 아래 안내 문구",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[1]/div[2]/p[1]"
+      }
+     ],
+     "hash": 2062725067
+    }
+   ]
+  },
+  {
+   "id": "color.price-2",
+   "page": "home",
+   "title": "금액 안내 02 · 얼굴형 단독 진단",
+   "anchor": "#booking",
+   "fields": [
+    {
+     "id": "color.booking.price.g2.title",
+     "label": "프로그램 이름",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[2]/div[1]/h3[1]"
+      }
+     ],
+     "hash": 385681382
+    },
+    {
+     "id": "color.booking.price.g2.head1",
+     "label": "표 머리 01",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[2]/div[2]/table[1]/thead[1]/tr[1]/th[1]"
+      }
+     ],
+     "hash": 3622263093
+    },
+    {
+     "id": "color.booking.price.g2.head2",
+     "label": "표 머리 02",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[2]/div[2]/table[1]/thead[1]/tr[1]/th[2]"
+      }
+     ],
+     "hash": 2828596387
+    },
+    {
+     "id": "color.booking.price.g2.r1c1",
+     "label": "1인 · 2026 예약가",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[2]/div[2]/table[1]/tbody[1]/tr[1]/td[1]"
+      }
+     ],
+     "hash": 2662941131
+    },
+    {
+     "id": "color.booking.price.g2.r2c1",
+     "label": "2인 · 2026 예약가",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[2]/div[2]/table[1]/tbody[1]/tr[2]/td[1]"
+      }
+     ],
+     "hash": 405329774
+    },
+    {
+     "id": "color.booking.price.g2.r3c1",
+     "label": "3인 · 2026 예약가",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[2]/div[2]/table[1]/tbody[1]/tr[3]/td[1]"
+      }
+     ],
+     "hash": 2667298647
+    }
+   ]
+  },
+  {
+   "id": "color.price-3",
+   "page": "home",
+   "title": "금액 안내 03 · 골격체형 단독 진단",
+   "anchor": "#booking",
+   "fields": [
+    {
+     "id": "color.booking.price.g3.title",
+     "label": "프로그램 이름",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[3]/div[1]/h3[1]"
+      }
+     ],
+     "hash": 1848158525
+    },
+    {
+     "id": "color.booking.price.g3.head1",
+     "label": "표 머리 01",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[3]/div[2]/table[1]/thead[1]/tr[1]/th[1]"
+      }
+     ],
+     "hash": 3622263093
+    },
+    {
+     "id": "color.booking.price.g3.head2",
+     "label": "표 머리 02",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[3]/div[2]/table[1]/thead[1]/tr[1]/th[2]"
+      }
+     ],
+     "hash": 2828596387
+    },
+    {
+     "id": "color.booking.price.g3.r1c1",
+     "label": "1인 · 2026 예약가",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[3]/div[2]/table[1]/tbody[1]/tr[1]/td[1]"
+      }
+     ],
+     "hash": 2662941131
+    },
+    {
+     "id": "color.booking.price.g3.r2c1",
+     "label": "2인 · 2026 예약가",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[3]/div[2]/table[1]/tbody[1]/tr[2]/td[1]"
+      }
+     ],
+     "hash": 405329774
+    },
+    {
+     "id": "color.booking.price.g3.r3c1",
+     "label": "3인 · 2026 예약가",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[3]/div[2]/table[1]/tbody[1]/tr[3]/td[1]"
+      }
+     ],
+     "hash": 2667298647
+    }
+   ]
+  },
+  {
+   "id": "color.price-4",
+   "page": "home",
+   "title": "금액 안내 04 · 복합 · 통합 패키지",
+   "anchor": "#booking",
+   "fields": [
+    {
+     "id": "color.booking.price.g4.title",
+     "label": "프로그램 이름",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[4]/div[1]/h3[1]"
+      }
+     ],
+     "hash": 4248941250
+    },
+    {
+     "id": "color.booking.price.g4.head1",
+     "label": "표 머리 01",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[4]/div[2]/table[1]/thead[1]/tr[1]/th[1]"
+      }
+     ],
+     "hash": 2325912567
+    },
+    {
+     "id": "color.booking.price.g4.head2",
+     "label": "표 머리 02",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[4]/div[2]/table[1]/thead[1]/tr[1]/th[2]"
+      }
+     ],
+     "hash": 2828596387
+    },
+    {
+     "id": "color.booking.price.g4.head3",
+     "label": "표 머리 03",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[4]/div[2]/table[1]/thead[1]/tr[1]/th[3]"
+      }
+     ],
+     "hash": 1714041860
+    },
+    {
+     "id": "color.booking.price.g4.head4",
+     "label": "표 머리 04",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[4]/div[2]/table[1]/thead[1]/tr[1]/th[4]"
+      }
+     ],
+     "hash": 3125814062
+    },
+    {
+     "id": "color.booking.price.g4.r1c1",
+     "label": "퍼컬 + 얼굴형 · 2026 예약가",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[4]/div[2]/table[1]/tbody[1]/tr[1]/td[1]"
+      }
+     ],
+     "hash": 2737285810
+    },
+    {
+     "id": "color.booking.price.g4.r1c2",
+     "label": "퍼컬 + 얼굴형 · 2027년 1월 1일~",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[4]/div[2]/table[1]/tbody[1]/tr[1]/td[2]"
+      }
+     ],
+     "hash": 2453727393
+    },
+    {
+     "id": "color.booking.price.g4.r1c3",
+     "label": "퍼컬 + 얼굴형 · 알림받기 쿠폰가",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[4]/div[2]/table[1]/tbody[1]/tr[1]/td[3]"
+      }
+     ],
+     "hash": 2737285810
+    },
+    {
+     "id": "color.booking.price.g4.r2c1",
+     "label": "퍼컬 + 체형 · 2026 예약가",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[4]/div[2]/table[1]/tbody[1]/tr[2]/td[1]"
+      }
+     ],
+     "hash": 2737285810
+    },
+    {
+     "id": "color.booking.price.g4.r2c2",
+     "label": "퍼컬 + 체형 · 2027년 1월 1일~",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[4]/div[2]/table[1]/tbody[1]/tr[2]/td[2]"
+      }
+     ],
+     "hash": 2453727393
+    },
+    {
+     "id": "color.booking.price.g4.r2c3",
+     "label": "퍼컬 + 체형 · 알림받기 쿠폰가",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[4]/div[2]/table[1]/tbody[1]/tr[2]/td[3]"
+      }
+     ],
+     "hash": 2737285810
+    },
+    {
+     "id": "color.booking.price.g4.r3c1",
+     "label": "통합 1인 · 2026 예약가",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[4]/div[2]/table[1]/tbody[1]/tr[3]/td[1]"
+      }
+     ],
+     "hash": 1413873109
+    },
+    {
+     "id": "color.booking.price.g4.r3c2",
+     "label": "통합 1인 · 2027년 1월 1일~",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[4]/div[2]/table[1]/tbody[1]/tr[3]/td[2]"
+      }
+     ],
+     "hash": 3972791445
+    },
+    {
+     "id": "color.booking.price.g4.r3c3",
+     "label": "통합 1인 · 알림받기 쿠폰가",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[4]/div[2]/table[1]/tbody[1]/tr[3]/td[3]"
+      }
+     ],
+     "hash": 1413873109
+    },
+    {
+     "id": "color.booking.price.g4.r4c1",
+     "label": "통합 2인 · 2026 예약가",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[4]/div[2]/table[1]/tbody[1]/tr[4]/td[1]"
+      }
+     ],
+     "hash": 2151695759
+    },
+    {
+     "id": "color.booking.price.g4.r4c2",
+     "label": "통합 2인 · 2027년 1월 1일~",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[4]/div[2]/table[1]/tbody[1]/tr[4]/td[2]"
+      }
+     ],
+     "hash": 1622328132
+    },
+    {
+     "id": "color.booking.price.g4.r4c3",
+     "label": "통합 2인 · 알림받기 쿠폰가",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[4]/div[2]/table[1]/tbody[1]/tr[4]/td[3]"
+      }
+     ],
+     "hash": 4021440325
+    },
+    {
+     "id": "color.booking.price.g4.r5c1",
+     "label": "통합 3인 · 2026 예약가",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[4]/div[2]/table[1]/tbody[1]/tr[5]/td[1]"
+      }
+     ],
+     "hash": 1259399241
+    },
+    {
+     "id": "color.booking.price.g4.r5c2",
+     "label": "통합 3인 · 2027년 1월 1일~",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[4]/div[2]/table[1]/tbody[1]/tr[5]/td[2]"
+      }
+     ],
+     "hash": 662801301
+    },
+    {
+     "id": "color.booking.price.g4.r5c3",
+     "label": "통합 3인 · 알림받기 쿠폰가",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[4]/div[2]/table[1]/tbody[1]/tr[5]/td[3]"
+      }
+     ],
+     "hash": 349549862
+    },
+    {
+     "id": "color.booking.price.g4.note",
+     "label": "표 아래 안내 문구",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[4]/div[2]/p[1]"
+      }
+     ],
+     "hash": 2697281471
+    }
+   ]
+  },
+  {
+   "id": "color.price-5",
+   "page": "home",
+   "title": "금액 안내 05 · 프리미엄 · 재진단",
+   "anchor": "#booking",
+   "fields": [
+    {
+     "id": "color.booking.price.g5.title",
+     "label": "프로그램 이름",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[5]/div[1]/h3[1]"
+      }
+     ],
+     "hash": 2769940232
+    },
+    {
+     "id": "color.booking.price.g5.head1",
+     "label": "표 머리 01",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[5]/div[2]/table[1]/thead[1]/tr[1]/th[1]"
+      }
+     ],
+     "hash": 696124516
+    },
+    {
+     "id": "color.booking.price.g5.head2",
+     "label": "표 머리 02",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[5]/div[2]/table[1]/thead[1]/tr[1]/th[2]"
+      }
+     ],
+     "hash": 1120506929
+    },
+    {
+     "id": "color.booking.price.g5.r1c1",
+     "label": "프리미엄 2DAY · 금액",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[5]/div[2]/table[1]/tbody[1]/tr[1]/td[1]"
+      }
+     ],
+     "hash": 2185962269
+    },
+    {
+     "id": "color.booking.price.g5.r2c1",
+     "label": "쇼핑 동행 · 금액",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[5]/div[2]/table[1]/tbody[1]/tr[2]/td[1]"
+      }
+     ],
+     "hash": 97039509
+    },
+    {
+     "id": "color.booking.price.g5.r3c1",
+     "label": "옷장 컨설팅 · 금액",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[5]/div[2]/table[1]/tbody[1]/tr[3]/td[1]"
+      }
+     ],
+     "hash": 274422089
+    },
+    {
+     "id": "color.booking.price.g5.r4c1",
+     "label": "재진단 · 금액",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[5]/div[2]/table[1]/tbody[1]/tr[4]/td[1]"
+      }
+     ],
+     "hash": 1605095530
+    },
+    {
+     "id": "color.booking.price.g5.note",
+     "label": "표 아래 안내 문구",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[2]/div[2]/div[5]/div[2]/p[1]"
+      }
+     ],
+     "hash": 1890181699
+    }
+   ]
+  },
+  {
+   "id": "color.booking-branches",
+   "page": "home",
+   "title": "예약 — 지점 안내",
+   "anchor": "#booking",
+   "fields": [
+    {
+     "id": "color.booking.yatap.eyebrow",
+     "label": "야탑점 — 지역 표시",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[3]/article[1]/div[1]/p[1]"
+      }
+     ],
+     "hash": 1310902844
+    },
+    {
+     "id": "color.booking.yatap.name",
+     "label": "야탑점 — 지점 이름",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[3]/article[1]/div[1]/h3[1]"
+      }
+     ],
+     "hash": 2951110133
+    },
+    {
+     "id": "color.booking.yatap.addr",
+     "label": "야탑점 — 주소",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[3]/article[1]/div[1]/p[2]"
+      }
+     ],
+     "hash": 4262473502
+    },
+    {
+     "id": "color.booking.jukjeon.eyebrow",
+     "label": "죽전점 — 지역 표시",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[3]/article[2]/div[1]/p[1]"
+      }
+     ],
+     "hash": 165855234
+    },
+    {
+     "id": "color.booking.jukjeon.name",
+     "label": "죽전점 — 지점 이름",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[3]/article[2]/div[1]/h3[1]"
+      }
+     ],
+     "hash": 678088033
+    },
+    {
+     "id": "color.booking.jukjeon.addr",
+     "label": "죽전점 — 주소",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/main[1]/section[8]/div[1]/div[3]/article[2]/div[1]/p[2]"
+      }
+     ],
+     "hash": 1721940624
+    }
+   ]
+  },
+  {
+   "id": "color.footer",
+   "page": "home",
+   "title": "푸터 (맨 아래)",
+   "anchor": "",
+   "fields": [
+    {
+     "id": "color.footer.brand",
+     "label": "상호 이름",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/footer[1]/div[1]/div[1]/p[1]"
+      }
+     ],
+     "hash": 1746580161
+    },
+    {
+     "id": "color.footer.addr",
+     "label": "지점 주소 (두 줄)",
+     "kind": "text",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/footer[1]/div[1]/div[1]/p[2]"
+      }
+     ],
+     "hash": 2961747763
+    },
+    {
+     "id": "color.footer.copy",
+     "label": "저작권 문구",
+     "kind": "line",
+     "occ": [
+      {
+       "file": "index.html",
+       "path": "html[1]/body[1]/footer[1]/div[1]/div[2]/p[2]"
+      }
+     ],
+     "hash": 1430744030
+    }
+   ]
+  }
+ ],
+ "faq": []
+}

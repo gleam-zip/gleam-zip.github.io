@@ -1,872 +1,123 @@
 {
- "updated": "2026-12-21T06:00:57+09:00",
+ "updated": "2026-12-24T01:57:25+09:00",
+ "site": "art",
  "repo": "gleam-zip/gleam-zip.github.io",
  "branch": "main",
  "pages": [
   {
    "id": "home",
-   "path": "/",
+   "path": "https://gleamzip.com/",
    "file": "index.html",
-   "title": "홈"
-  },
-  {
-   "id": "art",
-   "path": "/art/",
-   "file": "art/index.html",
-   "title": "미술공방"
-  },
-  {
-   "id": "color",
-   "path": "/personal-color/",
-   "file": "personal-color/index.html",
-   "title": "퍼스널컬러"
-  },
-  {
-   "id": "director",
-   "path": "/director/",
-   "file": "director/index.html",
-   "title": "원장 소개"
-  },
-  {
-   "id": "reservation",
-   "path": "/reservation/",
-   "file": "reservation/index.html",
-   "title": "예약 안내"
-  },
-  {
-   "id": "jukjeon",
-   "path": "/locations/jukjeon/",
-   "file": "locations/jukjeon/index.html",
-   "title": "죽전점"
-  },
-  {
-   "id": "yatap",
-   "path": "/locations/yatap/",
-   "file": "locations/yatap/index.html",
-   "title": "야탑점"
-  },
-  {
-   "id": "common",
-   "path": "/",
-   "file": "",
-   "title": "공통"
+   "title": "홈 (index.html)"
   }
  ],
  "slots": [
   {
-   "id": "home-hero-winter",
-   "page": "home",
-   "anchor": "#home",
-   "label": "히어로 — 맨 위 왼쪽 큰 사진",
-   "file": "/assets/photos/home-hero-winter-20261221060057.webp",
-   "w": 980,
-   "h": 1242,
-   "fit": "original",
-   "box": "home-hero-winter",
-   "note": "홈 맨 위 왼쪽 큰 사진 (이젤 앞에서 체리를 그리는 수강생)",
-   "occ": [
-    {
-     "file": "index.html",
-     "id": "home-hero-winter"
-    }
-   ],
-   "extraFiles": []
-  },
-  {
-   "id": "home-hero-color",
-   "page": "home",
-   "anchor": "#home",
-   "label": "히어로 — 오른쪽 아래 작은 사진",
-   "file": "/assets/photos/home-hero-color-20261221055844.webp",
-   "w": 1148,
-   "h": 936,
-   "fit": "original",
-   "box": "home-hero-color",
-   "note": "홈 맨 위 오른쪽 아래 흰 여백을 두고 살짝 겹치는 작은 사진 (햇살 드는 퍼스널컬러 스튜디오)",
-   "occ": [
-    {
-     "file": "index.html",
-     "id": "home-hero-color"
-    }
-   ],
-   "extraFiles": []
-  },
-  {
-   "id": "home-service-color",
-   "page": "home",
-   "anchor": "#services",
-   "label": "퍼스널컬러 소개 — 스튜디오",
-   "file": "/assets/photos/service-color.webp",
-   "w": 1400,
-   "h": 875,
-   "fit": "",
-   "box": "home-service-color",
-   "note": "홈 02 퍼스널컬러 큰 사진",
-   "occ": [
-    {
-     "file": "index.html",
-     "id": "home-service-color"
-    }
-   ],
-   "extraFiles": []
-  },
-  {
-   "id": "home-feature-art",
-   "page": "home",
-   "anchor": "#art",
-   "label": "미술공방 소개 — 수업 풍경",
-   "file": "/assets/photos/home-feature-art-20261218085849.webp",
-   "w": 1600,
-   "h": 1200,
-   "fit": "original",
-   "box": "home-feature-art",
-   "note": "홈 01 미술공방 큰 사진",
-   "occ": [
-    {
-     "file": "index.html",
-     "id": "home-feature-art"
-    }
-   ],
-   "extraFiles": []
-  },
-  {
-   "id": "home-feature-color",
-   "page": "home",
-   "anchor": "#color",
-   "label": "퍼스널컬러 소개 — 팔레트",
-   "file": "/assets/photos/palette-color.webp",
-   "w": 1092,
-   "h": 666,
-   "fit": "",
-   "box": "home-feature-color",
-   "note": "홈 02 퍼스널컬러 작은 사진",
-   "occ": [
-    {
-     "file": "index.html",
-     "id": "home-feature-color"
-    }
-   ],
-   "extraFiles": []
-  },
-  {
-   "id": "director",
-   "page": "home",
-   "anchor": "#owner",
-   "label": "원장 소개 — 이아 원장",
-   "file": "/assets/photos/director-20261218090304.webp",
-   "w": 1600,
-   "h": 1200,
-   "fit": "original",
-   "box": "director",
-   "note": "홈 · 미술공방 · 원장 소개 페이지에 함께 나옵니다",
-   "occ": [
-    {
-     "file": "index.html",
-     "id": "director"
-    },
-    {
-     "file": "art/index.html",
-     "id": "director"
-    },
-    {
-     "file": "director/index.html",
-     "id": "director"
-    }
-   ],
-   "extraFiles": []
-  },
-  {
    "id": "art-hero",
-   "page": "art",
-   "anchor": "#top",
-   "label": "히어로 — 장미 캔버스 수업",
-   "file": "/assets/photos/art-hero-rose.webp",
+   "page": "home",
+   "anchor": "#hero",
+   "label": "히어로 — 공방 수업 풍경",
+   "file": "home-assets/img/hero-studio.webp",
    "w": 1482,
    "h": 1018,
-   "fit": "",
-   "box": "art-hero",
-   "note": "",
+   "fit": "original",
+   "note": "맨 위 오른쪽 큰 사진. 샹들리에와 아치문이 있는 스튜디오에서 그림을 그리는 수업 풍경입니다.",
    "occ": [
     {
-     "file": "art/index.html",
-     "id": "art-hero"
+     "file": "index.html",
+     "src": "home-assets/img/hero-studio.webp"
     }
    ],
    "extraFiles": []
   },
   {
-   "id": "art-program-regular",
-   "page": "art",
-   "anchor": "#programs",
-   "label": "프로그램 — 성인 정규반",
-   "file": "/assets/photos/art-program-regular-20261218090444.webp",
+   "id": "art-class-regular",
+   "page": "home",
+   "anchor": "#regular",
+   "label": "정규·원데이 — 정규반 사진",
+   "file": "home-assets/img/class-regular.webp",
    "w": 1600,
    "h": 1200,
    "fit": "original",
-   "box": "art-program-regular",
-   "note": "",
+   "note": "‘정규반과 원데이, 두 방식의 차이’ 아래 왼쪽 사진입니다.",
    "occ": [
     {
-     "file": "art/index.html",
-     "id": "art-program-regular"
+     "file": "index.html",
+     "src": "home-assets/img/class-regular.webp"
     }
    ],
    "extraFiles": []
   },
   {
-   "id": "art-program-oneday",
-   "page": "art",
-   "anchor": "#programs",
-   "label": "프로그램 — 원데이 클래스",
-   "file": "/assets/photos/art-oneday-easel.webp",
+   "id": "art-class-oneday",
+   "page": "home",
+   "anchor": "#regular",
+   "label": "정규·원데이 — 원데이 사진",
+   "file": "home-assets/img/class-oneday.webp",
    "w": 1400,
    "h": 945,
-   "fit": "",
-   "box": "art-program-oneday",
-   "note": "",
+   "fit": "original",
+   "note": "‘정규반과 원데이, 두 방식의 차이’ 아래 오른쪽 사진입니다.",
    "occ": [
     {
-     "file": "art/index.html",
-     "id": "art-program-oneday"
+     "file": "index.html",
+     "src": "home-assets/img/class-oneday.webp"
     }
    ],
    "extraFiles": []
   },
   {
-   "id": "art-gallery-cat",
-   "page": "art",
-   "anchor": "#gallery",
-   "label": "작품 갤러리 — 고양이",
-   "file": "/assets/photos/gallery-pet-cat.webp",
-   "w": 900,
-   "h": 803,
-   "fit": "",
-   "box": "art-gallery-cat",
-   "note": "",
+   "id": "art-director",
+   "page": "home",
+   "anchor": "#director",
+   "label": "원장 소개 — 원장 사진",
+   "file": "home-assets/img/director.webp",
+   "w": 1600,
+   "h": 1200,
+   "fit": "original",
+   "note": "원장 소개 섹션 왼쪽의 원장 사진입니다.",
    "occ": [
     {
-     "file": "art/index.html",
-     "id": "art-gallery-cat"
-    }
-   ],
-   "extraFiles": []
-  },
-  {
-   "id": "art-gallery-dog",
-   "page": "art",
-   "anchor": "#gallery",
-   "label": "작품 갤러리 — 강아지",
-   "file": "/assets/photos/gallery-pet-dog.webp",
-   "w": 900,
-   "h": 803,
-   "fit": "",
-   "box": "art-gallery-dog",
-   "note": "",
-   "occ": [
-    {
-     "file": "art/index.html",
-     "id": "art-gallery-dog"
-    }
-   ],
-   "extraFiles": []
-  },
-  {
-   "id": "art-gallery-season",
-   "page": "art",
-   "anchor": "#gallery",
-   "label": "작품 갤러리 — 크리스마스 트리",
-   "file": "/assets/photos/gallery-season.webp",
-   "w": 1000,
-   "h": 893,
-   "fit": "",
-   "box": "art-gallery-season",
-   "note": "",
-   "occ": [
-    {
-     "file": "art/index.html",
-     "id": "art-gallery-season"
-    }
-   ],
-   "extraFiles": []
-  },
-  {
-   "id": "art-gallery-wreath",
-   "page": "art",
-   "anchor": "#gallery",
-   "label": "작품 갤러리 — 크리스마스 리스",
-   "file": "/assets/photos/gallery-wreath.webp",
-   "w": 900,
-   "h": 804,
-   "fit": "",
-   "box": "art-gallery-wreath",
-   "note": "",
-   "occ": [
-    {
-     "file": "art/index.html",
-     "id": "art-gallery-wreath"
-    }
-   ],
-   "extraFiles": []
-  },
-  {
-   "id": "art-gallery-sunset",
-   "page": "art",
-   "anchor": "#gallery",
-   "label": "작품 갤러리 — 노을 바다",
-   "file": "/assets/photos/gallery-sunset.webp",
-   "w": 900,
-   "h": 1172,
-   "fit": "",
-   "box": "art-gallery-sunset",
-   "note": "",
-   "occ": [
-    {
-     "file": "art/index.html",
-     "id": "art-gallery-sunset"
-    }
-   ],
-   "extraFiles": []
-  },
-  {
-   "id": "art-gallery-cloud",
-   "page": "art",
-   "anchor": "#gallery",
-   "label": "작품 갤러리 — 구름",
-   "file": "/assets/photos/gallery-cloud.webp",
-   "w": 1080,
-   "h": 947,
-   "fit": "",
-   "box": "art-gallery-cloud",
-   "note": "",
-   "occ": [
-    {
-     "file": "art/index.html",
-     "id": "art-gallery-cloud"
-    }
-   ],
-   "extraFiles": []
-  },
-  {
-   "id": "art-branch-jukjeon",
-   "page": "art",
-   "anchor": "#branches",
-   "label": "지점 — 죽전점 공간 (탭 첫 화면)",
-   "file": "/assets/photos/branch-jukjeon-wide.webp",
-   "w": 1080,
-   "h": 810,
-   "fit": "",
-   "box": "art-branch",
-   "note": "지점 탭에서 죽전점을 골랐을 때 보이는 사진",
-   "occ": [
-    {
-     "file": "art/index.html",
-     "id": "art-branch-jukjeon"
+     "file": "index.html",
+     "src": "home-assets/img/director.webp"
     }
    ],
    "extraFiles": []
   },
   {
    "id": "art-branch-yatap",
-   "page": "art",
-   "anchor": "#branches",
-   "label": "지점 — 야탑점 공간 (탭 두 번째)",
-   "file": "/assets/photos/branch-yatap-arch.webp",
+   "page": "home",
+   "anchor": "#booking",
+   "label": "예약 — 야탑점 공간 사진",
+   "file": "home-assets/img/branch-yatap.webp",
    "w": 1080,
    "h": 792,
-   "fit": "",
-   "box": "art-branch",
-   "note": "지점 탭에서 야탑점을 골랐을 때 보이는 사진",
-   "occ": [],
-   "extraFiles": [
-    "art/index.html"
-   ]
-  },
-  {
-   "id": "color-hero",
-   "page": "color",
-   "anchor": "#top",
-   "label": "히어로 — 컬러 스튜디오",
-   "file": "/assets/photos/color-hero-studio.webp",
-   "w": 1800,
-   "h": 1042,
-   "fit": "",
-   "box": "color-hero",
-   "note": "",
+   "fit": "original",
+   "note": "‘예약과 지점 안내’의 분당·야탑점 사진입니다.",
    "occ": [
     {
-     "file": "personal-color/index.html",
-     "id": "color-hero"
+     "file": "index.html",
+     "src": "home-assets/img/branch-yatap.webp"
     }
    ],
    "extraFiles": []
   },
   {
-   "id": "color-program-01",
-   "page": "color",
-   "anchor": "#programs",
-   "label": "01 시그니처 퍼스널컬러",
-   "file": "/assets/photos/color-01-signature.webp",
-   "w": 1200,
-   "h": 836,
-   "fit": "",
-   "box": "color-program-01",
-   "note": "",
-   "occ": [
-    {
-     "file": "personal-color/index.html",
-     "id": "color-program-01"
-    }
-   ],
-   "extraFiles": []
-  },
-  {
-   "id": "color-program-02",
-   "page": "color",
-   "anchor": "#programs",
-   "label": "02 얼굴형 진단",
-   "file": "/assets/photos/color-02-face.webp",
-   "w": 1200,
-   "h": 693,
-   "fit": "",
-   "box": "color-program-02",
-   "note": "",
-   "occ": [
-    {
-     "file": "personal-color/index.html",
-     "id": "color-program-02"
-    }
-   ],
-   "extraFiles": []
-  },
-  {
-   "id": "color-program-03",
-   "page": "color",
-   "anchor": "#programs",
-   "label": "03 골격·체형 진단",
-   "file": "/assets/photos/color-03-body.webp",
-   "w": 1000,
-   "h": 732,
-   "fit": "",
-   "box": "color-program-03",
-   "note": "",
-   "occ": [
-    {
-     "file": "personal-color/index.html",
-     "id": "color-program-03"
-    }
-   ],
-   "extraFiles": []
-  },
-  {
-   "id": "color-program-04",
-   "page": "color",
-   "anchor": "#programs",
-   "label": "04 패키지 통합 진단",
-   "file": "/assets/photos/color-04-package.webp",
-   "w": 1200,
-   "h": 841,
-   "fit": "",
-   "box": "color-program-04",
-   "note": "",
-   "occ": [
-    {
-     "file": "personal-color/index.html",
-     "id": "color-program-04"
-    }
-   ],
-   "extraFiles": []
-  },
-  {
-   "id": "color-program-05",
-   "page": "color",
-   "anchor": "#programs",
-   "label": "05 프리미엄 2DAY",
-   "file": "/assets/photos/color-05-2day.webp",
-   "w": 1200,
-   "h": 695,
-   "fit": "",
-   "box": "color-program-05",
-   "note": "",
-   "occ": [
-    {
-     "file": "personal-color/index.html",
-     "id": "color-program-05"
-    }
-   ],
-   "extraFiles": []
-  },
-  {
-   "id": "color-report",
-   "page": "color",
-   "anchor": "#report",
-   "label": "리포트 — 컬러칩과 키링",
-   "file": "/assets/photos/color-report-bright.webp",
-   "w": 1800,
-   "h": 1350,
-   "fit": "",
-   "box": "color-report",
-   "note": "",
-   "occ": [
-    {
-     "file": "personal-color/index.html",
-     "id": "color-report"
-    }
-   ],
-   "extraFiles": []
-  },
-  {
-   "id": "color-branch-jukjeon",
-   "page": "color",
-   "anchor": "#branches",
-   "label": "지점 — 죽전점 컬러 공간 (탭 첫 화면)",
-   "file": "/assets/photos/branch-color-jukjeon.webp",
-   "w": 1148,
-   "h": 936,
-   "fit": "",
-   "box": "color-branch",
-   "note": "지점 탭에서 죽전점을 골랐을 때 보이는 사진",
-   "occ": [
-    {
-     "file": "personal-color/index.html",
-     "id": "color-branch-jukjeon"
-    }
-   ],
-   "extraFiles": [
-    "assets/js/personal-color.js"
-   ]
-  },
-  {
-   "id": "color-branch-yatap",
-   "page": "color",
-   "anchor": "#branches",
-   "label": "지점 — 야탑점 컬러 공간 (탭 두 번째)",
-   "file": "/assets/photos/branch-color-yatap.webp",
-   "w": 1440,
-   "h": 954,
-   "fit": "",
-   "box": "color-branch",
-   "note": "지점 탭에서 야탑점을 골랐을 때 보이는 사진",
-   "occ": [],
-   "extraFiles": [
-    "assets/js/personal-color.js"
-   ]
-  },
-  {
-   "id": "reservation-hero",
-   "page": "reservation",
-   "anchor": "#top",
-   "label": "예약 안내 — 저녁 수업",
-   "file": "/assets/photos/reserve-hero-class.webp",
-   "w": 1075,
-   "h": 1335,
-   "fit": "",
-   "box": "reservation-hero",
-   "note": "",
-   "occ": [
-    {
-     "file": "reservation/index.html",
-     "id": "reservation-hero"
-    }
-   ],
-   "extraFiles": []
-  },
-  {
-   "id": "jukjeon-video-poster",
-   "page": "jukjeon",
-   "anchor": "#top",
-   "label": "히어로 — 공간 영상 포스터",
-   "file": "/assets/media/jukjeon-space-poster.webp",
-   "w": 600,
-   "h": 651,
-   "fit": "",
-   "box": "jukjeon-video-poster",
-   "note": "영상이 재생되기 전에 보이는 사진입니다",
-   "occ": [
-    {
-     "file": "locations/jukjeon/index.html",
-     "id": "jukjeon-video-poster"
-    }
-   ],
-   "extraFiles": []
-  },
-  {
-   "id": "jukjeon-photo-1",
-   "page": "jukjeon",
-   "anchor": "#photos",
-   "label": "공간 사진 1 — 수업 풍경",
-   "file": "/assets/photos/jukjeon-class.webp",
-   "w": 1100,
-   "h": 826,
-   "fit": "",
-   "box": "jukjeon-photo-1",
-   "note": "",
-   "occ": [
-    {
-     "file": "locations/jukjeon/index.html",
-     "id": "jukjeon-photo-1"
-    }
-   ],
-   "extraFiles": []
-  },
-  {
-   "id": "jukjeon-photo-2",
-   "page": "jukjeon",
-   "anchor": "#photos",
-   "label": "공간 사진 2 — 이젤과 작품",
-   "file": "/assets/photos/jukjeon-easel.webp",
+   "id": "art-branch-jukjeon",
+   "page": "home",
+   "anchor": "#booking",
+   "label": "예약 — 죽전점 공간 사진",
+   "file": "home-assets/img/branch-jukjeon.webp",
    "w": 1080,
-   "h": 1440,
-   "fit": "",
-   "box": "jukjeon-photo-2",
-   "note": "",
+   "h": 810,
+   "fit": "original",
+   "note": "‘예약과 지점 안내’의 용인·죽전점 사진입니다.",
    "occ": [
     {
-     "file": "locations/jukjeon/index.html",
-     "id": "jukjeon-photo-2"
+     "file": "index.html",
+     "src": "home-assets/img/branch-jukjeon.webp"
     }
    ],
-   "extraFiles": []
-  },
-  {
-   "id": "jukjeon-photo-3",
-   "page": "jukjeon",
-   "anchor": "#photos",
-   "label": "공간 사진 3 — 컬러 공간",
-   "file": "/assets/photos/jukjeon-color.webp",
-   "w": 1000,
-   "h": 750,
-   "fit": "",
-   "box": "jukjeon-photo-3",
-   "note": "",
-   "occ": [
-    {
-     "file": "locations/jukjeon/index.html",
-     "id": "jukjeon-photo-3"
-    }
-   ],
-   "extraFiles": []
-  },
-  {
-   "id": "yatap-hero",
-   "page": "yatap",
-   "anchor": "#top",
-   "label": "히어로 — 저녁 수업",
-   "file": "/assets/photos/yatap-hero-evening.webp",
-   "w": 958,
-   "h": 1280,
-   "fit": "",
-   "box": "yatap-hero",
-   "note": "",
-   "occ": [
-    {
-     "file": "locations/yatap/index.html",
-     "id": "yatap-hero"
-    }
-   ],
-   "extraFiles": []
-  },
-  {
-   "id": "yatap-photo-1",
-   "page": "yatap",
-   "anchor": "#photos",
-   "label": "공간 사진 1 — 수업 공간",
-   "file": "/assets/photos/yatap-class.webp",
-   "w": 1300,
-   "h": 975,
-   "fit": "",
-   "box": "yatap-photo-1",
-   "note": "",
-   "occ": [
-    {
-     "file": "locations/yatap/index.html",
-     "id": "yatap-photo-1"
-    }
-   ],
-   "extraFiles": []
-  },
-  {
-   "id": "yatap-photo-2",
-   "page": "yatap",
-   "anchor": "#photos",
-   "label": "공간 사진 2 — 아치 커튼",
-   "file": "/assets/photos/yatap-space-arch.webp",
-   "w": 1200,
-   "h": 1500,
-   "fit": "",
-   "box": "yatap-photo-2",
-   "note": "",
-   "occ": [
-    {
-     "file": "locations/yatap/index.html",
-     "id": "yatap-photo-2"
-    }
-   ],
-   "extraFiles": []
-  },
-  {
-   "id": "yatap-photo-3",
-   "page": "yatap",
-   "anchor": "#photos",
-   "label": "공간 사진 3 — 거울과 커튼",
-   "file": "/assets/photos/yatap-space-mirror.webp",
-   "w": 1200,
-   "h": 1502,
-   "fit": "",
-   "box": "yatap-photo-3",
-   "note": "",
-   "occ": [
-    {
-     "file": "locations/yatap/index.html",
-     "id": "yatap-photo-3"
-    }
-   ],
-   "extraFiles": []
-  },
-  {
-   "id": "yatap-photo-4",
-   "page": "yatap",
-   "anchor": "#visit",
-   "label": "오시는 길 — 건물 외관",
-   "file": "/assets/photos/yatap-storefront.webp",
-   "w": 1400,
-   "h": 986,
-   "fit": "",
-   "box": "yatap-photo-4",
-   "note": "",
-   "occ": [
-    {
-     "file": "locations/yatap/index.html",
-     "id": "yatap-photo-4"
-    }
-   ],
-   "extraFiles": []
-  },
-  {
-   "id": "review-art-oneday",
-   "page": "common",
-   "anchor": "#reviews",
-   "label": "후기 캡처 — 원데이 클래스",
-   "file": "/assets/reviews/naver-2088073410-41.webp",
-   "w": 480,
-   "h": 1283,
-   "fit": "",
-   "box": "review-art-oneday",
-   "note": "홈 · 미술공방 후기 영역에 함께 나옵니다",
-   "occ": [
-    {
-     "file": "art/index.html",
-     "id": "review-art-oneday"
-    }
-   ],
-   "extraFiles": []
-  },
-  {
-   "id": "review-art-backdrop",
-   "page": "common",
-   "anchor": "#reviews",
-   "label": "후기 캡처 — 백드롭 페인팅",
-   "file": "/assets/reviews/naver-2088073410-7.webp",
-   "w": 480,
-   "h": 968,
-   "fit": "",
-   "box": "review-art-backdrop",
-   "note": "홈 · 미술공방 후기 영역에 함께 나옵니다",
-   "occ": [
-    {
-     "file": "art/index.html",
-     "id": "review-art-backdrop"
-    }
-   ],
-   "extraFiles": []
-  },
-  {
-   "id": "review-art-regular",
-   "page": "common",
-   "anchor": "#reviews",
-   "label": "후기 캡처 — 성인 정규반",
-   "file": "/assets/reviews/naver-2088073410-33.webp",
-   "w": 480,
-   "h": 977,
-   "fit": "",
-   "box": "review-art-regular",
-   "note": "홈 · 미술공방 후기 영역에 함께 나옵니다",
-   "occ": [
-    {
-     "file": "art/index.html",
-     "id": "review-art-regular"
-    }
-   ],
-   "extraFiles": []
-  },
-  {
-   "id": "review-color-package",
-   "page": "common",
-   "anchor": "#reviews",
-   "label": "후기 캡처 — 퍼스널컬러 패키지",
-   "file": "/assets/reviews/naver-2049073246-5.webp",
-   "w": 480,
-   "h": 2210,
-   "fit": "",
-   "box": "review-color-package",
-   "note": "홈 · 퍼스널컬러 후기 영역에 함께 나옵니다",
-   "occ": [
-    {
-     "file": "personal-color/index.html",
-     "id": "review-color-package"
-    }
-   ],
-   "extraFiles": []
-  },
-  {
-   "id": "review-color-1on1",
-   "page": "common",
-   "anchor": "#reviews",
-   "label": "후기 캡처 — 퍼스널컬러 진단",
-   "file": "/assets/reviews/naver-2049073246-10.webp",
-   "w": 480,
-   "h": 1177,
-   "fit": "",
-   "box": "review-color-1on1",
-   "note": "홈 · 퍼스널컬러 후기 영역에 함께 나옵니다",
-   "occ": [
-    {
-     "file": "personal-color/index.html",
-     "id": "review-color-1on1"
-    }
-   ],
-   "extraFiles": []
-  },
-  {
-   "id": "review-color-jukjeon",
-   "page": "common",
-   "anchor": "#reviews",
-   "label": "후기 캡처 — 죽전점 퍼스널컬러",
-   "file": "/assets/reviews/naver-2023820168-4.webp",
-   "w": 480,
-   "h": 989,
-   "fit": "",
-   "box": "review-color-jukjeon",
-   "note": "홈 · 퍼스널컬러 후기 영역에 함께 나옵니다",
-   "occ": [
-    {
-     "file": "personal-color/index.html",
-     "id": "review-color-jukjeon"
-    }
-   ],
-   "extraFiles": []
-  },
-  {
-   "id": "og-image",
-   "page": "common",
-   "anchor": "",
-   "label": "공유 카드 이미지 (카톡·SNS 미리보기)",
-   "file": "/assets/og-image-v2.jpg",
-   "w": 1200,
-   "h": 630,
-   "fit": "",
-   "box": "",
-   "note": "카카오톡이나 SNS에 링크를 붙였을 때 보이는 카드 이미지입니다",
-   "occ": [],
    "extraFiles": []
   }
  ]

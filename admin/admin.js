@@ -1,8 +1,11 @@
-/* 그림꽃집 사진 관리자 — 화면과 저장 흐름 */
+/* 그림꽃집 사진 관리자 — 화면과 저장 흐름
+   두 홈페이지(미술공방 gleamzip.com · 퍼스널컬러 color.gleamzip.com)를
+   같은 비밀번호·같은 GitHub 토큰으로 고친다. */
 (function () {
   'use strict';
 
   var C = window.GGAdminCore;
+  var G = window.GGGit;
 
   /* 관리자 비밀번호 확인용 값 (비밀번호 자체는 들어 있지 않다) */
   var AUTH = {
@@ -14,6 +17,7 @@
   var API = window.GG_API_BASE || 'https://api.github.com';
   var TOKEN_KEY = 'gg.admin.token';
   var UNLOCK_KEY = 'gg.admin.unlock';
+  var SITE_KEY = 'gg.admin.site';
 
   var RATIO_LABEL = {
     'original': '원본 그대로',
@@ -24,9 +28,13 @@
   };
 
   var state = {
+    sites: [],
+    meta: null,
+    site: null,
     manifest: null,
     token: null,
     readOnly: false,
+    screen: 'gate',
     slot: null,
     img: null,
     iw: 0,
@@ -47,14 +55,27 @@
     canvas = $('edCanvas');
     ctx = canvas.getContext('2d');
     bind();
-    loadManifest();
+    loadConfig();
   }
 
-  async function loadManifest() {
+  async function loadConfig() {
     try {
-      var res = await fetch('/admin/manifest.json', { cache: 'no-store' });
-      if (!res.ok) throw new Error('manifest ' + res.status);
-      state.manifest = await res.json();
+      var res = await fetch('/admin/sites.json', { cache: 'no-store' });
+      if (!res.ok) throw new Error('sites ' + res.status);
+      var cfg = await res.json();
+      state.sites = cfg.sites || [];
+      state.meta = { repo: cfg.metaRepo, branch: cfg.metaBranch || 'main' };
+      if (!state.sites.length) throw new Error('no sites');
+    } catch (e) {
+      show('gate');
+      $('gateMsg').textContent = '사이트 목록을 불러오지 못했습니다. 잠시 뒤 새로고침해 주세요.';
+      return;
+    }
+    var saved = localStorage.getItem(SITE_KEY);
+    state.site = state.sites.find(function (s) { return s.id === saved; }) || state.sites[0];
+    renderSiteNav();
+    try {
+      await fetchManifest();
     } catch (e) {
       show('gate');
       $('gateMsg').textContent = '사진 목록을 불러오지 못했습니다. 잠시 뒤 새로고침해 주세요.';
@@ -64,7 +85,73 @@
     else show('gate');
   }
 
+  async function fetchManifest() {
+    var res = await fetch(state.site.manifest, { cache: 'no-store' });
+    if (!res.ok) throw new Error('manifest ' + res.status);
+    state.manifest = await res.json();
+  }
+
+  function renderSiteNav() {
+    var nav = $('siteNav');
+    if (!nav) return;
+    nav.textContent = '';
+    state.sites.forEach(function (s) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.dataset.site = s.id;
+      b.setAttribute('aria-pressed', String(state.site && state.site.id === s.id));
+      var name = document.createElement('span');
+      name.className = 'site-name';
+      name.textContent = s.name;
+      var dom = document.createElement('span');
+      dom.className = 'site-domain';
+      dom.textContent = s.domain;
+      b.appendChild(name);
+      b.appendChild(dom);
+      nav.appendChild(b);
+    });
+  }
+
+  function updateSiteNav() {
+    var nav = $('siteNav');
+    if (!nav) return;
+    nav.querySelectorAll('button[data-site]').forEach(function (b) {
+      b.setAttribute('aria-pressed', String(state.site && b.dataset.site === state.site.id));
+    });
+    var sub = $('barSub');
+    if (sub) sub.textContent = '홈페이지 관리 · ' + (state.site ? state.site.name : '');
+  }
+
+  async function setSite(id) {
+    if (!state.site || state.site.id === id) return;
+    if (state.screen === 'text' && window.GGText && window.GGText.hasUnsaved && window.GGText.hasUnsaved()) {
+      if (!window.confirm('저장하지 않은 글 변경이 있습니다. 사이트를 바꾸면 지워집니다. 계속할까요?')) return;
+    }
+    var next = state.sites.find(function (s) { return s.id === id; });
+    if (!next) return;
+    state.site = next;
+    localStorage.setItem(SITE_KEY, next.id);
+    updateSiteNav();
+    try {
+      await fetchManifest();
+    } catch (e) {
+      if (state.site.id !== next.id) return;
+      $('listLead').textContent = '사진 목록을 불러오지 못했습니다. 잠시 뒤 다시 골라 주세요.';
+      return;
+    }
+    if (state.site.id !== next.id) return;
+    if (state.screen === 'text') {
+      if (window.GGText) window.GGText.open(state.site);
+    } else if (state.screen === 'editor') {
+      renderList();
+      show('list');
+    } else if (state.screen === 'list') {
+      renderList();
+    }
+  }
+
   function show(name) {
+    state.screen = name;
     ['gate', 'setup', 'list', 'editor', 'text'].forEach(function (n) {
       $(n).hidden = n !== name;
     });
@@ -74,6 +161,10 @@
       $('tabPhotos').setAttribute('aria-pressed', String(name !== 'text'));
       $('tabText').setAttribute('aria-pressed', String(name === 'text'));
     }
+    var nav = $('siteNav');
+    if (nav) nav.hidden = name === 'gate';
+    var sub = $('barSub');
+    if (sub) sub.textContent = '홈페이지 관리' + (name !== 'gate' && state.site ? ' · ' + state.site.name : '');
     window.scrollTo(0, 0);
   }
 
@@ -114,18 +205,25 @@
       show('setup');
     });
 
+    $('siteNav').addEventListener('click', function (e) {
+      var b = e.target.closest('button[data-site]');
+      if (!b) return;
+      setSite(b.dataset.site);
+    });
+
     $('tabs').addEventListener('click', function (e) {
       var b = e.target.closest('button[data-tab]');
       if (!b) return;
       if (b.dataset.tab === 'text') {
         show('text');
-        if (window.GGText) window.GGText.open();
+        if (window.GGText) window.GGText.open(state.site);
       } else {
         toPhotos();
       }
     });
 
-    $('edBack').addEventListener('click', backToList);    $('edPick').addEventListener('click', function () { $('edFile').click(); });
+    $('edBack').addEventListener('click', backToList);
+    $('edPick').addEventListener('click', function () { $('edFile').click(); });
     $('edFile').addEventListener('change', onPickFile);
     $('edSave').addEventListener('click', onSave);
     $('edZoom').addEventListener('input', function (e) {
@@ -228,16 +326,20 @@
     btn.disabled = true;
     $('setupMsg').textContent = '확인하는 중…';
     try {
-      var res = await fetch(API + '/repos/' + state.manifest.repo, {
-        headers: { 'Authorization': 'Bearer ' + token, 'Accept': 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28' },
-        cache: 'no-store'
-      });
-      if (res.status === 401) throw new Error('토큰이 올바르지 않습니다. 복사한 값이 맞는지 확인해 주세요.');
-      if (res.status === 404) throw new Error('이 토큰으로는 gleam-zip/gleam-zip.github.io 저장소를 볼 수 없습니다. Repository access를 Only select repositories → gleam-zip/gleam-zip.github.io 로 맞춰 주세요.');
-      if (!res.ok) throw new Error('확인하지 못했습니다 (' + res.status + ').');
-      var repo = await res.json();
-      var canWrite = repo.permissions && repo.permissions.push;
-      if (!canWrite) throw new Error('읽기만 가능한 토큰입니다. Repository permissions → Contents 를 Read and write 로 바꿔 다시 만들어 주세요.');
+      var repos = [];
+      state.sites.forEach(function (s) { if (repos.indexOf(s.repo) < 0) repos.push(s.repo); });
+      for (var i = 0; i < repos.length; i++) {
+        var res = await fetch(API + '/repos/' + repos[i], {
+          headers: { 'Authorization': 'Bearer ' + token, 'Accept': 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28' },
+          cache: 'no-store'
+        });
+        if (res.status === 401) throw new Error('토큰이 올바르지 않습니다. 복사한 값이 맞는지 확인해 주세요.');
+        if (res.status === 404) throw new Error('이 토큰으로는 ' + repos[i] + ' 저장소를 볼 수 없습니다. Repository access를 Only select repositories로 하고 gleam-zip/gleam-zip.github.io 와 gleam-zip/color 두 저장소를 모두 선택해 주세요.');
+        if (!res.ok) throw new Error('확인하지 못했습니다 (' + res.status + ').');
+        var repo = await res.json();
+        var canWrite = repo.permissions && repo.permissions.push;
+        if (!canWrite) throw new Error(repos[i] + ' 저장소에 쓰기 권한이 없습니다. Repository permissions → Contents 를 Read and write 로 바꿔 다시 만들어 주세요.');
+      }
       state.token = token;
       localStorage.setItem(TOKEN_KEY, token);
       state.readOnly = false;
@@ -266,10 +368,16 @@
     return RATIO_LABEL[slot.fit] || slot.fit;
   }
 
+  /* 미리보기 주소 — 관리자 페이지는 gleamzip.com/admin 이라 다른 사이트 사진은 전체 주소가 필요하다 */
+  function imageUrl(slot) {
+    return state.site.url + slot.file + '?v=' + encodeURIComponent(state.manifest.updated);
+  }
+
   function renderList() {
+    if (!state.manifest) return;
     $('listLead').textContent = state.readOnly
-      ? '토큰 없이 보는 중입니다. 사진을 바꾸려면 토큰을 연결해 주세요.'
-      : '바꾸고 싶은 사진을 고르세요. 사진을 누르면 그 자리가 있는 페이지가 열립니다.';
+      ? state.site.name + ' 홈페이지 사진입니다. 토큰 없이 보는 중이라 사진을 바꾸려면 토큰을 연결해 주세요.'
+      : state.site.name + ' 홈페이지 사진입니다. 바꾸고 싶은 사진을 고르세요. 사진을 누르면 그 자리가 있는 페이지가 열립니다.';
 
     var nav = $('pageNav');
     nav.textContent = '';
@@ -281,6 +389,7 @@
       a.dataset.page = p.id;
       nav.appendChild(a);
     });
+    nav.hidden = nav.children.length < 2;
 
     var wrap = $('groups');
     wrap.textContent = '';
@@ -295,9 +404,9 @@
       var head = document.createElement('div');
       head.className = 'group-head';
       var h = document.createElement('h2');
-      h.textContent = p.title;
+      h.textContent = state.site.name + ' 홈페이지';
       head.appendChild(h);
-      if (p.file) {
+      if (p.path) {
         var pl = document.createElement('a');
         pl.href = p.path;
         pl.target = '_blank';
@@ -309,7 +418,7 @@
 
       var desc = document.createElement('p');
       desc.className = 'group-desc';
-      desc.textContent = '사진 ' + slots.length + '곳';
+      desc.textContent = '사진 ' + slots.length + '곳 · ' + state.site.domain;
       group.appendChild(desc);
 
       var grid = document.createElement('div');
@@ -321,11 +430,7 @@
 
     var foot = document.createElement('p');
     foot.className = 'foot-note';
-    if (state.readOnly) {
-      foot.textContent = '토큰 없이 보고 있습니다. 사진을 저장하려면 ';
-    } else {
-      foot.textContent = '토큰을 바꾸려면 ';
-    }
+    foot.textContent = state.readOnly ? '토큰 없이 보고 있습니다. 사진을 저장하려면 ' : '토큰을 바꾸려면 ';
     var b = document.createElement('button');
     b.type = 'button';
     b.className = 'link';
@@ -335,17 +440,17 @@
       show('setup');
     });
     foot.appendChild(b);
-    foot.appendChild(document.createTextNode(state.readOnly ? ' 를 눌러 주세요.' : ' 를 눌러 주세요.'));
+    foot.appendChild(document.createTextNode(' 를 눌러 주세요.'));
     wrap.appendChild(foot);
   }
 
   function slotCard(slot) {
     var page = pageOf(slot.page);
     var url = page.path + (slot.anchor || '');
-    var v = encodeURIComponent(state.manifest.updated);
 
     var art = document.createElement('article');
     art.className = 'slot';
+    art.dataset.slot = slot.id;
 
     var thumb = document.createElement('a');
     thumb.className = 'slot-thumb';
@@ -353,7 +458,7 @@
     thumb.target = '_blank';
     thumb.rel = 'noopener noreferrer';
     var img = document.createElement('img');
-    img.src = slot.file + '?v=' + v;
+    img.src = imageUrl(slot);
     img.alt = slot.label;
     img.loading = 'lazy';
     img.style.objectFit = 'contain';
@@ -424,7 +529,7 @@
     img.onerror = function () {
       status('현재 사진을 불러오지 못했습니다. 다른 사진을 고를 수는 있습니다.', 'err');
     };
-    img.src = slot.file + '?v=' + encodeURIComponent(state.manifest.updated);
+    img.src = imageUrl(slot);
   }
 
   function backToList() {
@@ -436,11 +541,6 @@
   function renderChips() {
     var box = $('edRatios');
     box.textContent = '';
-    if (state.slot && state.slot.id === 'og-image') {
-      box.hidden = true;
-      $('ratioNote').textContent = '공유 카드는 1200×630 비율로만 저장됩니다. 사진을 골라 가운데를 맞춰 주세요.';
-      return;
-    }
     box.hidden = false;
     C.RATIO_ORDER.forEach(function (r) {
       var b = document.createElement('button');
@@ -454,18 +554,14 @@
   }
 
   function updateRatioNote() {
-    if (state.slot && state.slot.id === 'og-image') return;
     var r = state.ratio;
     var note = $('ratioNote');
-    var base = state.slot && state.slot.fit === ''
-      ? '지금은 디자인에 맞춰 잘려 있습니다. 비율을 고르면 그 비율로 바뀝니다. '
-      : '';
     if (r === 'original') {
-      note.textContent = base + '홈페이지에서도 사진이 잘리지 않고 원래 비율대로 보입니다.';
+      note.textContent = '홈페이지에서도 사진이 잘리지 않고 원래 비율대로 보입니다. 사진을 바꿀 때는 원본 그대로를 권합니다.';
     } else if (r === '1:1') {
-      note.textContent = base + '정사각형으로 잘라 보여 줍니다. 사진을 끌어서 가운데를 맞추세요.';
+      note.textContent = '정사각형으로 잘라 보여 줍니다. 사진을 끌어서 가운데를 맞추세요.';
     } else {
-      note.textContent = base + '고른 비율로 잘라 보여 줍니다. 사진을 끌어서 위치를 맞추세요.';
+      note.textContent = '고른 비율로 잘라 보여 줍니다. 사진을 끌어서 위치를 맞추세요.';
     }
   }
 
@@ -480,7 +576,6 @@
   }
 
   function targetRatio() {
-    if (state.slot && state.slot.id === 'og-image') return 1200 / 630;
     return C.RATIOS[state.ratio];
   }
 
@@ -489,7 +584,6 @@
     var ratio = targetRatio();
     var r = C.cropRect(state.iw, state.ih, ratio, state.zoom, state.cx, state.cy);
     var out = C.outputSize(r.w, r.h);
-    if (state.slot && state.slot.id === 'og-image') out = { w: 1200, h: 630 };
     canvas.width = out.w;
     canvas.height = out.h;
     ctx.fillStyle = '#ffffff';
@@ -594,7 +688,8 @@
 
   async function onSave() {
     var slot = state.slot;
-    if (!slot || state.busy) return;
+    var site = state.site;
+    if (!slot || !site || state.busy) return;
     if (!state.img) {
       status('사진을 먼저 골라 주세요.', 'err');
       return;
@@ -606,46 +701,24 @@
 
     setBusy(true);
     try {
-      var isOg = slot.id === 'og-image';
-      var mime = isOg ? 'image/jpeg' : 'image/webp';
-      var blob = await canvasBlob(mime);
+      var blob = await canvasBlob('image/webp');
       if (!blob) throw new Error('사진을 만들지 못했습니다.');
       var now = new Date();
-      var newPath = C.newFilePath(slot, now);
+      var newPath = C.newImagePath(site.imgDir, slot.id, now);
       var out = { w: canvas.width, h: canvas.height };
 
       status('홈페이지 파일을 읽는 중…', '');
-      var targets = new Set();
-      slot.occ.forEach(function (o) { targets.add(o.file); });
-      (slot.extraFiles || []).forEach(function (f) { targets.add(f); });
-
-      var edits = [];
-      for (var file of targets) {
-        var text = await getText(file);
-        var next = text;
-        if (newPath !== slot.file) next = C.replacePath(next, slot.file, newPath);
-        var occ = slot.occ.find(function (o) { return o.file === file; });
-        next = C.patchFile(next, {
-          occId: occ ? occ.id : null,
-          boxId: slot.box || null,
-          newPath: newPath,
-          width: out.w,
-          height: out.h,
-          fit: C.fitValue(state.ratio),
-          requireImg: !!occ
-        });
-        if (next !== text) edits.push({ path: file, text: next });
-      }
+      var text = await G.getText(site.repo, site.branch, site.page, state.token);
+      var oldPath = slot.file;
+      var next = C.patchImg(text, { oldSrc: oldPath, newSrc: newPath, width: out.w, height: out.h });
+      if (next === text) throw new Error('사진 주소가 바뀌지 않았습니다. 잠시 뒤 다시 시도해 주세요.');
 
       status('사진을 보내는 중…', '');
-      var changes = [];
-
       var imgB64 = await readBlobB64(blob);
-      changes.push({ path: C.repoPath(newPath), b64: imgB64 });
-
-      for (var i = 0; i < edits.length; i++) {
-        changes.push({ path: edits[i].path, b64: C.encText(edits[i].text) });
-      }
+      var changes = [
+        { repo: site.repo, branch: site.branch, path: newPath, b64: imgB64 },
+        { repo: site.repo, branch: site.branch, path: site.page, b64: C.encText(next) }
+      ];
 
       var manifestNext = JSON.parse(JSON.stringify(state.manifest));
       var ms = manifestNext.slots.find(function (s) { return s.id === slot.id; });
@@ -654,20 +727,33 @@
       ms.h = out.h;
       ms.fit = state.ratio;
       manifestNext.updated = seoulStamp(now);
-      changes.push({ path: 'admin/manifest.json', b64: C.encText(JSON.stringify(manifestNext, null, 1) + '\n') });
+      changes.push({
+        repo: state.meta.repo,
+        branch: state.meta.branch,
+        path: C.repoPath(site.manifest),
+        b64: C.encText(JSON.stringify(manifestNext, null, 1) + '\n')
+      });
 
-      var message = state.ratio === 'original'
-        ? '사진 교체(원본 그대로): ' + slot.label
-        : '사진 교체(' + RATIO_LABEL[state.ratio] + '): ' + slot.label;
-      var commit = await commitAll(changes, message);
+      var message = (state.ratio === 'original'
+        ? '사진 교체(원본 그대로): '
+        : '사진 교체(' + RATIO_LABEL[state.ratio] + '): ') + '[' + site.name + '] ' + slot.label;
+
+      var results = await G.commitAll(changes, message, state.token, function (kind, i, n) {
+        if (kind === 'blob') status('파일을 보내는 중… (' + (i + 1) + '/' + n + ')', '');
+        else status('커밋하는 중…', '');
+      });
 
       state.manifest = manifestNext;
-      var saved = state.manifest.slots.find(function (s) { return s.id === slot.id; });
-      if (saved) saved.fit = state.ratio;
+      slot.file = newPath;
+      slot.w = out.w;
+      slot.h = out.h;
       slot.fit = state.ratio;
-      status('저장했습니다. 홈페이지에 1분 안에 반영됩니다.\n' + (commit && commit.html_url ? commit.html_url : ''), 'ok');
+      var links = results.map(function (r) { return r.html_url; }).filter(Boolean).join('\n');
+      status('저장했습니다. 홈페이지에 1분 안에 반영됩니다.\n' + links, 'ok');
     } catch (err) {
-      status(err.message || String(err), 'err');
+      var extra = '';
+      if (err && err.partial && err.partial.length) extra = '\n일부만 저장되었습니다. 잠시 뒤 목록에서 확인하고, 필요하면 다시 저장해 주세요.';
+      status((err && err.message ? err.message : String(err)) + extra, 'err');
     }
     setBusy(false);
   }
@@ -687,78 +773,5 @@
       fr.onerror = function () { reject(new Error('사진을 읽지 못했습니다.')); };
       fr.readAsDataURL(blob);
     });
-  }
-
-  async function getText(path) {
-    var res = await fetch(API + '/repos/' + state.manifest.repo + '/contents/' + path + '?ref=' + state.manifest.branch, {
-      headers: {
-        'Authorization': 'Bearer ' + state.token,
-        'Accept': 'application/vnd.github.raw',
-        'X-GitHub-Api-Version': '2022-11-28'
-      },
-      cache: 'no-store'
-    });
-    if (!res.ok) throw new Error(fileError(res.status, path));
-    return await res.text();
-  }
-
-  async function gh(path, opts) {
-    opts = opts || {};
-    var headers = {
-      'Authorization': 'Bearer ' + state.token,
-      'Accept': 'application/vnd.github+json',
-      'X-GitHub-Api-Version': '2022-11-28'
-    };
-    if (opts.body) headers['Content-Type'] = 'application/json';
-    var res = await fetch(API + path, {
-      method: opts.method || 'GET',
-      headers: headers,
-      body: opts.body ? JSON.stringify(opts.body) : undefined,
-      cache: 'no-store'
-    });
-    if (!res.ok) throw new Error(fileError(res.status, path));
-    return await res.json();
-  }
-
-  function fileError(code, path) {
-    if (code === 401) return '토큰이 만료되었거나 올바르지 않습니다. 토큰을 다시 넣어 주세요.';
-    if (code === 403) return '이 토큰에 쓰기 권한이 없습니다. Contents 권한이 Read and write 인지 확인해 주세요.';
-    if (code === 404) return '저장소에서 ' + path + ' 파일을 찾지 못했습니다.';
-    if (code === 409 || code === 422) return '방금 다른 곳에서 홈페이지가 수정되었습니다. 잠시 뒤 다시 저장해 주세요.';
-    return 'GitHub에서 오류가 났습니다 (' + code + ').';
-  }
-
-  async function commitAll(changes, message) {
-    var repo = state.manifest.repo;
-    var branch = state.manifest.branch;
-
-    status('변경 내용을 만드는 중…', '');
-    var ref = await gh('/repos/' + repo + '/git/ref/heads/' + branch);
-    var baseSha = ref.object.sha;
-    var baseCommit = await gh('/repos/' + repo + '/git/commits/' + baseSha);
-
-    var tree = [];
-    for (var i = 0; i < changes.length; i++) {
-      var blob = await gh('/repos/' + repo + '/git/blobs', {
-        method: 'POST',
-        body: { content: changes[i].b64, encoding: 'base64' }
-      });
-      tree.push({ path: changes[i].path, mode: '100644', type: 'blob', sha: blob.sha });
-    }
-
-    status('커밋하는 중…', '');
-    var newTree = await gh('/repos/' + repo + '/git/trees', {
-      method: 'POST',
-      body: { base_tree: baseCommit.tree.sha, tree: tree }
-    });
-    var commit = await gh('/repos/' + repo + '/git/commits', {
-      method: 'POST',
-      body: { message: message, tree: newTree.sha, parents: [baseSha] }
-    });
-    await gh('/repos/' + repo + '/git/refs/heads/' + branch, {
-      method: 'PATCH',
-      body: { sha: commit.sha, force: false }
-    });
-    return commit;
   }
 })();

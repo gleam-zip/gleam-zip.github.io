@@ -1,0 +1,106 @@
+{
+ "updated": "2026-12-24T01:57:25+09:00",
+ "site": "color",
+ "repo": "gleam-zip/color",
+ "branch": "main",
+ "pages": [
+  {
+   "id": "home",
+   "path": "https://color.gleamzip.com/",
+   "file": "index.html",
+   "title": "홈 (index.html)"
+  }
+ ],
+ "slots": [
+  {
+   "id": "color-hero",
+   "page": "home",
+   "anchor": "#hero",
+   "label": "히어로 — 스튜디오 풍경",
+   "file": "assets/img/hero-studio.webp",
+   "w": 1800,
+   "h": 1042,
+   "fit": "original",
+   "note": "맨 위 오른쪽 큰 사진. 드레이프 랙과 상담 테이블이 있는 스튜디오입니다.",
+   "occ": [
+    {
+     "file": "index.html",
+     "src": "assets/img/hero-studio.webp"
+    }
+   ],
+   "extraFiles": []
+  },
+  {
+   "id": "color-report",
+   "page": "home",
+   "anchor": "#process",
+   "label": "진행·리포트 — 처방지 사진",
+   "file": "assets/img/report-bright.webp",
+   "w": 1800,
+   "h": 1350,
+   "fit": "original",
+   "note": "‘진행 방식과 맞춤 처방지·리포트’ 섹션 오른쪽의 처방지·리포트 예시 사진입니다.",
+   "occ": [
+    {
+     "file": "index.html",
+     "src": "assets/img/report-bright.webp"
+    }
+   ],
+   "extraFiles": []
+  },
+  {
+   "id": "color-director",
+   "page": "home",
+   "anchor": "#director",
+   "label": "원장 소개 — 원장 사진",
+   "file": "assets/img/director.webp",
+   "w": 900,
+   "h": 1234,
+   "fit": "original",
+   "note": "원장 소개 섹션 왼쪽의 대표 원장 사진입니다.",
+   "occ": [
+    {
+     "file": "index.html",
+     "src": "assets/img/director.webp"
+    }
+   ],
+   "extraFiles": []
+  },
+  {
+   "id": "color-branch-yatap",
+   "page": "home",
+   "anchor": "#booking",
+   "label": "예약 — 야탑점 스튜디오",
+   "file": "assets/img/branch-yatap.webp",
+   "w": 1440,
+   "h": 954,
+   "fit": "original",
+   "note": "‘예약과 지점 안내’의 분당·야탑점 스튜디오 사진입니다.",
+   "occ": [
+    {
+     "file": "index.html",
+     "src": "assets/img/branch-yatap.webp"
+    }
+   ],
+   "extraFiles": []
+  },
+  {
+   "id": "color-branch-jukjeon",
+   "page": "home",
+   "anchor": "#booking",
+   "label": "예약 — 죽전점 스튜디오",
+   "file": "assets/img/branch-jukjeon.webp",
+   "w": 1148,
+   "h": 936,
+   "fit": "original",
+   "note": "‘예약과 지점 안내’의 용인·죽전점 스튜디오 사진입니다.",
+   "occ": [
+    {
+     "file": "index.html",
+     "src": "assets/img/branch-jukjeon.webp"
+    }
+   ],
+   "extraFiles": []
+  }
+ ]
+}

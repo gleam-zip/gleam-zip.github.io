@@ -277,12 +277,149 @@
     return listId + '.' + (max + 1);
   }
 
+  /* ---------- 구조 경로(path) 기반 글자 자리 ----------
+     표식(data-edit 등)을 넣지 않은 새 홈페이지는 태그 경로 + 안쪽 부분 번호로
+     자리를 찾는다. 브라우저에서 HTML을 그대로 읽어 쓰므로 태그·속성·줄바꿈은
+     건드리지 않고 해당 글자만 바꾼다. */
+
+  var VOID_TAGS = { area: 1, base: 1, br: 1, col: 1, embed: 1, hr: 1, img: 1, input: 1, link: 1, meta: 1, param: 1, source: 1, track: 1, wbr: 1 };
+  var TAG_OPEN = /^<([a-zA-Z][a-zA-Z0-9-]*)/;
+  var TAG_CLOSE = /^<\/\s*([a-zA-Z][a-zA-Z0-9-]*)/;
+  var STRONG_TAG = /<\/?(?!br\s*\/?>)[a-zA-Z][^>]*>/i;
+
+  function parseTree(html) {
+    var root = { type: 'root', tag: '#root', children: [] };
+    var stack = [root];
+    var i = 0, n = html.length;
+    function addText(s, start, end) {
+      if (!s) return;
+      stack[stack.length - 1].children.push({ type: 'text', text: s, start: start, closeEnd: end, children: [] });
+    }
+    while (i < n) {
+      var lt = html.indexOf('<', i);
+      if (lt < 0) { addText(html.slice(i), i, n); break; }
+      if (lt > i) addText(html.slice(i, lt), i, lt);
+      if (html.substr(lt, 4) === '<!--') {
+        var ce = html.indexOf('-->', lt + 4);
+        i = ce < 0 ? n : ce + 3;
+        continue;
+      }
+      var next = html.charAt(lt + 1);
+      if (next === '!' || next === '?') {
+        var de = html.indexOf('>', lt);
+        i = de < 0 ? n : de + 1;
+        continue;
+      }
+      if (next === '/') {
+        var mClose = TAG_CLOSE.exec(html.slice(lt));
+        var gt = html.indexOf('>', lt);
+        var tagC = mClose ? mClose[1].toLowerCase() : '';
+        for (var k = stack.length - 1; k > 0; k--) {
+          if (stack[k].tag === tagC) {
+            stack[k].closeStart = lt;
+            stack[k].closeEnd = gt < 0 ? n : gt + 1;
+            stack.length = k;
+            break;
+          }
+        }
+        i = gt < 0 ? n : gt + 1;
+        continue;
+      }
+      var mOpen = TAG_OPEN.exec(html.slice(lt));
+      if (!mOpen) { addText('<', lt, lt + 1); i = lt + 1; continue; }
+      var tag = mOpen[1].toLowerCase();
+      var j = lt + mOpen[0].length, q = null;
+      while (j < n) {
+        var chc = html.charAt(j);
+        if (q) { if (chc === q) q = null; }
+        else if (chc === '"' || chc === "'") q = chc;
+        else if (chc === '>') break;
+        j++;
+      }
+      var openEnd = j < n ? j + 1 : n;
+      var raw = html.slice(lt, openEnd);
+      var selfClose = /\/\s*>$/.test(raw) || !!VOID_TAGS[tag];
+      var node = { type: 'el', tag: tag, start: lt, openEnd: openEnd, closeStart: -1, closeEnd: -1, children: [] };
+      stack[stack.length - 1].children.push(node);
+      if (!selfClose) stack.push(node);
+      i = openEnd;
+    }
+    return root;
+  }
+
+  function resolvePath(root, path) {
+    var tokens = String(path || '').split('/');
+    var cur = root;
+    for (var t = 0; t < tokens.length; t++) {
+      var mm = /^([a-zA-Z0-9-]+)\[(\d+)\]$/.exec(tokens[t]);
+      if (!mm) return null;
+      var want = mm[1].toLowerCase(), idx = parseInt(mm[2], 10), seen = 0, found = null;
+      for (var ci = 0; ci < cur.children.length; ci++) {
+        var ch = cur.children[ci];
+        if (ch.type === 'el' && ch.tag === want) {
+          seen++;
+          if (seen === idx) { found = ch; break; }
+        }
+      }
+      if (!found) return null;
+      cur = found;
+    }
+    return cur;
+  }
+
+  /* occ: { path, part? } → 바꿀 글자 구간. part가 없으면 요소 안쪽 전체,
+     있으면 그 자리(글자 노드 또는 안쪽 요소)만. */
+  function targetSpan(html, occ) {
+    var node = resolvePath(parseTree(html), occ.path);
+    if (!node || node.type !== 'el') return null;
+    if (occ.part == null) {
+      if (node.closeStart < 0) return null;
+      return { start: node.openEnd, end: node.closeStart };
+    }
+    var child = node.children[occ.part];
+    if (!child) return null;
+    if (child.type === 'text') return { start: child.start, end: child.closeEnd };
+    if (child.closeStart < 0) return null;
+    return { start: child.openEnd, end: child.closeStart };
+  }
+
+  function readAt(html, occ) {
+    var sp = targetSpan(html, occ);
+    if (!sp) return null;
+    var raw = html.slice(sp.start, sp.end);
+    if (STRONG_TAG.test(raw)) return null;
+    return innerToText(raw).replace(/^\s+|\s+$/g, '');
+  }
+
+  function writeAt(html, occ, value) {
+    var sp = targetSpan(html, occ);
+    if (!sp) throw new Error('글 자리를 찾지 못했습니다. 페이지가 바뀌었으면 새로고침 뒤 다시 시도해 주세요.');
+    var raw = html.slice(sp.start, sp.end);
+    if (STRONG_TAG.test(raw)) throw new Error('문단 안에 강조 표시가 있어 한 번에 고칠 수 없는 자리입니다.');
+    var lead = /^\s*/.exec(raw)[0];
+    var trail = /\s*$/.exec(raw)[0];
+    var text = String(value == null ? '' : value).replace(/^\s+|\s+$/g, '');
+    return html.slice(0, sp.start) + lead + textToInner(text) + trail + html.slice(sp.end);
+  }
+
+  /* 값 지문 — 목록의 hash와 비교해 '홈페이지 구조가 바뀌어 다른 자리를 가리키는지' 알아본다. */
+  function valueHash(s) {
+    var bytes = new TextEncoder().encode(String(s == null ? '' : s));
+    var h = 0x811c9dc5;
+    for (var i = 0; i < bytes.length; i++) {
+      h ^= bytes[i];
+      h = Math.imul(h, 0x01000193) >>> 0;
+    }
+    return h >>> 0;
+  }
+
   /* ---------- 한 필드 적용 ---------- */
 
-  /* occ: [{ file, edit }] | [{ file, tags }] | [{ file, json }] */
+  /* occ: [{ file, edit }] | [{ file, tags }] | [{ file, json }] | [{ file, path }] */
   function applyField(html, occ, value) {
     var next = html;
-    if (occ.edit) next = writeText(next, occ.edit, value);
+    if (occ.path) next = writeAt(next, occ, value);
+    else if (occ.edit) next = writeText(next, occ.edit, value);
     else if (occ.tags) next = writeTags(next, occ.tags, value);
     else if (occ.json) next = writeJson(next, occ.json, value);
     return next;
@@ -308,6 +445,13 @@
     writeFaq: writeFaq,
     sameFaq: sameFaq,
     nextFaqId: nextFaqId,
-    applyField: applyField
+    applyField: applyField,
+    /* 구조 경로 기반 */
+    parseTree: parseTree,
+    resolvePath: resolvePath,
+    targetSpan: targetSpan,
+    readAt: readAt,
+    writeAt: writeAt,
+    valueHash: valueHash
   };
 });

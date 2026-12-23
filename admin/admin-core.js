@@ -31,6 +31,33 @@
     return head + ' ' + name + '="' + value + '"' + tail;
   }
 
+  /* 새 사진 파일 이름: {imgDir}{slotId}-{YYYYMMDDHHmmss}.webp
+     예) home-assets/img/art-hero-20261224021908.webp, assets/img/color-hero-... */
+  function newImagePath(imgDir, slotId, now) {
+    var d = now || new Date();
+    function p(n) { return String(n).padStart(2, '0'); }
+    var stamp = '' + d.getFullYear() + p(d.getMonth() + 1) + p(d.getDate()) + p(d.getHours()) + p(d.getMinutes()) + p(d.getSeconds());
+    return String(imgDir || '').replace(/^\/+/, '') + slotId + '-' + stamp + '.webp';
+  }
+
+  /* 표식 없는 새 홈페이지에서 src로 <img> 하나를 찾아 src·width·height를 바꾼다.
+     같은 사진이 정확히 한 곳에만 있을 때만 바꾼다. */
+  function patchImg(text, opts) {
+    var re = new RegExp('<img\\b[^>]*\\bsrc="' + esc(opts.oldSrc) + '"[^>]*>', 'g');
+    var hits = 0;
+    var out = text.replace(re, function (tag) {
+      hits++;
+      var t = tag;
+      if (opts.newSrc) t = setAttr(t, 'src', opts.newSrc);
+      if (opts.width) t = setAttr(t, 'width', String(opts.width));
+      if (opts.height) t = setAttr(t, 'height', String(opts.height));
+      return t;
+    });
+    if (!hits) throw new Error('페이지에서 사진을 찾지 못했습니다: ' + opts.oldSrc);
+    if (hits > 1) throw new Error('같은 사진이 여러 곳에 있어 바꿀 수 없습니다: ' + opts.oldSrc);
+    return out;
+  }
+
   /* 파일 글자 하나를 고친다.
      opts: { occId, boxId, newPath, width, height, fit, requireImg } */
   function patchFile(text, opts) {
@@ -145,6 +172,8 @@
     cropRect: cropRect,
     outputSize: outputSize,
     newFilePath: newFilePath,
+    newImagePath: newImagePath,
+    patchImg: patchImg,
     repoPath: repoPath,
     b64encode: b64encode,
     encText: encText

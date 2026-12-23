@@ -8,17 +8,19 @@
 <meta name="theme-color" content="#fdfcfe">
 <title>홈페이지 관리 · 그림꽃집</title>
 <link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
-<link rel="stylesheet" href="/admin/admin.css?v=5">
+<link rel="stylesheet" href="/admin/admin.css?v=6">
 </head>
 <body>
 
 <header class="bar">
   <a class="mark" href="/admin/">그림꽃집</a>
-  <span class="bar-sub">홈페이지 관리</span>
+  <span class="bar-sub" id="barSub">홈페이지 관리</span>
   <button class="link" id="lockBtn" type="button" hidden>잠그기</button>
 </header>
 
 <main id="app">
+
+  <nav class="sites" id="siteNav" aria-label="홈페이지 선택" hidden></nav>
 
   <nav class="tabs" id="tabs" aria-label="관리자 탭" hidden>
     <button type="button" id="tabPhotos" data-tab="photos" aria-pressed="true">사진</button>
@@ -28,7 +30,7 @@
   <!-- 1. 비밀번호 -->
   <section class="screen gate" id="gate" hidden>
     <h1>홈페이지 관리</h1>
-    <p class="lead">홈페이지에 들어간 사진과 글을 이 화면에서 보고, 바꾸고, 비율을 정할 수 있습니다.</p>
+    <p class="lead">미술공방(gleamzip.com)과 퍼스널컬러(color.gleamzip.com) 두 홈페이지의 사진과 글을 이 화면에서 보고, 바꾸고, 비율을 정할 수 있습니다.</p>
     <form id="gateForm" autocomplete="on">
       <label for="pw">관리자 비밀번호</label>
       <input id="pw" name="password" type="password" inputmode="text" autocomplete="current-password" required>
@@ -40,7 +42,7 @@
   <!-- 2. 토큰 설정 -->
   <section class="screen" id="setup" hidden>
     <h1>처음 한 번만 설정</h1>
-    <p class="lead">사진을 실제로 바꾸려면 GitHub 열쇠(토큰)가 필요합니다. 토큰은 이 기기 브라우저에만 저장되고, 서버에는 보내지 않습니다.</p>
+    <p class="lead">사진과 글을 실제로 바꾸려면 GitHub 열쇠(토큰)가 필요합니다. 토큰 하나로 두 홈페이지를 함께 고칩니다. 토큰은 이 기기 브라우저에만 저장되고, 서버에는 보내지 않습니다.</p>
 
     <details class="steps" id="stepsBox">
       <summary>토큰 만드는 순서 (1분)</summary>
@@ -48,7 +50,7 @@
         <li>아래 <b>GitHub에서 토큰 만들기</b>를 누릅니다. (로그인이 안 되어 있으면 먼저 로그인)</li>
         <li><b>Token name</b> 칸에 <code>gleamflower-photo-admin</code> 이라고 적습니다.</li>
         <li><b>Expiration</b>은 원하는 기간(예: 1년)으로 둡니다.</li>
-        <li><b>Repository access</b>에서 <b>Only select repositories</b>를 고르고 <code>gleam-zip/gleam-zip.github.io</code> 하나만 선택합니다.</li>
+        <li><b>Repository access</b>에서 <b>Only select repositories</b>를 고르고 <code>gleam-zip/gleam-zip.github.io</code> 와 <code>gleam-zip/color</code> 두 저장소를 모두 선택합니다.</li>
         <li><b>Repository permissions</b>에서 <b>Contents</b>를 <b>Read and write</b>로 바꿉니다. 다른 권한은 건드리지 않습니다.</li>
         <li>맨 아래 <b>Generate token</b>을 누르고, 화면에 한 번만 보이는 <code>github_pat_…</code> 값을 복사합니다.</li>
         <li>아래 칸에 붙여넣고 <b>연결하기</b>를 누릅니다.</li>
@@ -76,7 +78,7 @@
     </div>
     <nav class="pagenav" id="pageNav" aria-label="페이지"></nav>
     <div id="groups"></div>
-    <p class="foot-note">저장하면 홈페이지에 바로 반영됩니다(보통 1분 안에). 잘못 바꿨다면 같은 자리에서 다시 고르면 됩니다.</p>
+    <p class="foot-note">저장하면 해당 홈페이지에 바로 반영됩니다(보통 1분 안에). 잘못 바꿨다면 같은 자리에서 다시 고르면 됩니다.</p>
   </section>
 
   <!-- 4. 사진 편집 -->
@@ -114,7 +116,7 @@
   <section class="screen text" id="text" hidden>
     <div class="list-head">
       <h1>글·내용</h1>
-      <p class="lead">페이지의 문구·지점 정보·프로그램 안내·FAQ를 직접 고칩니다. 바꾼 곳만 저장되고, 홈페이지에 바로 반영됩니다.</p>
+      <p class="lead">선택한 홈페이지의 문구·프로그램 안내·수강료·지점 정보를 직접 고칩니다. 바꾼 곳만 저장되고, 홈페이지에 바로 반영됩니다.</p>
       <p class="msg" id="textMsg" role="alert"></p>
     </div>
     <nav class="pagenav" id="textNav" aria-label="페이지"></nav>
@@ -123,14 +125,15 @@
       <span id="textChanged">바뀐 내용 없음</span>
       <button class="btn" id="textSave" type="button" disabled>저장하고 홈페이지에 반영</button>
     </div>
-    <p class="foot-note">줄바꿈은 그대로 살아나고, 저장은 한 번에 한 커밋으로 올라갑니다. 저장 후 홈페이지 반영까지 보통 1분 안에 걸립니다.</p>
+    <p class="foot-note">줄바꿈은 그대로 살아나고, 저장은 바뀐 파일만 모아 커밋으로 올라갑니다. 저장 후 홈페이지 반영까지 보통 1분 안에 걸립니다.</p>
   </section>
 
 </main>
 
-<script src="/admin/admin-core.js?v=1"></script>
-<script src="/admin/admin.js?v=4"></script>
-<script src="/admin/text-core.js?v=1"></script>
-<script src="/admin/text.js?v=1"></script>
+<script src="/admin/admin-core.js?v=2"></script>
+<script src="/admin/admin-git.js?v=1"></script>
+<script src="/admin/admin.js?v=5"></script>
+<script src="/admin/text-core.js?v=2"></script>
+<script src="/admin/text.js?v=2"></script>
 </body>
 </html>
