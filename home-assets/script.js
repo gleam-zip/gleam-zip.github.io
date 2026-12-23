@@ -58,4 +58,44 @@
       setCurrent(a.getAttribute('data-nav'));
     });
   });
+
+  /* Scroll reveal — below-the-fold blocks fade up once as they enter the view.
+     Content stays visible unless JS adds html.js-reveal; hero is never hidden. */
+  (function () {
+    var targets = Array.prototype.slice.call(document.querySelectorAll(
+      '.statement-in, .sec-head, .program, .mode, .director-figure, .director-copy, ' +
+      '.reviews-summary, .review-card, .tuition, .branch'
+    ));
+    if (!targets.length) return;
+
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduce || !('IntersectionObserver' in window)) return;
+
+    targets.forEach(function (el) { el.setAttribute('data-reveal', ''); });
+    document.documentElement.classList.add('js-reveal');
+
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+
+    targets.forEach(function (el) { io.observe(el); });
+
+    /* Safety net: anything sitting inside or above the viewport (e.g. after a
+       jump to #booking) is shown even if the observer never fires for it. */
+    window.setTimeout(function () {
+      var vh = window.innerHeight || document.documentElement.clientHeight;
+      targets.forEach(function (el) {
+        if (el.classList.contains('is-in')) return;
+        if (el.getBoundingClientRect().top < vh) {
+          el.classList.add('is-in');
+          io.unobserve(el);
+        }
+      });
+    }, 1500);
+  })();
 })();
