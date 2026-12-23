@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T03:08:51+09:00",
+ "updated": "2026-12-24T03:09:47+09:00",
  "site": "color",
  "repo": "gleam-zip/color",
  "branch": "main",
@@ -53,9 +53,9 @@
    "page": "home",
    "anchor": "#director",
    "label": "원장 소개 — 원장 사진",
-   "file": "assets/img/director.webp",
-   "w": 900,
-   "h": 1234,
+   "file": "assets/img/color-director-20261224030947.webp",
+   "w": 1600,
+   "h": 1200,
    "fit": "original",
    "note": "원장 소개 섹션 왼쪽의 대표 원장 사진입니다.",
    "occ": [
