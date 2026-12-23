@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T05:32:37+09:00",
+ "updated": "2026-12-24T06:43:07+09:00",
  "site": "color",
  "repo": "gleam-zip/color",
  "branch": "main",
@@ -1251,18 +1251,6 @@
      "hash": 1329067155
     },
     {
-     "id": "color.director.note",
-     "label": "보충 설명",
-     "kind": "line",
-     "occ": [
-      {
-       "file": "index.html",
-       "path": "html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/p[4]"
-      }
-     ],
-     "hash": 3267744084
-    },
-    {
      "id": "color.director.fact1.label",
      "label": "소개 항목 01 — 제목",
      "kind": "line",
@@ -1284,7 +1272,7 @@
        "path": "html[1]/body[1]/main[1]/section[6]/div[1]/div[1]/dl[1]/div[1]/dd[1]"
       }
      ],
-     "hash": 76614591
+     "hash": 1603025347
     },
     {
      "id": "color.director.fact2.label",
