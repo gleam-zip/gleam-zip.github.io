@@ -230,6 +230,7 @@ section[id],main[id]{scroll-margin-top:calc(var(--header-h) + 8px)}
   width:100%;
   height:auto;
   border:1px solid var(--line);
+  border-radius:12px;
 }
 .hero-figure figcaption{
   margin-top:10px;
@@ -476,6 +477,7 @@ section[id],main[id]{scroll-margin-top:calc(var(--header-h) + 8px)}
   aspect-ratio:auto;
   object-fit:contain;
   border:1px solid var(--line);
+  border-radius:12px;
 }
 .mode-figure figcaption{
   margin-top:10px;
@@ -499,6 +501,7 @@ section[id],main[id]{scroll-margin-top:calc(var(--header-h) + 8px)}
   max-width:520px;
   height:auto;
   border:1px solid var(--line);
+  border-radius:12px;
 }
 .director-copy .lead{margin-top:24px;max-width:36em}
 .director-facts{
@@ -617,6 +620,7 @@ section[id],main[id]{scroll-margin-top:calc(var(--header-h) + 8px)}
   width:100%;
   height:auto;
   border:1px solid var(--line);
+  border-radius:12px;
 }
 .branch-body{min-width:0}
 .branch-eyebrow{
