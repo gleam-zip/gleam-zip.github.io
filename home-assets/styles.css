@@ -192,6 +192,7 @@ section[id],main[id]{scroll-margin-top:calc(var(--header-h) + 8px)}
   gap:6px;
   padding:8px 14px;
   border:1px solid var(--ink);
+  border-radius:8px;
   color:var(--ink);
   font-size:12.5px;
   letter-spacing:.04em;
